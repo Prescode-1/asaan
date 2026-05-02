@@ -28,7 +28,7 @@ function TermsPage() {
       <SiteHeader />
       <section className="mx-auto max-w-3xl px-5 md:px-8 pt-14 pb-20">
         <span className="chip-soft">{t.legal.chip}</span>
-        <h1 className="mt-5 font-display font-bold tracking-tight text-4xl md:text-5xl leading-[1]">
+        <h1 className="mt-5 font-display font-bold tracking-tight text-4xl md:text-5xl leading-none">
           {t.legal.terms_title}
         </h1>
         <div className="mt-8 space-y-6 text-foreground/90 leading-relaxed">

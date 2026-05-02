@@ -1,17 +1,23 @@
 import { createFileRoute, Link, Outlet, useRouterState, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
-  LayoutDashboard, FileText, Image as ImageIcon, Users, Newspaper,
-  Settings as SettingsIcon, BarChart3, LogOut, Menu, X, ShieldCheck,
+  LayoutDashboard,
+  FileText,
+  Image as ImageIcon,
+  Users,
+  Newspaper,
+  Settings as SettingsIcon,
+  BarChart3,
+  LogOut,
+  Menu,
+  X,
+  ShieldCheck,
 } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
-    meta: [
-      { title: "Admin · asaan" },
-      { name: "robots", content: "noindex, nofollow" },
-    ],
+    meta: [{ title: "Admin · asaan" }, { name: "robots", content: "noindex, nofollow" }],
   }),
   component: AdminLayout,
 });
@@ -20,7 +26,7 @@ const STORAGE_KEY = "asaan-admin-auth";
 
 function AdminLayout() {
   const navigate = useNavigate();
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [authed, setAuthed] = useState<boolean | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [pwd, setPwd] = useState("");
@@ -60,10 +66,14 @@ function AdminLayout() {
               setAuthed(true);
               setErr("");
             } else {
-              setErr(t.lang === "de" ? "Falsches Passwort. (demo: admin)" : "Incorrect password. (demo: admin)");
+              setErr(
+                lang === "de"
+                  ? "Falsches Passwort. (demo: admin)"
+                  : "Incorrect password. (demo: admin)",
+              );
             }
           }}
-          className="w-full max-w-sm rounded-3xl bg-card border border-border p-8 shadow-[var(--shadow-card)]"
+          className="w-full max-w-sm rounded-3xl bg-card border border-border p-8 shadow-(--shadow-card)"
         >
           <div className="flex items-center gap-3">
             <div className="h-11 w-11 rounded-2xl bg-primary flex items-center justify-center">
@@ -107,11 +117,15 @@ function AdminLayout() {
     <div className="min-h-screen bg-muted/30 flex">
       {/* Sidebar — desktop */}
       <aside className="hidden lg:flex w-64 shrink-0 flex-col border-r border-border bg-card">
-        <SidebarBody isActive={isActive} onNavigate={() => {}} onLogout={() => {
-          window.sessionStorage.removeItem(STORAGE_KEY);
-          setAuthed(false);
-          navigate({ to: "/admin" });
-        }} />
+        <SidebarBody
+          isActive={isActive}
+          onNavigate={() => {}}
+          onLogout={() => {
+            window.sessionStorage.removeItem(STORAGE_KEY);
+            setAuthed(false);
+            navigate({ to: "/admin" });
+          }}
+        />
       </aside>
 
       {/* Mobile drawer */}
@@ -182,7 +196,11 @@ function AdminLayout() {
               <p className="text-[10px] text-muted-foreground tracking-widest uppercase">Admin</p>
             </div>
           </Link>
-          <button onClick={() => setMobileOpen(false)} className="lg:hidden p-1.5 rounded-md hover:bg-muted" aria-label="Close">
+          <button
+            onClick={() => setMobileOpen(false)}
+            className="lg:hidden p-1.5 rounded-md hover:bg-muted"
+            aria-label="Close"
+          >
             <X size={18} />
           </button>
         </div>
@@ -229,13 +247,13 @@ function breadcrumb(path: string, t: any) {
   
   // Try to find the label in NAV-like mapping
   const labels: Record<string, string> = {
-    "pages": t.admin.nav.pages,
-    "media": t.admin.nav.media,
-    "users": t.admin.nav.users,
-    "blog": t.admin.nav.blog,
-    "analytics": t.admin.nav.analytics,
-    "settings": t.admin.nav.settings
+    pages: t.admin.nav.pages,
+    media: t.admin.nav.media,
+    users: t.admin.nav.users,
+    blog: t.admin.nav.blog,
+    analytics: t.admin.nav.analytics,
+    settings: t.admin.nav.settings,
   };
-  
-  return labels[last] || (last.charAt(0).toUpperCase() + last.slice(1).replace(/-/g, " "));
+
+  return labels[last] || last.charAt(0).toUpperCase() + last.slice(1).replace(/-/g, " ");
 }

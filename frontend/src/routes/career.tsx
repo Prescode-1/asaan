@@ -7,7 +7,10 @@ import { TRANSLATIONS } from "@/i18n/translations";
 
 export const Route = createFileRoute("/career")({
   head: () => {
-    const lang = (typeof window !== "undefined" && window.localStorage.getItem("asaan-lang") === "en") ? "en" : "de";
+    const lang =
+      typeof window !== "undefined" && window.localStorage.getItem("asaan-lang") === "en"
+        ? "en"
+        : "de";
     const t = TRANSLATIONS[lang];
     return {
       meta: [
@@ -29,7 +32,7 @@ function CareerPage() {
       <SiteHeader />
       <section className="mx-auto max-w-5xl px-5 md:px-8 pt-14 pb-20">
         <span className="chip-soft">{t.career.chip}</span>
-        <h1 className="mt-5 font-display font-bold tracking-tight text-5xl md:text-6xl leading-[1]">
+        <h1 className="mt-5 font-display font-bold tracking-tight text-5xl md:text-6xl leading-none">
           {t.career.title}
         </h1>
         <p className="mt-6 max-w-2xl text-muted-foreground text-lg leading-relaxed">
@@ -41,14 +44,18 @@ function CareerPage() {
             <Sparkles size={22} />
           </div>
           <h2 className="mt-5 text-2xl md:text-3xl font-bold">{t.career.no_roles}</h2>
-          <p className="mt-3 text-muted-foreground max-w-lg mx-auto">
-            {t.career.no_roles_sub}
-          </p>
-          <a href="mailto:careers@asaan.agency" className="cta-arrow mt-7 inline-flex">
-            {t.career.btn} <span className="arrow"><Mail size={14} /></span>
+          <p className="mt-4 text-muted-foreground">{t.career.no_roles_sub}</p>
+          <a href={`mailto:${t.career.email}`} className="cta-arrow mt-8">
+            {t.career.cta_email}{" "}
+            <span className="arrow">
+              <Mail size={14} />
+            </span>
           </a>
           <p className="mt-4 text-xs text-muted-foreground">
-            {t.career.or}<Link to="/contact" className="story-link">{t.career.contact}</Link>.
+            {t.career.or}
+            <Link to="/contact" className="story-link">
+              {t.career.contact}
+            </Link>.
           </p>
         </div>
       </section>

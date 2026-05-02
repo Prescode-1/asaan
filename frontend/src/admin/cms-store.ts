@@ -75,9 +75,25 @@ const seedHomeSections = (): Section[] => [
     enabled: true,
     fields: [
       { id: "chip", label: "Eyebrow chip", type: "text", value: "Pay-per-Appointment Wachstum" },
-      { id: "title", label: "Headline", type: "textarea", value: "Bauen Sie einen zweiten Vertriebskanal — vorhersehbar." },
-      { id: "sub", label: "Subline", type: "textarea", value: "asaan entwickelt ein komplettes Wachstumssystem für ambitionierte B2B-Unternehmen — Google Ads, Meta Ads & KI-Lead-Nurturing — im Pay-per-Appointment-Modell." },
-      { id: "cta_primary", label: "Primary CTA", type: "text", value: "Kostenloses Gespräch buchen" },
+      {
+        id: "title",
+        label: "Headline",
+        type: "textarea",
+        value: "Bauen Sie einen zweiten Vertriebskanal — vorhersehbar.",
+      },
+      {
+        id: "sub",
+        label: "Subline",
+        type: "textarea",
+        value:
+          "asaan entwickelt ein komplettes Wachstumssystem für ambitionierte B2B-Unternehmen — Google Ads, Meta Ads & KI-Lead-Nurturing — im Pay-per-Appointment-Modell.",
+      },
+      {
+        id: "cta_primary",
+        label: "Primary CTA",
+        type: "text",
+        value: "Kostenloses Gespräch buchen",
+      },
       { id: "cta_secondary", label: "Secondary CTA", type: "text", value: "So funktioniert's" },
       { id: "video", label: "Hero video", type: "video", value: "" },
       { id: "poster", label: "Video poster", type: "image", value: "" },
@@ -107,8 +123,18 @@ const seedHomeSections = (): Section[] => [
     enabled: true,
     fields: [
       { id: "chip", label: "Chip", type: "text", value: "So bezahlen Sie" },
-      { id: "title", label: "Title", type: "textarea", value: "Sie zahlen nur für gebuchte Termine — sonst nichts." },
-      { id: "sub", label: "Subtitle", type: "textarea", value: "Keine Setup-Kosten. Kein Retainer. Kein Risiko." },
+      {
+        id: "title",
+        label: "Title",
+        type: "textarea",
+        value: "Sie zahlen nur für gebuchte Termine — sonst nichts.",
+      },
+      {
+        id: "sub",
+        label: "Subtitle",
+        type: "textarea",
+        value: "Keine Setup-Kosten. Kein Retainer. Kein Risiko.",
+      },
       { id: "cta", label: "CTA", type: "text", value: "Modell ansehen" },
     ],
     list: {
@@ -118,8 +144,14 @@ const seedHomeSections = (): Section[] => [
         { id: "d", label: "Description", type: "textarea" },
       ],
       items: [
-        { id: "1", fields: { t: "Volle Transparenz", d: "Sie sehen jeden Termin, jede Quelle, jeden Euro." } },
-        { id: "2", fields: { t: "Echte Verantwortung", d: "Wir verdienen nur, wenn Sie wachsen." } },
+        {
+          id: "1",
+          fields: { t: "Volle Transparenz", d: "Sie sehen jeden Termin, jede Quelle, jeden Euro." },
+        },
+        {
+          id: "2",
+          fields: { t: "Echte Verantwortung", d: "Wir verdienen nur, wenn Sie wachsen." },
+        },
       ],
     },
   },
@@ -129,7 +161,12 @@ const seedHomeSections = (): Section[] => [
     enabled: true,
     fields: [
       { id: "chip", label: "Chip", type: "text", value: "Unsere Leistungen" },
-      { id: "title", label: "Title", type: "textarea", value: "Ein integriertes System — keine Einzelmaßnahmen." },
+      {
+        id: "title",
+        label: "Title",
+        type: "textarea",
+        value: "Ein integriertes System — keine Einzelmaßnahmen.",
+      },
     ],
     list: {
       label: "Services",
@@ -140,9 +177,33 @@ const seedHomeSections = (): Section[] => [
         { id: "url", label: "Link", type: "url" },
       ],
       items: [
-        { id: "1", fields: { title: "Google Ads", desc: "Suchanfragen mit Kaufabsicht in Termine umwandeln.", image: "", url: "/services" } },
-        { id: "2", fields: { title: "Meta Ads", desc: "Skalierbare Creative-Pipeline für Reels & Stories.", image: "", url: "/services" } },
-        { id: "3", fields: { title: "KI Lead Nurturing", desc: "24/7 Follow-ups die wirken wie ein 3-Personen-SDR-Team.", image: "", url: "/services" } },
+        {
+          id: "1",
+          fields: {
+            title: "Google Ads",
+            desc: "Suchanfragen mit Kaufabsicht in Termine umwandeln.",
+            image: "",
+            url: "/services",
+          },
+        },
+        {
+          id: "2",
+          fields: {
+            title: "Meta Ads",
+            desc: "Skalierbare Creative-Pipeline für Reels & Stories.",
+            image: "",
+            url: "/services",
+          },
+        },
+        {
+          id: "3",
+          fields: {
+            title: "KI Lead Nurturing",
+            desc: "24/7 Follow-ups die wirken wie ein 3-Personen-SDR-Team.",
+            image: "",
+            url: "/services",
+          },
+        },
       ],
     },
   },
@@ -152,7 +213,12 @@ const seedHomeSections = (): Section[] => [
     enabled: true,
     fields: [
       { id: "chip", label: "Chip", type: "text", value: "Vertraut von Gründern" },
-      { id: "title", label: "Title", type: "textarea", value: "Unternehmen, die mit dem asaan-System wachsen." },
+      {
+        id: "title",
+        label: "Title",
+        type: "textarea",
+        value: "Unternehmen, die mit dem asaan-System wachsen.",
+      },
     ],
     list: {
       label: "Clients",
@@ -186,9 +252,33 @@ const seedHomeSections = (): Section[] => [
         { id: "photo", label: "Photo", type: "image" },
       ],
       items: [
-        { id: "1", fields: { name: "Edriss", role: "Wachstumsarchitekt", bio: "Aufbau profitabler Akquisitionssysteme.", photo: "" } },
-        { id: "2", fields: { name: "Josef", role: "Performance-Architekt", bio: "Daten- und Conversion-Operationen.", photo: "" } },
-        { id: "3", fields: { name: "Ojo", role: "Creative-Architekt", bio: "Storytelling, das in der Pipeline ankommt.", photo: "" } },
+        {
+          id: "1",
+          fields: {
+            name: "Edriss",
+            role: "Wachstumsarchitekt",
+            bio: "Aufbau profitabler Akquisitionssysteme.",
+            photo: "",
+          },
+        },
+        {
+          id: "2",
+          fields: {
+            name: "Josef",
+            role: "Performance-Architekt",
+            bio: "Daten- und Conversion-Operationen.",
+            photo: "",
+          },
+        },
+        {
+          id: "3",
+          fields: {
+            name: "Ojo",
+            role: "Creative-Architekt",
+            bio: "Storytelling, das in der Pipeline ankommt.",
+            photo: "",
+          },
+        },
       ],
     },
   },
@@ -207,8 +297,20 @@ const seedHomeSections = (): Section[] => [
         { id: "a", label: "Answer", type: "textarea" },
       ],
       items: [
-        { id: "1", fields: { q: "Wie funktioniert Pay-per-Appointment?", a: "Sie zahlen nur für tatsächlich gebuchte Termine, die unseren Qualitätskriterien entsprechen." } },
-        { id: "2", fields: { q: "Wie lange dauert das Onboarding?", a: "Typischerweise 14 Tage von Kickoff bis erstem Termin." } },
+        {
+          id: "1",
+          fields: {
+            q: "Wie funktioniert Pay-per-Appointment?",
+            a: "Sie zahlen nur für tatsächlich gebuchte Termine, die unseren Qualitätskriterien entsprechen.",
+          },
+        },
+        {
+          id: "2",
+          fields: {
+            q: "Wie lange dauert das Onboarding?",
+            a: "Typischerweise 14 Tage von Kickoff bis erstem Termin.",
+          },
+        },
       ],
     },
   },
@@ -227,7 +329,12 @@ const seedHomeSections = (): Section[] => [
     name: "Final CTA",
     enabled: true,
     fields: [
-      { id: "title", label: "Title", type: "textarea", value: "Bereit für vorhersehbares Wachstum?" },
+      {
+        id: "title",
+        label: "Title",
+        type: "textarea",
+        value: "Bereit für vorhersehbares Wachstum?",
+      },
       { id: "cta", label: "Button", type: "text", value: "Lass uns reden" },
     ],
   },
@@ -235,43 +342,95 @@ const seedHomeSections = (): Section[] => [
 
 const DEFAULT_STATE: CmsState = {
   pages: [
-    { slug: "/", title: "Home", seoTitle: "asaan — Pay-per-Appointment Agentur", seoDescription: "Vorhersehbare Termine für ambitionierte B2B-Unternehmen.", sections: seedHomeSections() },
     {
-      slug: "/about", title: "Über uns", seoTitle: "Über asaan",
+      slug: "/",
+      title: "Home",
+      seoTitle: "asaan — Pay-per-Appointment Agentur",
+      seoDescription: "Vorhersehbare Termine für ambitionierte B2B-Unternehmen.",
+      sections: seedHomeSections(),
+    },
+    {
+      slug: "/about",
+      title: "Über uns",
+      seoTitle: "Über asaan",
       seoDescription: "Drei Architekten, ein Wachstumssystem.",
       sections: [
-        { id: "intro", name: "Intro", enabled: true, fields: [
-          { id: "title", label: "Title", type: "textarea", value: "Wir sind asaan." },
-          { id: "body", label: "Body", type: "textarea", value: "Eine Wachstumsagentur ohne Retainer-Spiele." },
-          { id: "image", label: "Hero image", type: "image", value: "" },
-        ]},
-        { id: "values", name: "Werte", enabled: true, fields: [{ id: "title", label: "Title", type: "text", value: "Was uns leitet" }] },
+        {
+          id: "intro",
+          name: "Intro",
+          enabled: true,
+          fields: [
+            { id: "title", label: "Title", type: "textarea", value: "Wir sind asaan." },
+            {
+              id: "body",
+              label: "Body",
+              type: "textarea",
+              value: "Eine Wachstumsagentur ohne Retainer-Spiele.",
+            },
+            { id: "image", label: "Hero image", type: "image", value: "" },
+          ],
+        },
+        {
+          id: "values",
+          name: "Werte",
+          enabled: true,
+          fields: [{ id: "title", label: "Title", type: "text", value: "Was uns leitet" }],
+        },
       ],
     },
     {
-      slug: "/services", title: "Leistungen", seoTitle: "Leistungen — asaan",
+      slug: "/services",
+      title: "Leistungen",
+      seoTitle: "Leistungen — asaan",
       seoDescription: "Google Ads, Meta Ads & KI-Lead-Nurturing.",
       sections: [
-        { id: "hero", name: "Hero", enabled: true, fields: [
-          { id: "title", label: "Title", type: "textarea", value: "Ein System für vorhersehbares Wachstum." },
-          { id: "sub", label: "Subtitle", type: "textarea", value: "Drei Säulen, ein Ergebnis: gebuchte Termine." },
-        ]},
+        {
+          id: "hero",
+          name: "Hero",
+          enabled: true,
+          fields: [
+            {
+              id: "title",
+              label: "Title",
+              type: "textarea",
+              value: "Ein System für vorhersehbares Wachstum.",
+            },
+            {
+              id: "sub",
+              label: "Subtitle",
+              type: "textarea",
+              value: "Drei Säulen, ein Ergebnis: gebuchte Termine.",
+            },
+          ],
+        },
       ],
     },
     {
-      slug: "/contact", title: "Kontakt", seoTitle: "Kontakt — asaan",
+      slug: "/contact",
+      title: "Kontakt",
+      seoTitle: "Kontakt — asaan",
       seoDescription: "Buchen Sie ein kostenloses Strategiegespräch.",
       sections: [
-        { id: "form", name: "Formular", enabled: true, fields: [
-          { id: "title", label: "Title", type: "text", value: "Lass uns reden." },
-        ]},
+        {
+          id: "form",
+          name: "Formular",
+          enabled: true,
+          fields: [{ id: "title", label: "Title", type: "text", value: "Lass uns reden." }],
+        },
       ],
     },
     {
-      slug: "/career", title: "Karriere", seoTitle: "Karriere — asaan",
+      slug: "/career",
+      title: "Karriere",
+      seoTitle: "Karriere — asaan",
       seoDescription: "Werde Teil des asaan-Teams.",
       sections: [
-        { id: "openings", name: "Offene Stellen", enabled: true, fields: [{ id: "title", label: "Title", type: "text", value: "Aktuelle Stellen" }] },
+        {
+          id: "openings",
+          name: "Offene Stellen",
+          enabled: true,
+          fields: [{ id: "title", label: "Title", type: "text", value: "Aktuelle Stellen" }],
+        },
       ],
     },
   ],
@@ -300,19 +459,29 @@ function load(): CmsState {
 }
 
 function save(state: CmsState) {
-  try { window.localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* quota */ }
+  try {
+    window.localStorage.setItem(KEY, JSON.stringify(state));
+  } catch {
+    /* quota */
+  }
 }
 
 function loadMedia(): MediaItem[] {
   if (typeof window === "undefined") return [];
   try {
     const raw = window.localStorage.getItem(MEDIA_KEY);
-    return raw ? JSON.parse(raw) as MediaItem[] : [];
-  } catch { return []; }
+    return raw ? (JSON.parse(raw) as MediaItem[]) : [];
+  } catch {
+    return [];
+  }
 }
 
 function saveMedia(items: MediaItem[]) {
-  try { window.localStorage.setItem(MEDIA_KEY, JSON.stringify(items)); } catch { /* quota */ }
+  try {
+    window.localStorage.setItem(MEDIA_KEY, JSON.stringify(items));
+  } catch {
+    /* quota */
+  }
 }
 
 // ───────── hooks ─────────
@@ -321,7 +490,10 @@ export function useCms() {
   const [state, setState] = useState<CmsState>(DEFAULT_STATE);
   const [hydrated, setHydrated] = useState(false);
 
-  useEffect(() => { setState(load()); setHydrated(true); }, []);
+  useEffect(() => {
+    setState(load());
+    setHydrated(true);
+  }, []);
 
   const persist = useCallback((updater: (s: CmsState) => CmsState) => {
     setState((cur) => {
@@ -330,7 +502,9 @@ export function useCms() {
       // Mirror WhatsApp number to its dedicated key for the floating button.
       try {
         window.localStorage.setItem("asaan-whatsapp", next.settings.whatsappNumber);
-      } catch { /* ignore */ }
+      } catch {
+        /* ignore */
+      }
       return next;
     });
   }, []);
@@ -347,7 +521,10 @@ export function useMedia() {
   const [items, setItems] = useState<MediaItem[]>([]);
   const [hydrated, setHydrated] = useState(false);
 
-  useEffect(() => { setItems(loadMedia()); setHydrated(true); }, []);
+  useEffect(() => {
+    setItems(loadMedia());
+    setHydrated(true);
+  }, []);
 
   const add = useCallback(async (file: File) => {
     const dataUrl = await fileToDataUrl(file);
