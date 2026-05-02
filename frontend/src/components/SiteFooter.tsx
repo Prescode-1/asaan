@@ -1,0 +1,79 @@
+import { Link } from "@tanstack/react-router";
+import { Mail, Linkedin, Instagram } from "lucide-react";
+import { Logo } from "./Logo";
+import { useLang } from "@/i18n/LangContext";
+import { useCms } from "@/admin/cms-store";
+
+export function SiteFooter() {
+  const { t } = useLang();
+  const { state } = useCms();
+  const settings = state.settings;
+
+  return (
+    <footer className="mt-24 border-t border-border bg-background">
+      <div className="mx-auto max-w-7xl px-5 md:px-8 py-14 grid gap-10 md:grid-cols-4">
+        <div className="md:col-span-2">
+          <Logo />
+          <p className="mt-4 max-w-sm text-sm text-muted-foreground">{t.footer.tagline}</p>
+          <a
+            href={`mailto:${settings.email}`}
+            className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground"
+          >
+            <Mail size={16} className="text-primary" />{settings.email}
+          </a>
+          <div className="mt-4 flex items-center gap-3">
+            {settings.linkedin && (
+              <a
+                href={settings.linkedin}
+                target="_blank" rel="noreferrer"
+                className="p-2 rounded-full border border-border hover:bg-card transition"
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={16} />
+              </a>
+            )}
+            {settings.instagram && (
+              <a
+                href={settings.instagram}
+                target="_blank" rel="noreferrer"
+                className="p-2 rounded-full border border-border hover:bg-card transition"
+                aria-label="Instagram"
+              >
+                <Instagram size={16} />
+              </a>
+            )}
+          </div>
+        </div>
+
+        <div>
+          <h4 className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+            {t.footer.company}
+          </h4>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            <li><Link to="/services" className="hover:text-primary transition">{t.nav.services}</Link></li>
+            <li><Link to="/about" className="hover:text-primary transition">{t.nav.about}</Link></li>
+            <li><Link to="/career" className="hover:text-primary transition">{t.nav.careers}</Link></li>
+            <li><Link to="/contact" className="hover:text-primary transition">{t.nav.contact}</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+            {t.footer.legal}
+          </h4>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            <li><Link to="/imprint" className="hover:text-primary transition">{t.legal.imprint_title}</Link></li>
+            <li><Link to="/privacy" className="hover:text-primary transition">{t.legal.privacy_title}</Link></li>
+            <li><Link to="/terms" className="hover:text-primary transition">{t.legal.terms_title}</Link></li>
+          </ul>
+        </div>
+      </div>
+      <div className="border-t border-border">
+        <div className="mx-auto max-w-7xl px-5 md:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-muted-foreground">
+          <p>© {new Date().getFullYear()} asaan. {t.footer.rights}</p>
+          <p>#tothemoooonnnnn 🚀</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

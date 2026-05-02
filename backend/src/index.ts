@@ -1,0 +1,60 @@
+import express from "express";
+import cors from "cors";
+import dotenv from "dotenv";
+import { connectDB } from "./db";
+import authRoutes from "./routes/auth";
+import pagesRoutes from "./routes/pages";
+import settingsRoutes from "./routes/settings";
+import mediaRoutes from "./routes/media";
+import blogRoutes from "./routes/blog";
+import usersRoutes from "./routes/users";
+import leadsRoutes from "./routes/leads";
+import analyticsRoutes from "./routes/analytics";
+import { errorHandler } from "./middleware/error";
+
+dotenv.config();
+
+const app = express();
+const PORT = process.env.PORT || 4000;
+
+// ── Middleware ──────────────────────────────────────────────────────────────
+app.use(
+  cors({
+    origin: process.env.FRONTEND_URL || "http://localhost:3000",
+    credentials: true,
+  })
+);
+app.use(express.json({ limit: "50mb" }));
+app.use(express.urlencoded({ extended: true, limit: "50mb" }));
+
+// ── Health check ────────────────────────────────────────────────────────────
+app.get("/api/health", (_req, res) => {
+  res.json({ status: "ok", timestamp: new Date().toISOString() });
+});
+
+// ── Routes ──────────────────────────────────────────────────────────────────
+app.use("/api/auth", authRoutes);
+app.use("/api/pages", pagesRoutes);
+app.use("/api/settings", settingsRoutes);
+app.use("/api/media", mediaRoutes);
+app.use("/api/blog", blogRoutes);
+app.use("/api/users", usersRoutes);
+app.use("/api/leads", leadsRoutes);
+app.use("/api/analytics", analyticsRoutes);
+
+// ── Error handler (must be last) ────────────────────────────────────────────
+app.use(errorHandler);
+
+// ── Start ────────────────────────────────────────────────────────────────────
+if (process.env.NODE_ENV !== "production") {
+  connectDB().then(() => {
+    app.listen(PORT, () => {
+      console.log(`🚀 asaan backend running → http://localhost:${PORT}`);
+      console.log(`   Health: http://localhost:${PORT}/api/health`);
+    });
+  });
+} else {
+  connectDB();
+}
+
+export default app;
