@@ -26,8 +26,9 @@ export function SiteHeader() {
   ] as const;
 
   return (
+    <>
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
         scrolled
           ? "backdrop-blur-md bg-background/70 border-b border-border py-2"
           : "bg-transparent py-4"
@@ -94,5 +95,8 @@ export function SiteHeader() {
         </div>
       )}
     </header>
+      {/* Spacer to push content below the fixed navbar */}
+      <div className="h-[90px] md:h-[120px]" />
+    </>
   );
 }
