@@ -6,9 +6,16 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { useLang } from "@/i18n/LangContext";
 
 export function SiteHeader() {
+  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { location } = useRouterState();
   const { t } = useLang();
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const NAV = [
     { to: "/", label: t.nav.home },
@@ -20,7 +27,11 @@ export function SiteHeader() {
 
   return (
     <header
-      className="relative z-50 bg-transparent"
+      className={`sticky top-0 z-50 transition-all duration-300 ${
+        scrolled
+          ? "backdrop-blur-md bg-background/70 border-b border-border py-2"
+          : "bg-transparent py-4"
+      }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[90px] md:h-[120px] flex items-center justify-between gap-3">
         <Link to="/" className="flex items-center gap-2 shrink-0">

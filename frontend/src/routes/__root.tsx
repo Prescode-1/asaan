@@ -36,6 +36,7 @@ function RootComponent() {
     <LangProvider>
       <Outlet />
       {!isAdmin && <WhatsAppFloat />}
+      {!isAdmin && <ScrollToTop />}
     </LangProvider>
   );
 }
