@@ -55,7 +55,7 @@ export function TeamSection() {
             transition={{ duration: 0.5, delay: i * 0.1 }}
             className="group rounded-3xl bg-card border border-border overflow-hidden"
           >
-            <div className="aspect-[4/5] overflow-hidden bg-muted">
+            <div className="aspect-4/5 overflow-hidden bg-muted">
               <img
                 src={m.img}
                 alt={`${m.name}, ${m.role} at asaan`}
@@ -85,12 +85,12 @@ export function TeamSection() {
       </div>
 
       <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
-        <div className="aspect-[16/10] rounded-3xl overflow-hidden">
+        <div className="aspect-16/10 rounded-3xl overflow-hidden">
           <img src={collab} alt="asaan team collaborating in the studio"
                width={1280} height={800} loading="lazy"
                className="h-full w-full object-cover" />
         </div>
-        <div className="aspect-[16/10] rounded-3xl overflow-hidden">
+        <div className="aspect-16/10 rounded-3xl overflow-hidden">
           <img src={meeting} alt="asaan strategy session"
                width={1280} height={800} loading="lazy"
                className="h-full w-full object-cover" />

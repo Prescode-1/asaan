@@ -77,7 +77,7 @@ export function SocialProof() {
             {[...CLIENTS, ...CLIENTS].map((c, idx) => (
               <article
                 key={`${c.company}-${idx}`}
-                className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-[var(--shadow-card)] transition"
+                className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition"
               >
                 <div className="flex items-center gap-3">
                   <div className="h-12 w-12 rounded-2xl bg-foreground text-background flex items-center justify-center font-display font-bold text-base">
@@ -96,7 +96,7 @@ export function SocialProof() {
                   {c.creatives.map((cv, k) => (
                     <div
                       key={k}
-                      className={`aspect-[9/12] rounded-xl bg-gradient-to-br ${toneClass[cv.tone]} border border-border flex items-end p-3 text-[11px] font-medium`}
+                      className={`aspect-9/12 rounded-xl bg-linear-to-br ${toneClass[cv.tone]} border border-border flex items-end p-3 text-[11px] font-medium`}
                     >
                       {cv.label}
                     </div>
@@ -108,8 +108,8 @@ export function SocialProof() {
         </div>
         
         {/* Gradient overlays to fade the edges */}
-        <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-background to-transparent pointer-events-none z-10" />
-        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-background to-transparent pointer-events-none z-10" />
+        <div className="absolute inset-y-0 left-0 w-24 bg-linear-to-r from-background to-transparent pointer-events-none z-10" />
+        <div className="absolute inset-y-0 right-0 w-24 bg-linear-to-l from-background to-transparent pointer-events-none z-10" />
       </div>
     </section>
   );

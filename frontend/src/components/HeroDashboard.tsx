@@ -4,13 +4,19 @@ import { LineChart, Line, ResponsiveContainer, Area, AreaChart } from "recharts"
 import { useLang } from "@/i18n/LangContext";
 
 const sales = [
-  { v: 12 }, { v: 18 }, { v: 14 }, { v: 26 }, { v: 22 },
-  { v: 34 }, { v: 30 }, { v: 42 }, { v: 38 }, { v: 52 },
+  { v: 12 },
+  { v: 18 },
+  { v: 14 },
+  { v: 26 },
+  { v: 22 },
+  { v: 34 },
+  { v: 30 },
+  { v: 42 },
+  { v: 38 },
+  { v: 52 },
 ];
 
-const orders = [
-  { v: 4 }, { v: 8 }, { v: 6 }, { v: 12 }, { v: 10 }, { v: 16 }, { v: 14 },
-];
+const orders = [{ v: 4 }, { v: 8 }, { v: 6 }, { v: 12 }, { v: 10 }, { v: 16 }, { v: 14 }];
 
 export function HeroDashboard() {
   const { t } = useLang();
@@ -38,7 +44,13 @@ export function HeroDashboard() {
                   <stop offset="100%" stopColor="oklch(0.83 0.16 85)" stopOpacity={0} />
                 </linearGradient>
               </defs>
-              <Area type="monotone" dataKey="v" stroke="oklch(0.55 0.13 70)" strokeWidth={2} fill="url(#g1)" />
+              <Area
+                type="monotone"
+                dataKey="v"
+                stroke="oklch(0.55 0.13 70)"
+                strokeWidth={2}
+                fill="url(#g1)"
+              />
             </AreaChart>
           </ResponsiveContainer>
         </div>
@@ -55,11 +67,19 @@ export function HeroDashboard() {
           <Calendar size={12} className="text-primary" /> {t.hero.dashboard.pipeline}
         </div>
         <p className="mt-1 text-2xl md:text-3xl font-display font-bold tracking-tight">€12.5k</p>
-        <p className="text-[10px] md:text-[11px] text-muted-foreground">{t.hero.dashboard.qualified}</p>
+        <p className="text-[10px] md:text-[11px] text-muted-foreground">
+          {t.hero.dashboard.qualified}
+        </p>
         <div className="mt-2 h-9 md:h-10">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={orders}>
-              <Line type="monotone" dataKey="v" stroke="oklch(0.55 0.13 70)" strokeWidth={2} dot={false} />
+              <Line
+                type="monotone"
+                dataKey="v"
+                stroke="oklch(0.55 0.13 70)"
+                strokeWidth={2}
+                dot={false}
+              />
             </LineChart>
           </ResponsiveContainer>
         </div>
