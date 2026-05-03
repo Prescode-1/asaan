@@ -16,8 +16,7 @@ import heroVideo from "@/assets/video/hero-marketing.mp4";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
-export const Route = createFileRoute("/")(
-  {
+export const Route = createFileRoute("/")({
   head: () => {
     // Basic detection for head function (non-hook context)
     const lang =
