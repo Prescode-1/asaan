@@ -1,12 +1,11 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { useLang } from "@/i18n/LangContext";
 
 export function SiteHeader() {
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { location } = useRouterState();
   const { t } = useLang();
@@ -19,20 +18,9 @@ export function SiteHeader() {
     { to: "/contact", label: t.nav.contact },
   ] as const;
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   return (
     <header
-      className={`sticky top-0 z-50 transition-all ${
-        scrolled
-          ? "backdrop-blur-md bg-background/80 border-b border-border"
-          : "bg-transparent"
-      }`}
+      className="relative z-50 bg-transparent"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[68px] md:h-[72px] flex items-center justify-between gap-3">
         <Link to="/" className="flex items-center gap-2 shrink-0">
