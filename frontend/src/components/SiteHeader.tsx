@@ -58,10 +58,12 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <LanguageSwitcher />
-          <Link to="/contact" className="hidden lg:inline-flex cta-arrow">
-            {t.nav.cta}
-            <span className="arrow"><ArrowUpRight size={16} /></span>
-          </Link>
+          <div className="hidden lg:block">
+            <Link to="/contact" className="cta-arrow">
+              {t.nav.cta}
+              <span className="arrow"><ArrowUpRight size={16} /></span>
+            </Link>
+          </div>
           <button
             className="lg:hidden p-2 rounded-full bg-card border border-border"
             onClick={() => setOpen((v) => !v)}
