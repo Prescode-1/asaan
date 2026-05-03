@@ -68,9 +68,7 @@ export function CookieConsent() {
             </div>
             <div>
               <h3 className="text-sm font-semibold">{text.title}</h3>
-              <p className="mt-1 text-xs text-muted-foreground leading-relaxed">
-                {text.body}
-              </p>
+              <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{text.body}</p>
             </div>
           </div>
 

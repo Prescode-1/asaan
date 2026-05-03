@@ -46,7 +46,7 @@ export function ServiceGrid() {
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
               className="group rounded-3xl bg-card border border-border p-6 hover-glow transition-all cursor-default"
             >
-              <div className="h-12 w-12 rounded-2xl bg-primary flex items-center justify-center shadow-[var(--shadow-glow)] group-hover:animate-glow-pulse transition-all">
+              <div className="h-12 w-12 rounded-2xl bg-primary flex items-center justify-center shadow-(--shadow-glow) group-hover:animate-glow-pulse transition-all">
                 <Icon size={20} className="text-foreground" />
               </div>
               <h3 className="mt-5 text-lg font-semibold">{s.t}</h3>
