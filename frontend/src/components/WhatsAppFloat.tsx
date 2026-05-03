@@ -1,14 +1,12 @@
 import { useState } from "react";
 import { MessageCircle, X } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
-import { useCms } from "@/admin/cms-store";
 
 export function WhatsAppFloat() {
   const { t } = useLang();
-  const { state } = useCms();
   const [open, setOpen] = useState(false);
 
-  const number = state.settings.whatsappNumber;
+  const number = "4915123456789"; // Default stable number
   const { greeting, heading, sub, cta } = t.whatsapp;
 
   const link = `https://wa.me/${number}?text=${encodeURIComponent(greeting)}`;

@@ -2,12 +2,15 @@ import { Link } from "@tanstack/react-router";
 import { Mail, Linkedin, Instagram } from "lucide-react";
 import { Logo } from "./Logo";
 import { useLang } from "@/i18n/LangContext";
-import { useCms } from "@/admin/cms-store";
 
 export function SiteFooter() {
   const { t } = useLang();
-  const { state } = useCms();
-  const settings = state.settings;
+  
+  const settings = {
+    email: "hello@asaan.agency",
+    linkedin: "https://www.linkedin.com/company/a-saan/",
+    instagram: ""
+  };
 
   return (
     <footer className="mt-24 border-t border-border bg-background">

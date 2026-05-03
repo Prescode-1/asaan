@@ -13,7 +13,6 @@ import {
 } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
-import { useCms } from "@/admin/cms-store";
 
 import { API_BASE_URL } from "@/lib/api";
 
@@ -41,8 +40,13 @@ function ContactPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const { t, lang } = useLang();
-  const { state } = useCms();
-  const settings = state.settings;
+  
+  const settings = {
+    whatsappNumber: "4915123456789",
+    email: "hello@asaan.agency",
+    linkedin: "https://www.linkedin.com/company/a-saan/",
+    instagram: "https://www.instagram.com/a.saan.agency"
+  };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
