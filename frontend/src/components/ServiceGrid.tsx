@@ -2,6 +2,20 @@ import { motion } from "framer-motion";
 import { Search, Megaphone, Bot, Workflow } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
+const cardVariants = {
+  hidden: { opacity: 0, y: 30, scale: 0.96 },
+  visible: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: {
+      duration: 0.5,
+      delay: i * 0.1,
+      ease: [0.25, 0.46, 0.45, 0.94],
+    },
+  }),
+};
+
 export function ServiceGrid() {
   const { t } = useLang();
   const ICONS = [Search, Megaphone, Bot, Workflow];
@@ -24,17 +38,21 @@ export function ServiceGrid() {
           return (
             <motion.div
               key={s.t}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              custom={i}
+              variants={cardVariants}
+              initial="hidden"
+              whileInView="visible"
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
-              className="group rounded-3xl bg-card border border-border p-6 hover:shadow-[var(--shadow-card)] transition-all hover:-translate-y-1"
+              whileHover={{ y: -8, transition: { duration: 0.25 } }}
+              className="group rounded-3xl bg-card border border-border p-6 hover-glow transition-all cursor-default"
             >
-              <div className="h-12 w-12 rounded-2xl bg-primary flex items-center justify-center shadow-[var(--shadow-glow)]">
+              <div className="h-12 w-12 rounded-2xl bg-primary flex items-center justify-center shadow-[var(--shadow-glow)] group-hover:animate-glow-pulse transition-all">
                 <Icon size={20} className="text-foreground" />
               </div>
               <h3 className="mt-5 text-lg font-semibold">{s.t}</h3>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{s.d}</p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {s.d}
+              </p>
             </motion.div>
           );
         })}
