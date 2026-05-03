@@ -8,9 +8,27 @@ import meeting from "@/assets/team-meeting.jpg";
 import { useLang } from "@/i18n/LangContext";
 
 const TEAM = [
-  { name: "Edriss", role: "Architect · Performance & Strategy", img: edriss },
-  { name: "Josef", role: "Architect · Sales Systems & Client Success", img: josef },
-  { name: "Ojo", role: "Architect · Lead Nurturing & AI Automations", img: ojo },
+  { 
+    name: "Edriss", 
+    role: "Architect · Performance & Strategy", 
+    img: edriss,
+    linkedin: "https://linkedin.com/in/edriss-akbari",
+    instagram: "https://www.instagram.com/edi.akba"
+  },
+  { 
+    name: "Josef", 
+    role: "Architect · Sales Systems & Client Success", 
+    img: josef,
+    linkedin: "https://linkedin.com/in/josef-alihossein",
+    instagram: "https://www.instagram.com/yusefa20_"
+  },
+  { 
+    name: "Ojo", 
+    role: "Architect · Lead Nurturing & AI Automations", 
+    img: ojo,
+    linkedin: "https://linkedin.com/in/precious-ukwedeh-a5903a353",
+    instagram: "https://www.instagram.com/pres.code"
+  },
 ];
 
 export function TeamSection() {
@@ -52,12 +70,12 @@ export function TeamSection() {
                 <p className="mt-1 text-xs md:text-sm text-muted-foreground">{m.role}</p>
               </div>
               <div className="flex items-center gap-2">
-                <a href="https://www.linkedin.com/company/a-saan/" target="_blank" rel="noreferrer"
-                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label="LinkedIn">
+                <a href={m.linkedin} target="_blank" rel="noreferrer"
+                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label={`${m.name} LinkedIn`}>
                   <Linkedin size={14} />
                 </a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"
-                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label="Instagram">
+                <a href={m.instagram} target="_blank" rel="noreferrer"
+                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label={`${m.name} Instagram`}>
                   <Instagram size={14} />
                 </a>
               </div>
