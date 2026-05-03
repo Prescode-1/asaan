@@ -45,7 +45,7 @@ function ContactPage() {
     whatsappNumber: "4915123456789",
     email: "hello@asaan.agency",
     linkedin: "https://www.linkedin.com/company/a-saan/",
-    instagram: "https://www.instagram.com/a.saan.agency"
+    instagram: "https://www.instagram.com/asaan.co/"
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {

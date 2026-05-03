@@ -9,7 +9,7 @@ export function SiteFooter() {
   const settings = {
     email: "hello@asaan.agency",
     linkedin: "https://www.linkedin.com/company/a-saan/",
-    instagram: "https://www.instagram.com/a.saan.agency"
+    instagram: "https://www.instagram.com/asaan.co/"
   };
 
   return (
