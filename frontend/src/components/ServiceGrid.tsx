@@ -11,7 +11,7 @@ const cardVariants = {
     transition: {
       duration: 0.5,
       delay: i * 0.1,
-      ease: [0.25, 0.46, 0.45, 0.94],
+      ease: "easeOut",
     },
   }),
 };
@@ -50,9 +50,7 @@ export function ServiceGrid() {
                 <Icon size={20} className="text-foreground" />
               </div>
               <h3 className="mt-5 text-lg font-semibold">{s.t}</h3>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                {s.d}
-              </p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{s.d}</p>
             </motion.div>
           );
         })}
