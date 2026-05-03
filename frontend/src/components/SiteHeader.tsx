@@ -22,7 +22,7 @@ export function SiteHeader() {
     <header
       className="relative z-50 bg-transparent"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[160px] md:h-[220px] flex items-center justify-between gap-3">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[90px] md:h-[120px] flex items-center justify-between gap-3">
         <Link to="/" className="flex items-center gap-2 shrink-0">
           <Logo />
         </Link>

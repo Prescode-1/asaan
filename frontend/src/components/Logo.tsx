@@ -5,7 +5,7 @@ export function Logo({ className = "" }: { className?: string }) {
     <img 
       src={logoImg} 
       alt="asaan" 
-      className={`h-[120px] md:h-[160px] w-auto object-contain select-none ${className}`} 
+      className={`h-[60px] md:h-[80px] w-auto object-contain select-none ${className}`} 
     />
   );
 }
