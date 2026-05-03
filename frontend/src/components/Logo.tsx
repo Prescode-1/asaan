@@ -1,4 +1,4 @@
-import logoImg from "@/assets/logo-transparent.png";
+import logoImg from "@/assets/logo-final.png";
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
