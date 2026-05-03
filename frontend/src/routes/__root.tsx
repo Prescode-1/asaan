@@ -2,6 +2,8 @@ import { Outlet, Link, createRootRoute, useRouterState } from "@tanstack/react-r
 import { LangProvider } from "@/i18n/LangContext";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
+import { CookieConsent } from "@/components/CookieConsent";
 
 function NotFoundComponent() {
   return (
@@ -34,10 +36,13 @@ function RootComponent() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const isAdmin = pathname.startsWith("/admin");
   return (
-    <LangProvider>
-      <Outlet />
-      {!isAdmin && <WhatsAppFloat />}
-      {!isAdmin && <ScrollToTop />}
-    </LangProvider>
+    <ErrorBoundary>
+      <LangProvider>
+        <Outlet />
+        {!isAdmin && <WhatsAppFloat />}
+        {!isAdmin && <ScrollToTop />}
+        {!isAdmin && <CookieConsent />}
+      </LangProvider>
+    </ErrorBoundary>
   );
 }
