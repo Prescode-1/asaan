@@ -1,6 +1,7 @@
 import { Outlet, Link, createRootRoute, useRouterState } from "@tanstack/react-router";
 import { LangProvider } from "@/i18n/LangContext";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
+import { ScrollToTop } from "@/components/ScrollToTop";
 
 function NotFoundComponent() {
   return (
