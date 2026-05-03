@@ -31,14 +31,14 @@ export function CookieConsent() {
     lang === "de"
       ? {
           title: "Wir respektieren Ihre Privatsphäre",
-          body: "Wir verwenden Cookies, um Ihr Erlebnis zu verbessern. Mit „Akzeptieren" stimmen Sie der Nutzung von Cookies zu.",
+          body: 'Wir verwenden Cookies, um Ihr Erlebnis zu verbessern. Mit "Akzeptieren" stimmen Sie der Nutzung von Cookies zu.',
           accept: "Akzeptieren",
           decline: "Ablehnen",
           link: "Datenschutz",
         }
       : {
           title: "We respect your privacy",
-          body: "We use cookies to improve your experience. By clicking "Accept", you consent to the use of cookies.",
+          body: 'We use cookies to improve your experience. By clicking "Accept", you consent to the use of cookies.',
           accept: "Accept",
           decline: "Decline",
           link: "Privacy Policy",
