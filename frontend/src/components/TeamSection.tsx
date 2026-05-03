@@ -8,26 +8,26 @@ import meeting from "@/assets/team-meeting.jpg";
 import { useLang } from "@/i18n/LangContext";
 
 const TEAM = [
-  { 
-    name: "Edriss", 
-    role: "Architect · Performance & Strategy", 
+  {
+    name: "Edriss",
+    role: "Architect · Performance & Strategy",
     img: edriss,
     linkedin: "https://linkedin.com/in/edriss-akbari",
-    instagram: "https://www.instagram.com/edi.akba"
+    instagram: "https://www.instagram.com/edi.akba",
   },
-  { 
-    name: "Josef", 
-    role: "Architect · Sales Systems & Client Success", 
+  {
+    name: "Josef",
+    role: "Architect · Sales Systems & Client Success",
     img: josef,
     linkedin: "https://linkedin.com/in/josef-alihossein",
-    instagram: "https://www.instagram.com/yusefa20_"
+    instagram: "https://www.instagram.com/yusefa20_",
   },
-  { 
-    name: "Ojo", 
-    role: "Architect · Lead Nurturing & AI Automations", 
+  {
+    name: "Ojo",
+    role: "Architect · Lead Nurturing & AI Automations",
     img: ojo,
     linkedin: "https://linkedin.com/in/precious-ukwedeh-a5903a353",
-    instagram: "https://www.instagram.com/pres.code"
+    instagram: "https://www.instagram.com/pres.code",
   },
 ];
 
@@ -59,7 +59,8 @@ export function TeamSection() {
               <img
                 src={m.img}
                 alt={`${m.name}, ${m.role} at asaan`}
-                width={800} height={1024}
+                width={800}
+                height={1024}
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
               />
@@ -67,15 +68,27 @@ export function TeamSection() {
             <div className="p-5 md:p-6 flex items-start justify-between gap-4">
               <div>
                 <h3 className="text-lg md:text-xl font-semibold">{m.name}</h3>
-                <p className="mt-1 text-xs md:text-sm text-muted-foreground">{m.role}</p>
+                <p className="mt-1 text-xs md:text-sm text-muted-foreground">
+                  {m.role}
+                </p>
               </div>
               <div className="flex items-center gap-2">
-                <a href={m.linkedin} target="_blank" rel="noreferrer"
-                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label={`${m.name} LinkedIn`}>
+                <a
+                  href={m.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition"
+                  aria-label={`${m.name} LinkedIn`}
+                >
                   <Linkedin size={14} />
                 </a>
-                <a href={m.instagram} target="_blank" rel="noreferrer"
-                   className="p-2 rounded-full bg-background border border-border hover:bg-primary transition" aria-label={`${m.name} Instagram`}>
+                <a
+                  href={m.instagram}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition"
+                  aria-label={`${m.name} Instagram`}
+                >
                   <Instagram size={14} />
                 </a>
               </div>
@@ -86,14 +99,24 @@ export function TeamSection() {
 
       <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
         <div className="aspect-16/10 rounded-3xl overflow-hidden">
-          <img src={collab} alt="asaan team collaborating in the studio"
-               width={1280} height={800} loading="lazy"
-               className="h-full w-full object-cover" />
+          <img
+            src={collab}
+            alt="asaan team collaborating in the studio"
+            width={1280}
+            height={800}
+            loading="lazy"
+            className="h-full w-full object-cover"
+          />
         </div>
         <div className="aspect-16/10 rounded-3xl overflow-hidden">
-          <img src={meeting} alt="asaan strategy session"
-               width={1280} height={800} loading="lazy"
-               className="h-full w-full object-cover" />
+          <img
+            src={meeting}
+            alt="asaan strategy session"
+            width={1280}
+            height={800}
+            loading="lazy"
+            className="h-full w-full object-cover"
+          />
         </div>
       </div>
     </section>

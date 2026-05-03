@@ -46,7 +46,9 @@ export function SiteHeader() {
                 key={item.to}
                 to={item.to}
                 className={`text-sm font-medium tracking-wide story-link ${
-                  active ? "text-foreground" : "text-muted-foreground hover:text-foreground"
+                  active
+                    ? "text-foreground"
+                    : "text-muted-foreground hover:text-foreground"
                 }`}
               >
                 {item.label}
