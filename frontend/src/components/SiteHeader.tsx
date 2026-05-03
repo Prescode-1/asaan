@@ -85,9 +85,6 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <Link to="/contact" onClick={() => setOpen(false)} className="cta-arrow w-fit mt-4">
-              {t.nav.cta} <span className="arrow"><ArrowUpRight size={16} /></span>
-            </Link>
           </div>
         </div>
       )}
