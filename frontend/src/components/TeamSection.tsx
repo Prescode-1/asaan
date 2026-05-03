@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Linkedin, Instagram } from "lucide-react";
-import edriss from "@/assets/team-edriss.jpg";
-import josef from "@/assets/team-josef.jpg";
-import ojo from "@/assets/team-ojo.jpg";
+import edriss from "@/assets/team-edriss.jpeg";
+import josef from "@/assets/team-josef.jpeg";
+import ojo from "@/assets/team-ojo.jpeg";
 import collab from "@/assets/team-collab.jpg";
 import meeting from "@/assets/team-meeting.jpg";
 import { useLang } from "@/i18n/LangContext";
