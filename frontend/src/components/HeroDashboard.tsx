@@ -28,13 +28,13 @@ export function HeroDashboard() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.15 }}
-        className="glass-card p-3 md:p-4 w-[180px] sm:w-[200px] md:w-[210px] absolute bottom-4 sm:bottom-6 md:bottom-12 left-3 sm:left-4 md:-left-2 z-20 float-fast"
+        className="glass-card p-2.5 md:p-4 w-[150px] sm:w-[180px] md:w-[210px] absolute bottom-4 sm:bottom-6 md:bottom-12 left-3 sm:left-4 md:-left-2 z-20 float-fast"
       >
-        <div className="flex items-center gap-2 text-[10px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
-          <TrendingUp size={12} className="text-primary shrink-0" /> {t.stats.ramp}
+        <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
+          <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.rate}
         </div>
-        <p className="mt-2 text-3xl md:text-4xl font-display font-bold tracking-tight">4mo</p>
-        <div className="mt-2 h-10 md:h-12">
+        <p className="mt-1.5 text-2xl md:text-4xl font-display font-bold tracking-tight">62%</p>
+        <div className="mt-2 h-8 md:h-12">
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={sales}>
               <defs>
@@ -60,12 +60,12 @@ export function HeroDashboard() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.25 }}
-        className="glass-card p-3 md:p-4 w-[170px] sm:w-[190px] md:w-[200px] absolute top-3 sm:top-4 md:top-auto md:bottom-24 right-3 sm:right-4 md:right-0 z-20 float-slow"
+        className="glass-card p-2.5 md:p-4 w-[140px] sm:w-[170px] md:w-[200px] absolute top-3 sm:top-4 md:top-auto md:bottom-24 right-3 sm:right-4 md:right-0 z-20 float-slow"
       >
-        <div className="flex items-center gap-2 text-[10px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
-          <TrendingUp size={12} className="text-primary shrink-0" /> {t.stats.lift}
+        <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
+          <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.lift}
         </div>
-        <p className="mt-2 text-3xl md:text-4xl font-display font-bold tracking-tight">184%</p>
+        <p className="mt-1.5 text-2xl md:text-4xl font-display font-bold tracking-tight">184%</p>
         <div className="mt-2 h-9 md:h-10">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={orders}>
