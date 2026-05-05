@@ -23,7 +23,7 @@ const TEAM = [
     instagram: "https://www.instagram.com/yusefa20_",
   },
   {
-    name: "Ilya",
+    name: "Ojo",
     role: "Web Design & Development",
     img: ojo,
     linkedin: "https://linkedin.com/in/precious-ukwedeh-a5903a353",

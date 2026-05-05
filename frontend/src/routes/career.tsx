@@ -30,33 +30,35 @@ function CareerPage() {
   return (
     <div className="min-h-screen bg-background">
       <SiteHeader />
-      <section className="mx-auto max-w-5xl px-5 md:px-8 pt-14 pb-20">
-        <span className="chip-soft">{t.career.chip}</span>
-        <h1 className="mt-5 font-display font-bold tracking-tight text-5xl md:text-6xl leading-none">
-          {t.career.title}
-        </h1>
-        <p className="mt-6 max-w-2xl text-muted-foreground text-lg leading-relaxed">
-          {t.career.sub}
-        </p>
-
-        <div className="mt-12 rounded-3xl bg-card border border-border p-10 text-center">
-          <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">
-            <Sparkles size={22} />
+      <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-24">
+        <div className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7">
+            <span className="chip-soft">{t.career.chip}</span>
+            <h1 className="mt-5 font-display font-bold tracking-tight text-4xl sm:text-5xl md:text-6xl leading-[1.05]">
+              {t.career.title}
+            </h1>
+            <p className="mt-6 text-muted-foreground text-lg leading-relaxed">
+              {t.career.sub}
+            </p>
           </div>
-          <h2 className="mt-5 text-2xl md:text-3xl font-bold">{t.career.no_roles}</h2>
-          <p className="mt-4 text-muted-foreground">{t.career.no_roles_sub}</p>
-          <a href={`mailto:${t.career.email}`} className="cta-arrow mt-8">
-            {t.career.cta_email}{" "}
-            <span className="arrow">
-              <Mail size={14} />
-            </span>
-          </a>
-          <p className="mt-4 text-xs text-muted-foreground">
-            {t.career.or}
-            <Link to="/contact" className="story-link">
-              {t.career.contact}
-            </Link>.
-          </p>
+          
+          <div className="lg:col-span-5 rounded-3xl bg-card border border-border p-8 md:p-10 text-center shadow-xl">
+            <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">
+              <Sparkles size={22} className="text-foreground" />
+            </div>
+            <h2 className="mt-5 text-2xl font-bold">{t.career.no_roles}</h2>
+            <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
+              {t.career.no_roles_sub}
+            </p>
+            <div className="mt-8 flex flex-col items-center gap-4">
+              <a href="mailto:hello@asaan.agency" className="cta-arrow w-full justify-center">
+                Send an introduction <span className="arrow"><Mail size={14} /></span>
+              </a>
+              <p className="text-xs text-muted-foreground">
+                {t.career.or} <Link to="/contact" className="underline hover:text-primary transition">{t.career.contact}</Link>.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
       <SiteFooter />
