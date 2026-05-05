@@ -31,7 +31,7 @@ export function CareerPreview() {
             {t.career.no_roles_sub}
           </p>
           <div className="mt-7 flex flex-col items-center gap-3">
-            <a href="mailto:hello@asaan.agency" className="cta-arrow w-full justify-center">
+            <a href="mailto:kontakt@a-saan.com" className="cta-arrow w-full justify-center">
               Send an introduction <span className="arrow"><Mail size={14} /></span>
             </a>
             <p className="text-[10px] text-muted-foreground">

@@ -7,7 +7,7 @@ export function SiteFooter() {
   const { t } = useLang();
   
   const settings = {
-    email: "hello@asaan.agency",
+    email: "kontakt@a-saan.com",
     linkedin: "https://www.linkedin.com/company/a-saan/",
     instagram: "https://www.instagram.com/asaan.co/"
   };
