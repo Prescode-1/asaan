@@ -209,7 +209,7 @@ const en: Dict = {
     ],
   },
   social: { chip: "Trusted by founders", title: "Companies already growing with the asaan system." },
-  team: { chip: "The architects", title: "Three architects. One obsession: your next booked meeting.", sub: "Edriss, Josef and Ojo run asaan hands-on. No account managers, no juniors — you talk directly to the architects building your growth system." },
+  team: { chip: "The Team", title: "Two Heads. One Goal: your calendar full of qualified appointments.", sub: "Edriss and Josef stand for a system that is not based on chance — but on strategy, implementation and consistent optimization." },
   career_preview: { 
     chip: "Careers", 
     title: "Build the future of growth — with us.", 
@@ -222,7 +222,7 @@ const en: Dict = {
       { t: "Client Architect", d: "Strategy & accounts" }
     ]
   },
-  cta_block: { chip: "Let's talk", title: "Ready to fill your calendar with qualified meetings?", sub: "Book a free strategy call. We'll show you — concretely — whether the asaan system fits your business.", button: "Book a free call" },
+  cta_block: { chip: "Let's talk", title: "Book a free strategy call.", sub: "We will show you specifically whether the asaan system fits your company.", button: "Book a free call" },
   faq: {
     chip: "FAQ",
     title: "Honest answers, before you ask.",
@@ -232,22 +232,24 @@ const en: Dict = {
       { q: "What does working with you cost?", a: "We work with a one-time setup fee plus a pay-per-appointment model. You only pay when results — booked, qualified meetings — are actually delivered." },
       { q: "Is there a minimum contract term?", a: "Yes, the minimum term is 4 months. The first months are used to properly set up, test and optimise your system. After that we can realistically assess what long-term results are possible." },
       { q: "Is there a guarantee that results are achieved?", a: "Yes — through our pay-per-appointment model you only pay for appointments that are actually booked. Risk stays low for you, and our focus stays sharp on measurable results." },
+      { q: "What distinguishes you from a classic agency?", a: "Unlike classic agencies, we don't just deliver ads or leads. We build a complete sales channel: from the Google Ads campaign to the landing page to automated lead nurturing. Our focus is therefore not just on generating inquiries, but on following up and looking after these inquiries in such a way that they turn into real appointments." },
+      { q: "How do you ensure that the inquiries are qualified?", a: "This is different for every company, which is why we don't work with a standard solution. We create a tailor-made plan for every company. This includes suitable keywords, clear target group appeal, targeted exclusions, meaningful form questions, a well-structured landing page and ongoing optimization. Lead nurturing plays a major role here." },
     ],
   },
   footer: { tagline: "We build a second sales channel for ambitious companies — Google Ads, Meta Ads & AI-powered lead nurturing on a pay-per-appointment model.", company: "Company", legal: "Legal", rights: "All rights reserved." },
   about: {
     chip: "About asaan",
-    title_a: "We're ",
-    title_em: "architects",
-    title_b: " of second sales channels.",
-    sub: "asaan was founded to fix one broken promise of digital marketing: that you'd pay for clicks and somehow it would turn into customers. We replaced clicks with booked meetings, and retainers with pay-per-appointment. The result is a sales channel that works as predictably as the rest of your business.",
-    cta_primary: "Talk to an architect",
+    title_a: "We founded asaan, ",
+    title_em: "so that marketing",
+    title_b: " doesn't stop at clicks.",
+    sub: "Many companies invest in marketing, only to end up with clicks, reach, and unclear results. We wanted to change that. That's why we founded asaan: a system that combines Google Ads, landing pages, tracking, and automation — so that qualified appointments arise from attention.",
+    cta_primary: "Book an appointment",
     cta_secondary: "See how it works →",
     story_chip: "Our story",
     story_title: "From burning ad spend to engineered growth.",
-    story_p1: "We started asaan after years of watching ambitious companies burn budget on \"performance\" agencies that delivered dashboards, not customers. The KPIs always looked great. The pipeline never moved.",
-    story_p2: "So we flipped the model. Instead of selling clicks, impressions or \"brand awareness\", we built a system that does one thing: drop qualified, sales-ready meetings into your calendar — every week, predictably.",
-    story_p3: "Today, asaan is a small team of three architects and a network of specialists. We work with a handful of B2B companies at a time so every account gets founder-level attention.",
+    story_p1: "We founded asaan because we kept seeing the same problem: companies invest in marketing, get clicks, reach and nice reports — but too few real conversations with the right customers.",
+    story_p2: "So we flipped the approach: No more 'more traffic at any price', but a system that connects Google Ads, landing pages, tracking and automation. The goal: qualified inquiries, clear processes and appointments that land predictably in your calendar.",
+    story_p3: "asaan is intentionally small and focused. You work directly with the founders and specialists who plan, build and continuously optimize your system — without unnecessary layers, without empty promises. Just a clear focus: measurable customer acquisition that gets better week by week.",
     values_chip: "What we believe",
     values_title: "Six principles that shape every project.",
     values: [
@@ -269,7 +271,7 @@ const en: Dict = {
     title_b: " — engineered for predictable, qualified appointments.",
     sub: "We don't generate \"leads\" and call it a day. We build a complete second sales channel that brings inquiries and meetings into your business — regularly and predictably — so growth stops being a hope and starts being a system.",
     cta_primary: "Book a strategy call",
-    cta_secondary: "Meet the architects →",
+    cta_secondary: "Meet the team →",
     pillars: [
       { n: "01", t: "Performance Marketing", d: "Mainly Google Ads — search intent at its highest point of demand. We layer Meta Ads where your audience benefits from social discovery. Every campaign is engineered toward one outcome: qualified prospects who book." },
       { n: "02", t: "AI Lead Nurturing — 24/7", d: "Real AI agents that inform, qualify and guide every prospect — around the clock, in your tone of voice. Automated workflows and structured follow-up sequences mean leads never go cold; they get conversations until they're calendar-ready." }
@@ -307,8 +309,8 @@ const en: Dict = {
     chip: "Careers",
     title: "Build the future of growth — with us.",
     sub: "We're a small, ambitious team. When we open new roles, you'll find them here first. No corporate hoops, no recruiters — just direct conversations with the founders.",
-    no_roles: "No open roles right now.",
-    no_roles_sub: "But we're always interested in exceptional people in performance marketing, sales automation and AI engineering. Send us a note and let's talk.",
+    no_roles: "Spontaneous Application:",
+    no_roles_sub: "Are you talented, motivated and ready for your next career adventure? At asaan we celebrate people who think ahead, get things done and bring fresh ideas to the team.\n\nMaybe we don't have the perfect position open for you right now, but your skills, experience and personality could be a great fit for us in the future.",
     btn: "Send an introduction",
     or: "Or get in touch via the ",
     contact: "contact page"
