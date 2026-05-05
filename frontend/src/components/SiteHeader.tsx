@@ -34,7 +34,7 @@ export function SiteHeader() {
           : "bg-transparent py-4"
       }`}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[90px] md:h-[120px] flex items-center justify-between gap-3">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[70px] md:h-[80px] flex items-center justify-between gap-3">
         <Link to="/" className="flex items-center gap-2 shrink-0">
           <Logo />
         </Link>
@@ -91,12 +91,24 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
+            <div className="pt-4 pb-2">
+              <Link
+                to="/contact"
+                onClick={() => setOpen(false)}
+                className="cta-arrow w-full justify-center"
+              >
+                {t.nav.cta}
+                <span className="arrow">
+                  <ArrowUpRight size={16} />
+                </span>
+              </Link>
+            </div>
           </div>
         </div>
       )}
     </header>
       {/* Spacer to push content below the fixed navbar */}
-      <div className="h-[90px] md:h-[120px]" />
+      <div className="h-[70px] md:h-[80px]" />
     </>
   );
 }

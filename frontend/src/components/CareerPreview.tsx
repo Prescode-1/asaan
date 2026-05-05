@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Briefcase } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
 export function CareerPreview() {
@@ -8,11 +8,13 @@ export function CareerPreview() {
   return (
     <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
       <motion.div
-        initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }} transition={{ duration: 0.6 }}
-        className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid md:grid-cols-2 gap-8 items-center"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center"
       >
-        <div>
+        <div className="lg:col-span-7">
           <span className="chip-soft">{t.career_preview.chip}</span>
           <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">
             {t.career_preview.title}
@@ -22,19 +24,15 @@ export function CareerPreview() {
             {t.career_preview.cta} <span className="arrow"><ArrowUpRight size={16} /></span>
           </Link>
         </div>
-        <div className="grid grid-cols-2 gap-4">
-          {t.career_preview.roles.map((r, i) => (
-            <motion.div
-              key={r.t}
-              initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }} transition={{ delay: i * 0.06, duration: 0.4 }}
-              className="rounded-2xl bg-card border border-border p-4 hover:border-primary/60 transition"
-            >
-              <Briefcase size={16} className="text-primary" />
-              <p className="mt-3 text-sm font-semibold">{r.t}</p>
-              <p className="text-xs text-muted-foreground">{r.d}</p>
-            </motion.div>
-          ))}
+        
+        <div className="lg:col-span-5 rounded-3xl bg-card border border-border p-8 md:p-10 text-center shadow-lg">
+          <div className="mx-auto h-12 w-12 rounded-full bg-primary flex items-center justify-center">
+            <Sparkles size={20} className="text-foreground" />
+          </div>
+          <h3 className="mt-5 text-xl font-bold">{t.career.no_roles}</h3>
+          <p className="mt-3 text-xs text-muted-foreground leading-relaxed">
+            {t.career.no_roles_sub}
+          </p>
         </div>
       </motion.div>
     </section>
