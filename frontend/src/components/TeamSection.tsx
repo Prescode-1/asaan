@@ -75,7 +75,7 @@ export function TeamSection() {
                   href={m.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition"
+                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition shadow-xs hover:shadow-md"
                   aria-label={`${m.name} LinkedIn`}
                 >
                   <Linkedin size={14} />
@@ -84,7 +84,7 @@ export function TeamSection() {
                   href={m.instagram}
                   target="_blank"
                   rel="noreferrer"
-                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition"
+                  className="p-2 rounded-full bg-background border border-border hover:bg-primary transition shadow-xs hover:shadow-md"
                   aria-label={`${m.name} Instagram`}
                 >
                   <Instagram size={14} />
@@ -96,24 +96,24 @@ export function TeamSection() {
       </div>
 
       <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
-        <div className="aspect-16/10 rounded-3xl overflow-hidden">
+        <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
           <img
             src={collab}
             alt="asaan team collaborating in the studio"
             width={1280}
             height={800}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
           />
         </div>
-        <div className="aspect-16/10 rounded-3xl overflow-hidden">
+        <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
           <img
             src={meeting}
             alt="asaan strategy session"
             width={1280}
             height={800}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
           />
         </div>
       </div>

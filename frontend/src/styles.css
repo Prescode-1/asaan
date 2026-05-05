@@ -320,10 +320,56 @@
   box-shadow: 0 0 20px oklch(0.83 0.16 85 / 0.15);
 }
 
-/* Rotating gradient border (decorative) */
-@keyframes rotate-gradient {
-  from { --angle: 0deg; }
-  to { --angle: 360deg; }
+/* ========== IMAGE BLEND & PREMIUM BORDERS ========== */
+
+/* Container that handles the yellow/gold blend */
+.image-blend-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: inherit;
+  isolation: isolate; /* Create new stacking context */
+}
+
+.image-blend-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: oklch(0.83 0.16 85); /* The brand gold/yellow */
+  mix-blend-mode: multiply;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 10;
+  transition: opacity 0.5s ease;
+}
+
+.image-blend-container:hover::after {
+  opacity: 0.05;
+}
+
+/* Premium gold border for image containers or cards */
+.border-premium {
+  border: 1px solid oklch(0.83 0.16 85 / 0.25);
+  box-shadow: 0 4px 20px -10px oklch(0.83 0.16 85 / 0.1);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+.border-premium:hover {
+  border-color: oklch(0.83 0.16 85 / 0.6);
+  box-shadow: 0 8px 30px -12px oklch(0.83 0.16 85 / 0.2);
+  transform: translateY(-2px);
+}
+
+/* Subtle grain texture to make images feel more "analog" and premium */
+.image-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.03;
+  z-index: 11;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
 /* Stats counter pulse */

@@ -110,14 +110,14 @@ function AboutPage() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="rounded-[2rem] overflow-hidden aspect-4/5 sm:aspect-5/4 lg:aspect-4/5"
+          className="rounded-[2rem] overflow-hidden aspect-4/5 sm:aspect-5/4 lg:aspect-4/5 image-blend-container image-grain border border-border border-premium group"
         >
           <img
             src={collab}
             alt="asaan architects collaborating in studio"
             width={1200}
             height={1500}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
             loading="lazy"
           />
         </motion.div>
