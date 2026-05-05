@@ -19,7 +19,7 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
     // Fetch target email from settings
     const { Settings } = await import("../models/Settings");
     const settings = await Settings.findOne();
-    const targetEmail = settings?.email || "hello@asaan.agency";
+    const targetEmail = settings?.email || "kontakt@a-saan.com";
 
     // Send email directly (Takes ~1 second, completely safe for Vercel)
     const nodemailer = (await import("nodemailer")).default;

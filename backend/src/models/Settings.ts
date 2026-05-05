@@ -14,7 +14,7 @@ const SettingsSchema = new Schema<ISettings>(
   {
     siteName: { type: String, default: "asaan" },
     whatsappNumber: { type: String, default: "4915123456789" },
-    email: { type: String, default: "hello@asaan.agency" },
+    email: { type: String, default: "kontakt@a-saan.com" },
     linkedin: { type: String, default: "https://www.linkedin.com/company/a-saan/" },
     instagram: { type: String, default: "" },
     defaultLang: { type: String, enum: ["de", "en", "es", "fr"], default: "de" },
