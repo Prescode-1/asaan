@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { Sparkles, Mail } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
 export function CareerPreview() {
@@ -20,9 +20,6 @@ export function CareerPreview() {
             {t.career_preview.title}
           </h2>
           <p className="mt-5 text-muted-foreground max-w-md">{t.career_preview.sub}</p>
-          <Link to="/career" className="cta-arrow mt-7 inline-flex">
-            {t.career_preview.cta} <span className="arrow"><ArrowUpRight size={16} /></span>
-          </Link>
         </div>
         
         <div className="lg:col-span-5 rounded-3xl bg-card border border-border p-8 md:p-10 text-center shadow-lg">
@@ -33,6 +30,14 @@ export function CareerPreview() {
           <p className="mt-3 text-xs text-muted-foreground leading-relaxed">
             {t.career.no_roles_sub}
           </p>
+          <div className="mt-7 flex flex-col items-center gap-3">
+            <a href="mailto:hello@asaan.agency" className="cta-arrow w-full justify-center">
+              Send an introduction <span className="arrow"><Mail size={14} /></span>
+            </a>
+            <p className="text-[10px] text-muted-foreground">
+              {t.career.or} <Link to="/contact" className="underline hover:text-primary transition">{t.career.contact}</Link>.
+            </p>
+          </div>
         </div>
       </motion.div>
     </section>

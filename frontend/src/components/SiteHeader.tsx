@@ -28,13 +28,9 @@ export function SiteHeader() {
   return (
     <>
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? "backdrop-blur-md bg-background/70 border-b border-border py-2"
-          : "bg-transparent py-4"
-      }`}
+      className="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-background/80 border-b border-border transition-all duration-300"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[70px] md:h-[80px] flex items-center justify-between gap-3">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-8 h-[60px] md:h-[70px] flex items-center justify-between gap-3">
         <Link to="/" className="flex items-center gap-2 shrink-0">
           <Logo />
         </Link>
@@ -108,7 +104,7 @@ export function SiteHeader() {
       )}
     </header>
       {/* Spacer to push content below the fixed navbar */}
-      <div className="h-[70px] md:h-[80px]" />
+      <div className="h-[60px] md:h-[70px]" />
     </>
   );
 }
