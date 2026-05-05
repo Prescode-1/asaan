@@ -62,7 +62,7 @@ export function TeamSection() {
                 width={800}
                 height={1024}
                 loading="lazy"
-                className={`h-full w-full transition-transform duration-700 group-hover:scale-[1.04] ${m.name === "Edriss" ? "object-top scale-90 object-contain" : "object-cover"}`}
+                className={`h-full w-full transition-transform duration-700 group-hover:scale-[1.02] ${m.name === "Edriss" ? "object-bottom scale-[0.85] object-contain" : "object-cover"}`}
               />
             </div>
             <div className="p-5 md:p-6 flex items-start justify-between gap-4">
