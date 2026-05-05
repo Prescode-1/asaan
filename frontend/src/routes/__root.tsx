@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Outlet, Link, createRootRoute, useRouterState } from "@tanstack/react-router";
 import { LangProvider } from "@/i18n/LangContext";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
@@ -35,6 +36,12 @@ export const Route = createRootRoute({
 function RootComponent() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const isAdmin = pathname.startsWith("/admin");
+
+  // Always scroll to top when pathname changes
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
   return (
     <ErrorBoundary>
       <LangProvider>

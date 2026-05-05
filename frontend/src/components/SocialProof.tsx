@@ -97,7 +97,7 @@ export function SocialProof() {
           <motion.div
             animate={{ x: ["0%", "-50%"] }}
             transition={{
-              duration: 25,
+              duration: 20,
               repeat: Infinity,
               ease: "linear",
             }}
