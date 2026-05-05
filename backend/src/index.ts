@@ -32,6 +32,22 @@ app.get("/api/health", (_req, res) => {
   res.json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
+// ── Database Connection Middleware for Serverless ─────────────────────────────
+if (process.env.NODE_ENV === "production") {
+  // In serverless (Vercel), we must connect per-request, not at top-level
+  app.use(async (req, res, next) => {
+    // Skip DB connection for health check so it's always fast
+    if (req.path === "/api/health") return next();
+    
+    try {
+      await connectDB();
+      next();
+    } catch (err) {
+      next(err);
+    }
+  });
+}
+
 // ── Routes ──────────────────────────────────────────────────────────────────
 app.use("/api/auth", authRoutes);
 app.use("/api/pages", pagesRoutes);
@@ -53,8 +69,6 @@ if (process.env.NODE_ENV !== "production") {
       console.log(`   Health: http://localhost:${PORT}/api/health`);
     });
   });
-} else {
-  connectDB();
 }
 
 export default app;
