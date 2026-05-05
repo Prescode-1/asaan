@@ -42,7 +42,7 @@ function ContactPage() {
   const { t, lang } = useLang();
   
   const settings = {
-    whatsappNumber: "4915123456789",
+    whatsappNumber: "4367761581933",
     email: "hello@asaan.agency",
     linkedin: "https://www.linkedin.com/company/a-saan/",
     instagram: "https://www.instagram.com/asaan.co/"

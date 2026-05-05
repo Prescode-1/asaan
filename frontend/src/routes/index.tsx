@@ -158,42 +158,8 @@ function Index() {
           </motion.div>
         </div>
 
-        {/* Stats ribbon — animated stagger */}
-        <div className="mx-auto max-w-7xl px-5 md:px-8 -mt-2">
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-60px" }}
-            className="rounded-[1.5rem] md:rounded-[2rem] bg-card border border-border shadow-(--shadow-card) grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border overflow-hidden"
-          >
-            {STATS.map((s) => (
-              <motion.div
-                key={s.l}
-                variants={statItem}
-                className="px-4 sm:px-6 py-5 md:py-7 text-center stat-pop hover-glow transition-all cursor-default"
-              >
-                <p className="font-display font-bold text-2xl sm:text-3xl md:text-4xl tracking-tight">
-                  {s.v}
-                </p>
-                <p className="mt-1 text-[10px] md:text-[11px] tracking-[0.18em] uppercase text-muted-foreground">
-                  {s.l}
-                </p>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
       </section>
 
-      <motion.div
-        className="mt-12 md:mt-16"
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <LogoMarquee />
-      </motion.div>
 
       <motion.div
         variants={sectionVariants}

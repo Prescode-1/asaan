@@ -65,9 +65,8 @@ export function SiteFooter() {
             {t.footer.legal}
           </h4>
           <ul className="mt-4 space-y-2.5 text-sm">
-            <li><Link to="/imprint" className="hover:text-primary transition">{t.legal.imprint_title}</Link></li>
-            <li><Link to="/privacy" className="hover:text-primary transition">{t.legal.privacy_title}</Link></li>
-            <li><Link to="/terms" className="hover:text-primary transition">{t.legal.terms_title}</Link></li>
+            <li><a href="https://a-saan.com/contact-us-5843" className="hover:text-primary transition">{t.legal.imprint_title}</a></li>
+            <li><a href="https://a-saan.com/privacy-policy-4622" className="hover:text-primary transition">{t.legal.privacy_title}</a></li>
           </ul>
         </div>
       </div>

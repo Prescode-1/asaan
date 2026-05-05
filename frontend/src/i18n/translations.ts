@@ -429,7 +429,7 @@ const de: Dict = {
     ],
   },
   social: { chip: "Vertrauen von Gründern", title: "Unternehmen, die bereits mit dem asaan-System wachsen." },
-  team: { chip: "Die Architekten", title: "Drei Architekten. Eine Obsession: dein nächster gebuchter Termin.", sub: "Edriss, Josef und Ojo führen asaan persönlich. Keine Account-Manager, keine Junioren — du sprichst direkt mit den Architekten, die dein Wachstumssystem bauen." },
+  team: { chip: "Das Team", title: "Zwei Köpfe. Ein Ziel: dein Kalender voller qualifizierter Termine.", sub: "Edriss und Josef stehen für ein System, das nicht auf Zufall basiert - sondern auf Strategie, Umsetzung und konsequenter Optimierung." },
   career_preview: { 
     chip: "Karriere", 
     title: "Gestalte die Zukunft des Wachstums — mit uns.", 
@@ -442,7 +442,7 @@ const de: Dict = {
       { t: "Client Architect", d: "Strategie & Accounts" }
     ]
   },
-  cta_block: { chip: "Sprich mit uns", title: "Bereit, deinen Kalender mit qualifizierten Terminen zu füllen?", sub: "Buche ein kostenloses Strategiegespräch. Wir zeigen dir — konkret — ob das asaan-System zu deinem Unternehmen passt.", button: "Kostenloses Gespräch buchen" },
+  cta_block: { chip: "Sprich mit uns", title: "Buche ein kostenloses Strategiegespräch.", sub: "Wir zeigen dir konkret, ob das asaan-System zu deinem Unternehmen passt.", button: "Kostenloses Gespräch buchen" },
   faq: {
     chip: "FAQ",
     title: "Ehrliche Antworten — bevor du fragst.",
@@ -452,22 +452,24 @@ const de: Dict = {
       { q: "Was kostet die Zusammenarbeit?", a: "Wir arbeiten mit einer einmaligen Setup-Gebühr plus einem Pay-per-Appointment-Modell. Du zahlst erst, wenn Ergebnisse — gebuchte, qualifizierte Termine — geliefert werden." },
       { q: "Gibt es eine Mindestlaufzeit?", a: "Ja, die Mindestlaufzeit beträgt 4 Monate. Die ersten Monate dienen dem Aufbau, Test und der Optimierung. Danach lässt sich realistisch beurteilen, was langfristig möglich ist." },
       { q: "Gibt es eine Garantie auf Ergebnisse?", a: "Ja — durch unser Pay-per-Appointment-Modell zahlst du nur für tatsächlich gebuchte Termine. Dein Risiko bleibt gering, unser Fokus auf messbare Ergebnisse hoch." },
+      { q: "Was unterscheidet euch von einer klassischen Agentur?", a: "Anders als klassische Agenturen liefern wir nicht nur Werbung oder Leads. Wir bauen einen vollständigen Vertriebskanal auf: von der Google-Ads-Kampagne über die Landingpage bis hin zur automatisierten Leadpflege. Unser Fokus liegt also nicht nur darauf, Anfragen zu generieren, sondern diese Anfragen so nachzufassen und zu betreuen, dass daraus echte Termine entstehen." },
+      { q: "Wie stellt ihr sicher, dass die Anfragen qualifiziert sind?", a: "Das ist bei jedem Unternehmen unterschiedlich, deshalb arbeiten wir nicht mit einer Standardlösung. Wir erstellen für jedes Unternehmen einen maßgeschneiderten Plan. Dazu gehören passende Keywords, eine klare Zielgruppenansprache, gezielte Ausschlüsse, sinnvolle Formularfragen, eine gut aufgebaute Landingpage und laufende Optimierung. Dabei spielt die Leadpflege eine große Rolle." },
     ],
   },
   footer: { tagline: "Wir bauen ambitionierten Unternehmen einen zweiten Vertriebskanal — Google Ads, Meta Ads und KI-gestütztes Lead-Nurturing auf Pay-per-Appointment-Basis.", company: "Unternehmen", legal: "Rechtliches", rights: "Alle Rechte vorbehalten." },
   about: {
     chip: "Über asaan",
-    title_a: "Wir sind ",
-    title_em: "Architekten",
-    title_b: " von zweiten Vertriebskanälen.",
-    sub: "asaan wurde gegründet, um ein gebrochenes Versprechen des digitalen Marketings zu reparieren: Dass du für Klicks bezahlst und sie sich irgendwie in Kunden verwandeln. Wir haben Klicks durch gebuchte Termine und Retainer durch Pay-per-Appointment ersetzt. Das Ergebnis ist ein Vertriebskanal, der so planbar funktioniert wie der Rest deines Unternehmens.",
-    cta_primary: "Sprich mit einem Architekten",
+    title_a: "Wir haben asaan gegründet, ",
+    title_em: "damit Marketing",
+    title_b: " nicht bei Klicks aufhört.",
+    sub: "Viele Unternehmen investieren in Marketing, bekommen aber am Ende nur Klicks, Reichweite und unklare Ergebnisse. Wir wollten das ändern. Deshalb haben wir asaan gegründet: ein System, das Google Ads, Landingpages, Tracking und Automatisierungen verbindet - damit aus Aufmerksamkeit qualifizierte Termine entstehen.",
+    cta_primary: "Buche dir ein Termin",
     cta_secondary: "So funktioniert es →",
     story_chip: "Unsere Geschichte",
     story_title: "Von verbranntem Werbebudget zu planbarem Wachstum.",
-    story_p1: "Wir haben asaan gegründet, nachdem wir jahrelang beobachtet haben, wie ambitionierte Unternehmen Budget an \"Performance\"-Agenturen verbrannt haben, die Dashboards geliefert haben, aber keine Kunden. Die KPIs sahen immer großartig aus. Die Pipeline bewegte sich nie.",
-    story_p2: "Also haben wir das Modell umgedreht. Anstatt Klicks, Impressionen oder \"Brand Awareness\" zu verkaufen, haben wir ein System gebaut, das genau eine Sache tut: Qualifizierte, vertriebsbereite Termine in deinen Kalender buchen — jede Woche, planbar.",
-    story_p3: "Heute ist asaan ein kleines Team aus drei Architekten und einem Netzwerk von Spezialisten. Wir arbeiten nur mit einer Handvoll B2B-Unternehmen gleichzeitig zusammen, damit jeder Account die Aufmerksamkeit der Gründer erhält.",
+    story_p1: "Wir haben asaan gegründet, weil wir immer wieder dasselbe Problem gesehen haben: Unternehmen investieren in Marketing, bekommen Klicks, Reichweite und schöne Reports - aber zu wenig echte Gespräche mit passenden Kunden.",
+    story_p2: "Also haben wir den Ansatz umgedreht: Nicht mehr 'mehr Traffic um jeden Preis', sondern ein System, das Google Ads, Landingpages, Tracking und Automatisierungen miteinander verbindet. Das Ziel: qualifizierte Anfragen, klare Prozesse und Termine, die planbar in deinem Kalender landen.",
+    story_p3: "asaan ist bewusst klein und fokussiert. Du arbeitest direkt mit den Foundern und Spezialisten, die dein System planen, bauen und laufend optimieren - ohne unnötige Zwischenebenen, ohne leere Versprechen. Nur ein klarer Fokus: messbare Kundengewinnung, die Woche für Woche besser wird.",
     values_chip: "Woran wir glauben",
     values_title: "Sechs Prinzipien, die jedes Projekt prägen.",
     values: [
@@ -489,7 +491,7 @@ const de: Dict = {
     title_b: " — gebaut für planbare, qualifizierte Termine.",
     sub: "Wir generieren keine \"Leads\" und machen dann Feierabend. Wir bauen einen kompletten zweiten Vertriebskanal, der Anfragen und Termine in dein Unternehmen bringt — regelmäßig und planbar — damit Wachstum keine Hoffnung mehr ist, sondern ein System.",
     cta_primary: "Strategiegespräch buchen",
-    cta_secondary: "Architekten kennenlernen →",
+    cta_secondary: "Das Team kennenlernen →",
     pillars: [
       { n: "01", t: "Performance Marketing", d: "Hauptsächlich Google Ads — Suchintention an ihrem höchsten Punkt der Nachfrage. Wir schichten Meta Ads darüber, wo deine Zielgruppe von sozialer Entdeckung profitiert. Jede Kampagne ist auf ein Ergebnis ausgerichtet: qualifizierte Interessenten, die buchen." },
       { n: "02", t: "KI Lead Nurturing — 24/7", d: "Echte KI-Agenten, die jeden Interessenten informieren, qualifizieren und anleiten — rund um die Uhr, in deinem Tonfall. Automatisierte Workflows und strukturierte Follow-up-Sequenzen bedeuten, dass Leads nie kalt werden; sie führen Gespräche, bis sie kalenderbereit sind." }
@@ -527,8 +529,8 @@ const de: Dict = {
     chip: "Karriere",
     title: "Gestalte die Zukunft des Wachstums — mit uns.",
     sub: "Wir sind ein kleines, ambitioniertes Team. Wenn wir neue Positionen öffnen, findest du sie hier zuerst. Keine Bewerbungsportale, keine Recruiter — nur direkte Gespräche mit den Gründern.",
-    no_roles: "Derzeit keine offenen Stellen.",
-    no_roles_sub: "Aber wir sind immer an außergewöhnlichen Menschen in den Bereichen Performance Marketing, Sales Automation und KI Engineering interessiert. Schreib uns eine Nachricht und lass uns reden.",
+    no_roles: "Initiativbewerbung / Spontaneous Application:",
+    no_roles_sub: "Bist du talentiert, motiviert und bereit für dein nächstes Karriere-Abenteuer? Bei der asaan feiern wir Menschen, die mitdenken, anpacken und frische Ideen ins Team bringen.\n\nVielleicht haben wir gerade nicht die perfekte Stelle für dich offen aber deine Skills, Erfahrungen und Persönlichkeit könnten in Zukunft richtig gut zu uns passen.",
     btn: "Initiativbewerbung senden",
     or: "Oder melde dich über die ",
     contact: "Kontaktseite"

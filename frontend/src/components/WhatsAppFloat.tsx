@@ -6,7 +6,7 @@ export function WhatsAppFloat() {
   const { t } = useLang();
   const [open, setOpen] = useState(false);
 
-  const number = "4915123456789"; // Default stable number
+  const number = "4367761581933"; // Default stable number
   const { greeting, heading, sub, cta } = t.whatsapp;
 
   const link = `https://wa.me/${number}?text=${encodeURIComponent(greeting)}`;

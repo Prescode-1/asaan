@@ -29,7 +29,6 @@ export function ServiceGrid() {
             {t.services.title}
           </h2>
         </div>
-        <p className="max-w-md text-muted-foreground">{t.services.sub}</p>
       </div>
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
