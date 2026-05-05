@@ -1,3 +1,5 @@
+import mongoose from "mongoose";
+
 let cachedConnection: typeof mongoose | null = null;
 
 export async function connectDB() {

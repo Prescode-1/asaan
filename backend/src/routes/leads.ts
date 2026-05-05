@@ -21,10 +21,30 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
     const settings = await Settings.findOne();
     const targetEmail = settings?.email || "hello@asaan.agency";
 
-    // Simulate sending email (Nodemailer requires installation and SMTP config)
-    console.log(`[EMAIL NOTIFICATION] to: ${targetEmail}`);
-    console.log(`Subject: New Lead from ${name}`);
-    console.log(`Body: ${message}\nFrom: ${email} (${company || "No Company"})`);
+    // Send email directly (Takes ~1 second, completely safe for Vercel)
+    const nodemailer = (await import("nodemailer")).default;
+    const transporter = nodemailer.createTransport({
+      host: process.env.SMTP_HOST || "smtp.example.com",
+      port: Number(process.env.SMTP_PORT) || 587,
+      secure: process.env.SMTP_SECURE === "true",
+      auth: {
+        user: process.env.SMTP_USER,
+        pass: process.env.SMTP_PASS,
+      },
+    });
+
+    try {
+      await transporter.sendMail({
+        from: process.env.SMTP_FROM || '"Asaan System" <no-reply@asaan.agency>',
+        to: targetEmail,
+        subject: `New Lead from ${name}`,
+        text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone || "N/A"}\nCompany: ${company || "No Company"}\n\nMessage:\n${message}`,
+      });
+      console.log(`[EMAIL] Successfully sent notification to ${targetEmail}`);
+    } catch (emailErr) {
+      console.error("[EMAIL ERROR] Failed to send notification:", emailErr);
+      // We still return 201 because the lead was successfully saved in DB
+    }
 
     res.status(201).json({ message: "Thanks! We'll be in touch soon.", id: lead._id });
   } catch (err: unknown) {
