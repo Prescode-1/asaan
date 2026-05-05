@@ -106,7 +106,7 @@ function ServicesPage() {
           initial={{ opacity: 0, scale: 0.98 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className="rounded-[2.5rem] overflow-hidden aspect-16/9 md:aspect-21/9 border border-border shadow-2xl relative"
+          className="rounded-[2.5rem] overflow-hidden aspect-video md:aspect-21/9 border border-border shadow-2xl relative"
         >
           <img 
             src={heroPortrait} 

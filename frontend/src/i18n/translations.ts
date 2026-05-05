@@ -326,7 +326,7 @@ const en: Dict = {
     imprint_title: "Imprint",
     imprint_items: [
       { h: "Information according to § 5 TMG", p: "asaan<br/>Edriss · Josef · Ojo<br/>Berlin, Germany" },
-      { h: "Contact", p: "Email: hello@asaan.agency<br/>LinkedIn: linkedin.com/company/a-saan" },
+      { h: "Contact", p: "Email: kontakt@a-saan.com<br/>LinkedIn: linkedin.com/company/a-saan" },
       { h: "Responsible for content", p: "The founding team of asaan, address as above." },
       { h: "Disclaimer", p: "Despite careful content control, we assume no liability for the content of external links. The operators of the linked pages are solely responsible for their content." }
     ],
@@ -336,9 +336,9 @@ const en: Dict = {
       { h: "1. Data we collect", p: "Contact form submissions (name, email, company, message), basic analytics (anonymised page views, referrer, device type)." },
       { h: "2. How we use your data", p: "Solely to respond to your inquiry, deliver our services, and improve the website experience. We never sell or share your data with third parties for marketing purposes." },
       { h: "3. Legal basis", p: "Art. 6 (1) lit. a, b and f GDPR — your consent, contractual necessity, and our legitimate interest in operating a secure, high-performance website." },
-      { h: "4. Your rights", p: "Access, rectification, deletion, restriction, portability, objection. Contact hello@asaan.agency to exercise any of these rights." },
+      { h: "4. Your rights", p: "Access, rectification, deletion, restriction, portability, objection. Contact kontakt@a-saan.com to exercise any of these rights." },
       { h: "5. Retention", p: "Inquiry data is kept for as long as necessary to handle your request and comply with legal obligations, then deleted." },
-      { h: "6. Contact", p: "Questions about privacy? Email hello@asaan.agency." }
+      { h: "6. Contact", p: "Questions about privacy? Email kontakt@a-saan.com." }
     ],
     terms_title: "Terms & Conditions",
     terms_intro: "",
@@ -548,7 +548,7 @@ const de: Dict = {
     imprint_title: "Impressum",
     imprint_items: [
       { h: "Angaben gemäß § 5 TMG", p: "asaan<br/>Edriss · Josef · Ojo<br/>Berlin, Deutschland" },
-      { h: "Kontakt", p: "E-Mail: hello@asaan.agency<br/>LinkedIn: linkedin.com/company/a-saan" },
+      { h: "Kontakt", p: "E-Mail: kontakt@a-saan.com<br/>LinkedIn: linkedin.com/company/a-saan" },
       { h: "Verantwortlich für den Inhalt", p: "Das Gründerteam von asaan, Anschrift wie oben." },
       { h: "Haftungsausschluss", p: "Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich." }
     ],
@@ -558,9 +558,9 @@ const de: Dict = {
       { h: "1. Daten, die wir erheben", p: "Einsendungen über das Kontaktformular (Name, E-Mail, Unternehmen, Nachricht), grundlegende Analysen (anonymisierte Seitenaufrufe, Referrer, Gerätetyp)." },
       { h: "2. Wie wir deine Daten verwenden", p: "Ausschließlich zur Beantwortung deiner Anfrage, zur Erbringung unserer Dienstleistungen und zur Verbesserung der Website. Wir verkaufen oder teilen deine Daten niemals mit Dritten zu Marketingzwecken." },
       { h: "3. Rechtsgrundlage", p: "Art. 6 Abs. 1 lit. a, b und f DSGVO — deine Einwilligung, vertragliche Notwendigkeit und unser berechtigtes Interesse am Betrieb einer sicheren, leistungsfähigen Website." },
-      { h: "4. Deine Rechte", p: "Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch. Kontaktiere hello@asaan.agency, um diese Rechte auszuüben." },
+      { h: "4. Deine Rechte", p: "Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch. Kontaktiere kontakt@a-saan.com, um diese Rechte auszuüben." },
       { h: "5. Aufbewahrung", p: "Anfragedaten werden so lange aufbewahrt, wie es zur Bearbeitung deiner Anfrage und zur Erfüllung gesetzlicher Pflichten erforderlich ist, und danach gelöscht." },
-      { h: "6. Kontakt", p: "Fragen zum Datenschutz? Sende eine E-Mail an hello@asaan.agency." }
+      { h: "6. Kontakt", p: "Fragen zum Datenschutz? Sende eine E-Mail an kontakt@a-saan.com." }
     ],
     terms_title: "AGB",
     terms_intro: "",

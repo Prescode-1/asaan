@@ -43,7 +43,7 @@ function ContactPage() {
   
   const settings = {
     whatsappNumber: "4367761581933",
-    email: "hello@asaan.agency",
+    email: "kontakt@a-saan.com",
     linkedin: "https://www.linkedin.com/company/a-saan/",
     instagram: "https://www.instagram.com/asaan.co/"
   };
