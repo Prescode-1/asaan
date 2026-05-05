@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { ServiceGrid } from "@/components/ServiceGrid";
 import { PayPerAppointment } from "@/components/PayPerAppointment";
 import { FinalCta } from "@/components/FinalCta";
+import heroPortrait from "@/assets/hero-portrait.jpg";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
@@ -98,6 +99,26 @@ function ServicesPage() {
       </section>
 
       <PayPerAppointment />
+      
+      {/* Featured Visual Section */}
+      <section className="mx-auto max-w-7xl px-5 md:px-8 py-10 md:py-16">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.98 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          className="rounded-[2.5rem] overflow-hidden aspect-16/9 md:aspect-21/9 border border-border shadow-2xl relative"
+        >
+          <img 
+            src={heroPortrait} 
+            alt="Strategic growth session" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-linear-to-t from-background/80 via-transparent to-transparent flex items-end p-8 md:p-12">
+            <p className="text-sm font-medium tracking-wider uppercase text-primary drop-shadow-sm">Strategic Excellence</p>
+          </div>
+        </motion.div>
+      </section>
+
       <ServiceGrid />
 
       {/* Two pillars */}
