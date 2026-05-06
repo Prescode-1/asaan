@@ -8,66 +8,47 @@ const router = Router();
 
 // POST /api/leads — public (contact form submission)
 router.post("/", async (req: Request, res: Response): Promise<void> => {
-  console.log("[LEAD] Received submission:", req.body.email);
+  console.log("[LEAD] Testing Resend with Smart Filter:", req.body.email);
   try {
     const { name, email, company, message, phone } = req.body;
     if (!name || !email) {
-      console.warn("[LEAD] Missing required fields");
       res.status(400).json({ message: "name and email are required" });
       return;
     }
     
     // 1. Save to database
-    console.log("[LEAD] Saving to DB...");
     const lead = await Lead.create({ name, email, company, message, phone, source: "contact_form" });
-    console.log("[LEAD] Saved with ID:", lead._id);
 
     // 2. Fetch target email
     const settings = await Settings.findOne();
-    const targetEmail = settings?.email || "kontakt@a-saan.com";
-    console.log("[LEAD] Target notification email:", targetEmail);
+    const targetEmail = settings?.email || "contact@a-saan.com";
 
     // 3. Send email using Resend
     const apiKey = process.env.RESEND_API_KEY;
     if (apiKey) {
-      try {
-        console.log("[RESEND] Sending email...");
-        const resend = new Resend(apiKey);
-        const { data, error } = await resend.emails.send({
-          from: 'Asaan System <onboarding@resend.dev>',
-          to: targetEmail,
-          subject: `New Lead from ${name}`,
-          html: `
-            <h3>New Lead Received</h3>
-            <p><strong>Name:</strong> ${name}</p>
-            <p><strong>Email:</strong> ${email}</p>
-            <p><strong>Phone:</strong> ${phone || "N/A"}</p>
-            <p><strong>Company:</strong> ${company || "No Company"}</p>
-            <hr/>
-            <p><strong>Message:</strong></p>
-            <p>${message ? message.replace(/\n/g, '<br/>') : 'No message provided'}</p>
-          `,
-        });
-
-        if (error) {
-          console.error("[RESEND ERROR] Resend API returned error:", error);
-        } else {
-          console.log("[RESEND SUCCESS] Email sent:", data?.id);
-        }
-      } catch (emailErr) {
-        console.error("[RESEND ERROR] Failed to send notification:", emailErr);
-      }
-    } else {
-      console.warn("[RESEND WARNING] RESEND_API_KEY is missing in process.env");
+      const resend = new Resend(apiKey);
+      await resend.emails.send({
+        from: 'Asaan System <onboarding@resend.dev>',
+        to: targetEmail,
+        subject: `New Lead from ${name}`,
+        html: `
+          <h3>New Lead Received</h3>
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Phone:</strong> ${phone || "N/A"}</p>
+          <p><strong>Company:</strong> ${company || "No Company"}</p>
+          <hr/>
+          <p><strong>Message:</strong></p>
+          <p>${message ? message.replace(/\n/g, '<br/>') : 'No message provided'}</p>
+        `,
+      });
+      console.log(`[RESEND SUCCESS] Sent notification to ${targetEmail}`);
     }
 
     res.status(201).json({ message: "Thanks! We'll be in touch soon.", id: lead._id });
   } catch (err: any) {
-    console.error("[LEAD FATAL ERROR]", err);
-    res.status(500).json({ 
-      message: "Internal Server Error", 
-      error: err?.message || "Unknown error" 
-    });
+    console.error("[LEAD ERROR]", err);
+    res.status(500).json({ message: "Internal Error", error: err?.message });
   }
 });
 
