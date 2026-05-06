@@ -28,7 +28,7 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
     if (apiKey) {
       const resend = new Resend(apiKey);
       await resend.emails.send({
-        from: 'Asaan System <onboarding@resend.dev>',
+        from: 'Asaan System <notifications@a-saan.com>',
         to: targetEmail,
         subject: `New Lead from ${name}`,
         html: `
