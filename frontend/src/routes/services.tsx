@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { ServiceGrid } from "@/components/ServiceGrid";
 import { PayPerAppointment } from "@/components/PayPerAppointment";
 import { FinalCta } from "@/components/FinalCta";
-import heroPortrait from "@/assets/hero-portrait.jpg";
+import heroPortrait from "@/assets/hero-portrait.png";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
