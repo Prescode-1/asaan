@@ -531,7 +531,7 @@ const de: Dict = {
     chip: "Karriere",
     title: "Gestalte die Zukunft des Wachstums — mit uns.",
     sub: "Wir sind ein kleines, ambitioniertes Team. Wenn wir neue Positionen öffnen, findest du sie hier zuerst. Keine Bewerbungsportale, keine Recruiter — nur direkte Gespräche mit den Gründern.",
-    no_roles: "Initiativbewerbung / Spontaneous Application:",
+    no_roles: "Initiativbewerbung:",
     no_roles_sub: "Bist du talentiert, motiviert und bereit für dein nächstes Karriere-Abenteuer? Bei der asaan feiern wir Menschen, die mitdenken, anpacken und frische Ideen ins Team bringen.\n\nVielleicht haben wir gerade nicht die perfekte Stelle für dich offen aber deine Skills, Erfahrungen und Persönlichkeit könnten in Zukunft richtig gut zu uns passen.",
     btn: "Initiativbewerbung senden",
     or: "Oder melde dich über die ",
