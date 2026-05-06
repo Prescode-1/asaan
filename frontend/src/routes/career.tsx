@@ -52,7 +52,7 @@ function CareerPage() {
             </p>
             <div className="mt-8 flex flex-col items-center gap-4">
               <a href="mailto:kontakt@a-saan.com" className="cta-arrow w-full justify-center">
-                Send an introduction <span className="arrow"><Mail size={14} /></span>
+                {t.career.btn} <span className="arrow"><Mail size={14} /></span>
               </a>
               <p className="text-xs text-muted-foreground">
                 {t.career.or} <Link to="/contact" className="underline hover:text-primary transition">{t.career.contact}</Link>.

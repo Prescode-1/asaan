@@ -4,7 +4,7 @@ import { ArrowUpRight, Target, Zap, Heart, Award, Globe2, ShieldCheck } from "lu
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { TeamSection } from "@/components/TeamSection";
-import collab from "@/assets/team-collab.jpg";
+import collab from "@/assets/team-collab.png";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
