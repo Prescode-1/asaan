@@ -21,29 +21,29 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
     const settings = await Settings.findOne();
     const targetEmail = settings?.email || "kontakt@a-saan.com";
 
-    // Send email directly (Takes ~1 second, completely safe for Vercel)
-    const nodemailer = (await import("nodemailer")).default;
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || "smtp.example.com",
-      port: Number(process.env.SMTP_PORT) || 587,
-      secure: process.env.SMTP_SECURE === "true",
-      auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASS,
-      },
-    });
+    // Send email using Resend (Faster and more reliable than SMTP)
+    const { Resend } = await import("resend");
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
     try {
-      await transporter.sendMail({
-        from: process.env.SMTP_FROM || '"Asaan System" <no-reply@asaan.agency>',
+      await resend.emails.send({
+        from: 'Asaan System <onboarding@resend.dev>', // You can change this once your domain is verified in Resend
         to: targetEmail,
         subject: `New Lead from ${name}`,
-        text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone || "N/A"}\nCompany: ${company || "No Company"}\n\nMessage:\n${message}`,
+        html: `
+          <h3>New Lead Received</h3>
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Phone:</strong> ${phone || "N/A"}</p>
+          <p><strong>Company:</strong> ${company || "No Company"}</p>
+          <hr/>
+          <p><strong>Message:</strong></p>
+          <p>${message.replace(/\n/g, '<br/>')}</p>
+        `,
       });
-      console.log(`[EMAIL] Successfully sent notification to ${targetEmail}`);
+      console.log(`[RESEND] Successfully sent notification to ${targetEmail}`);
     } catch (emailErr) {
-      console.error("[EMAIL ERROR] Failed to send notification:", emailErr);
-      // We still return 201 because the lead was successfully saved in DB
+      console.error("[RESEND ERROR] Failed to send notification:", emailErr);
     }
 
     res.status(201).json({ message: "Thanks! We'll be in touch soon.", id: lead._id });
