@@ -1,6 +1,7 @@
 import { Router, Request, Response } from "express";
 import { Lead } from "../models/Lead";
 import { protect, AuthRequest } from "../middleware/auth";
+import { Resend } from "resend";
 
 const router = Router();
 
@@ -13,43 +14,46 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
       return;
     }
     
-    // Save to database
+    // 1. Save to database
     const lead = await Lead.create({ name, email, company, message, phone, source: "contact_form" });
 
-    // Fetch target email from settings
+    // 2. Fetch target email from settings
     const { Settings } = await import("../models/Settings");
     const settings = await Settings.findOne();
     const targetEmail = settings?.email || "kontakt@a-saan.com";
 
-    // Send email using Resend (Faster and more reliable than SMTP)
-    const { Resend } = await import("resend");
-    const resend = new Resend(process.env.RESEND_API_KEY);
-
-    try {
-      await resend.emails.send({
-        from: 'Asaan System <onboarding@resend.dev>', // You can change this once your domain is verified in Resend
-        to: targetEmail,
-        subject: `New Lead from ${name}`,
-        html: `
-          <h3>New Lead Received</h3>
-          <p><strong>Name:</strong> ${name}</p>
-          <p><strong>Email:</strong> ${email}</p>
-          <p><strong>Phone:</strong> ${phone || "N/A"}</p>
-          <p><strong>Company:</strong> ${company || "No Company"}</p>
-          <hr/>
-          <p><strong>Message:</strong></p>
-          <p>${message.replace(/\n/g, '<br/>')}</p>
-        `,
-      });
-      console.log(`[RESEND] Successfully sent notification to ${targetEmail}`);
-    } catch (emailErr) {
-      console.error("[RESEND ERROR] Failed to send notification:", emailErr);
+    // 3. Send email using Resend
+    if (process.env.RESEND_API_KEY) {
+      try {
+        const resend = new Resend(process.env.RESEND_API_KEY);
+        await resend.emails.send({
+          from: 'Asaan System <onboarding@resend.dev>',
+          to: targetEmail,
+          subject: `New Lead from ${name}`,
+          html: `
+            <h3>New Lead Received</h3>
+            <p><strong>Name:</strong> ${name}</p>
+            <p><strong>Email:</strong> ${email}</p>
+            <p><strong>Phone:</strong> ${phone || "N/A"}</p>
+            <p><strong>Company:</strong> ${company || "No Company"}</p>
+            <hr/>
+            <p><strong>Message:</strong></p>
+            <p>${message ? message.replace(/\n/g, '<br/>') : 'No message provided'}</p>
+          `,
+        });
+        console.log(`[RESEND] Successfully sent notification to ${targetEmail}`);
+      } catch (emailErr) {
+        console.error("[RESEND ERROR] Failed to send notification:", emailErr);
+      }
+    } else {
+      console.warn("[RESEND WARNING] RESEND_API_KEY is missing. Skip sending email.");
     }
 
     res.status(201).json({ message: "Thanks! We'll be in touch soon.", id: lead._id });
   } catch (err: unknown) {
+    console.error("[LEAD ERROR]", err);
     const message = err instanceof Error ? err.message : "Server error";
-    res.status(400).json({ message });
+    res.status(500).json({ message });
   }
 });
 
