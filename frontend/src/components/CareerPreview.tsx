@@ -21,7 +21,6 @@ export function CareerPreview() {
           </h2>
           <p className="mt-5 text-muted-foreground max-w-md">{t.career_preview.sub}</p>
         </div>
-        
         <div className="lg:col-span-5 rounded-3xl bg-card border border-border p-8 md:p-10 text-center shadow-lg">
           <div className="mx-auto h-12 w-12 rounded-full bg-primary flex items-center justify-center">
             <Sparkles size={20} className="text-foreground" />
@@ -32,10 +31,17 @@ export function CareerPreview() {
           </p>
           <div className="mt-7 flex flex-col items-center gap-3">
             <a href="mailto:kontakt@a-saan.com" className="cta-arrow w-full justify-center">
-              {t.career.btn} <span className="arrow"><Mail size={14} /></span>
+              {t.career.btn}{" "}
+              <span className="arrow">
+                <Mail size={14} />
+              </span>
             </a>
             <p className="text-[10px] text-muted-foreground">
-              {t.career.or} <Link to="/contact" className="underline hover:text-primary transition">{t.career.contact}</Link>.
+              {t.career.or}{" "}
+              <Link to="/contact" className="underline hover:text-primary transition">
+                {t.career.contact}
+              </Link>
+              .
             </p>
           </div>
         </div>

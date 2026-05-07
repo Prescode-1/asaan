@@ -23,12 +23,12 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
         aria-label="Change language"
         className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-border bg-card hover:bg-primary/10 transition-all duration-300 text-sm font-semibold group"
       >
-        <Globe size={14} className="group-hover:rotate-[30deg] transition-transform duration-500" />
+        <Globe size={14} className="group-hover:rotate-30 transition-transform duration-500" />
         {!compact && <span>{LANG_LABELS[lang]}</span>}
         <ChevronDown size={12} className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="absolute right-0 mt-2 w-44 rounded-2xl bg-card border border-border shadow-[var(--shadow-card)] overflow-hidden z-50 animate-fade-in">
+        <div className="absolute right-0 mt-2 w-44 rounded-2xl bg-card border border-border shadow-(--shadow-card) overflow-hidden z-50 animate-fade-in">
           {(Object.keys(LANG_LABELS) as Lang[]).map((l) => (
             <button
               key={l}
