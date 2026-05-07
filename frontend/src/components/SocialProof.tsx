@@ -106,15 +106,15 @@ export function SocialProof() {
       <div className="mt-12 relative">
         <div className="flex gap-5 px-5 md:px-8 overflow-hidden">
           <motion.div
-            animate={{ x: ["0%", "-100%"] }}
+            animate={{ x: ["0%", "-50%"] }} // Changed to -50% to match 2 sets
             transition={{
-              duration: 80, // Much slower for better readability and performance
+              duration: 60,
               repeat: Infinity,
               ease: "linear",
             }}
             className="flex gap-5 shrink-0"
           >
-            {[...CLIENTS, ...CLIENTS, ...CLIENTS].map((c, idx) => (
+            {[...CLIENTS, ...CLIENTS].map((c, idx) => (
               <article
                 key={`${c.company}-${idx}`}
                 className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition group"
@@ -138,7 +138,7 @@ export function SocialProof() {
                 </p>
                 <div className="mt-3 grid grid-cols-2 gap-3">
                   {c.creatives.map((cv, k) => (
-                    <CreativeCard key={k} creative={cv} />
+                    <CreativeCard key={k} creative={cv} logo={c.logo} />
                   ))}
                 </div>
               </article>
@@ -154,22 +154,23 @@ export function SocialProof() {
   );
 }
 
-function CreativeCard({ creative }: { creative: Creative }) {
+function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) {
   return (
-    <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted">
-      <div className={`absolute inset-0 bg-linear-to-br ${toneClass[creative.tone]} opacity-30`} />
+    <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted flex items-center justify-center">
+      {/* Logo as placeholder while video loads */}
+      <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
       
       <video 
         src={creative.path} 
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover z-10"
         muted
         loop
         autoPlay
         playsInline
-        preload="metadata" // Only load what is needed to start playing, saves bandwidth
+        preload="auto" // Ensures visibility
       />
 
-      <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent">
+      <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent z-20">
         <span className="text-[10px] font-medium text-white/90 uppercase tracking-wider">{creative.label}</span>
       </div>
     </div>
