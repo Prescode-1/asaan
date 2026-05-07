@@ -8,7 +8,6 @@ const router = Router();
 
 // POST /api/leads — public (contact form submission)
 router.post("/", async (req: Request, res: Response): Promise<void> => {
-  console.log("[LEAD] Testing Resend with Smart Filter:", req.body.email);
   try {
     const { name, email, company, message, phone } = req.body;
     if (!name || !email) {
