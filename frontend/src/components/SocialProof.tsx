@@ -153,6 +153,7 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
       <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
       
       <video 
+        key={creative.path}
         src={creative.path} 
         className="absolute inset-0 w-full h-full object-cover z-10"
         muted
@@ -160,6 +161,7 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
         autoPlay
         playsInline
         preload="auto"
+        onLoadedMetadata={(e) => e.currentTarget.play()}
       />
 
       <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent z-20">
