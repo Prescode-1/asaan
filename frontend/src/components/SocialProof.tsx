@@ -35,7 +35,7 @@ type Client = {
 
 const CLIENTS: Client[] = [
   {
-    company: "Gutes Set",
+    company: "GUTES SET",
     logo: gutesLogo,
     creatives: [
       { label: "Ad Video", type: "ad", path: gutesAd, tone: "warm" },
@@ -59,7 +59,7 @@ const CLIENTS: Client[] = [
     ],
   },
   {
-    company: "Vierwande",
+    company: "VIERWANDE",
     logo: vierwandeLogo,
     creatives: [
       { label: "Ad Video", type: "ad", path: vierwandeAd, tone: "warm" },
@@ -138,7 +138,7 @@ export function SocialProof() {
                 </p>
                 <div className="mt-3 grid grid-cols-2 gap-3">
                   {c.creatives.map((cv, k) => (
-                    <CreativeCard key={k} creative={cv} logo={c.logo} />
+                    <CreativeCard key={`${idx}-${k}`} creative={cv} logo={c.logo} />
                   ))}
                 </div>
               </article>
@@ -155,45 +155,17 @@ export function SocialProof() {
 }
 
 function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [isInView, setIsInView] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setIsInView(entry.isIntersecting);
-      },
-      { threshold: 0.1 }
-    );
-
-    if (videoRef.current) {
-      observer.observe(videoRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (isInView && videoRef.current) {
-      videoRef.current.play().catch(err => {
-        console.warn("Video play failed:", err);
-      });
-    } else if (videoRef.current) {
-      videoRef.current.pause();
-    }
-  }, [isInView]);
-
   return (
     <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted flex items-center justify-center">
       {/* Logo as placeholder while video loads */}
       <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
       
       <video 
-        ref={videoRef}
         src={creative.path} 
         className="absolute inset-0 w-full h-full object-cover z-10"
         muted
         loop
+        autoPlay
         playsInline
         preload="auto"
       />
