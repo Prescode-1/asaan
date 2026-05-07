@@ -108,7 +108,7 @@ export function SocialProof() {
           <motion.div
             animate={{ x: ["0%", "-100%"] }}
             transition={{
-              duration: 40,
+              duration: 80, // Much slower for better readability and performance
               repeat: Infinity,
               ease: "linear",
             }}
@@ -156,7 +156,7 @@ export function SocialProof() {
 
 function CreativeCard({ creative }: { creative: Creative }) {
   return (
-    <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm">
+    <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted">
       <div className={`absolute inset-0 bg-linear-to-br ${toneClass[creative.tone]} opacity-30`} />
       
       <video 
@@ -166,7 +166,7 @@ function CreativeCard({ creative }: { creative: Creative }) {
         loop
         autoPlay
         playsInline
-        preload="auto"
+        preload="metadata" // Only load what is needed to start playing, saves bandwidth
       />
 
       <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent">
