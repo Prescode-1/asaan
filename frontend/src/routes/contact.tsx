@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import {
@@ -206,7 +206,7 @@ function ContactPage() {
               <p className="mt-2 text-sm text-muted-foreground">{t.contact.form_req}</p>
               <div className="mt-6 grid gap-4">
                 <Field label={t.contact.f_name}>
-                  <input name="name" required className="input" placeholder={t.contact.p_name} />
+                  <input name="name" required className="input" placeholder={t.contact.p_name} translate="no" />
                 </Field>
                 <Field label={t.contact.f_email}>
                   <input
@@ -215,6 +215,7 @@ function ContactPage() {
                     type="email"
                     className="input"
                     placeholder={t.contact.p_email}
+                    translate="no"
                   />
                 </Field>
                 <Field label={t.contact.f_company}>
@@ -223,6 +224,7 @@ function ContactPage() {
                     required
                     className="input"
                     placeholder={t.contact.p_company}
+                    translate="no"
                   />
                 </Field>
                 <Field label={t.contact.f_goal}>
@@ -232,6 +234,7 @@ function ContactPage() {
                     rows={4}
                     className="input resize-none"
                     placeholder={t.contact.p_goal}
+                    translate="no"
                   />
                 </Field>
                 {isExternallyTranslated && lang === "de" && (

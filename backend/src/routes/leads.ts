@@ -21,7 +21,7 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
 
     // 2. Fetch target email
     const settings = await Settings.findOne();
-    const targetEmail = settings?.email || "contact@a-saan.com";
+    const targetEmail = settings?.email || "kontakt@a-saan.com";
 
     // 3. Send email using Resend
     const apiKey = process.env.RESEND_API_KEY;
@@ -30,6 +30,7 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
       await resend.emails.send({
         from: 'Asaan System <notifications@a-saan.com>',
         to: targetEmail,
+        reply_to: email,
         subject: `New Lead from ${name}`,
         html: `
           <h3>New Lead Received</h3>
@@ -42,7 +43,9 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
           <p>${message ? message.replace(/\n/g, '<br/>') : 'No message provided'}</p>
         `,
       });
-      console.log(`[RESEND SUCCESS] Sent notification to ${targetEmail}`);
+      console.log(`[RESEND SUCCESS] Sent notification to ${targetEmail} (Reply-to: ${email})`);
+    } else {
+      console.warn("[RESEND SKIP] No API key found in environment variables.");
     }
 
     res.status(201).json({ message: "Thanks! We'll be in touch soon.", id: lead._id });
