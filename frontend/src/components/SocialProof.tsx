@@ -76,7 +76,6 @@ const toneClass: Record<Creative["tone"], string> = {
 
 export function SocialProof() {
   const { lang } = useLang();
-  const [activeVideo, setActiveVideo] = useState<string | null>(null);
 
   const heading =
     lang === "de"
@@ -109,7 +108,7 @@ export function SocialProof() {
           <motion.div
             animate={{ x: ["0%", "-100%"] }}
             transition={{
-              duration: 30,
+              duration: 40,
               repeat: Infinity,
               ease: "linear",
             }}
@@ -139,7 +138,7 @@ export function SocialProof() {
                 </p>
                 <div className="mt-3 grid grid-cols-2 gap-3">
                   {c.creatives.map((cv, k) => (
-                    <CreativeCard key={k} creative={cv} onOpenVideo={() => setActiveVideo(cv.path)} />
+                    <CreativeCard key={k} creative={cv} />
                   ))}
                 </div>
               </article>
@@ -151,80 +150,28 @@ export function SocialProof() {
         <div className="absolute inset-y-0 left-0 w-24 bg-linear-to-r from-background to-transparent pointer-events-none z-10" />
         <div className="absolute inset-y-0 right-0 w-24 bg-linear-to-l from-background to-transparent pointer-events-none z-10" />
       </div>
-
-      {/* Video Modal */}
-      <AnimatePresence>
-        {activeVideo && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center p-5 bg-background/80 backdrop-blur-xl"
-            onClick={() => setActiveVideo(null)}
-          >
-            <motion.div
-              initial={{ scale: 0.9, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.9, opacity: 0 }}
-              className="relative max-w-lg w-full aspect-9/16 bg-black rounded-3xl overflow-hidden shadow-2xl"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                onClick={() => setActiveVideo(null)}
-                className="absolute top-4 right-4 z-10 h-10 w-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center hover:bg-white/20 transition"
-              >
-                <X size={20} />
-              </button>
-              <video
-                src={activeVideo}
-                className="w-full h-full object-contain"
-                controls
-                autoPlay
-                muted
-                playsInline
-              />
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
     </section>
   );
 }
 
-function CreativeCard({ creative, onOpenVideo }: { creative: Creative; onOpenVideo: () => void }) {
-  const [isHovered, setIsHovered] = useState(false);
-
+function CreativeCard({ creative }: { creative: Creative }) {
   return (
-    <button
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      onClick={onOpenVideo}
-      className="relative aspect-9/16 rounded-xl overflow-hidden group/item cursor-pointer text-left"
-    >
-      <div className={`absolute inset-0 bg-linear-to-br ${toneClass[creative.tone]} opacity-90 group-hover/item:opacity-100 transition-opacity`} />
+    <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm">
+      <div className={`absolute inset-0 bg-linear-to-br ${toneClass[creative.tone]} opacity-30`} />
       
-      {isHovered && (
-        <motion.video 
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 0.4 }}
-          src={creative.path} 
-          className="absolute inset-0 w-full h-full object-cover"
-          muted
-          loop
-          autoPlay
-          playsInline
-          preload="metadata"
-        />
-      )}
+      <video 
+        src={creative.path} 
+        className="absolute inset-0 w-full h-full object-cover"
+        muted
+        loop
+        autoPlay
+        playsInline
+        preload="auto"
+      />
 
-      <div className="absolute inset-0 flex flex-col justify-between p-3">
-        <div className="flex justify-end">
-          <div className="h-6 w-6 rounded-full bg-background/20 backdrop-blur-md flex items-center justify-center">
-            <Play size={10} className="fill-current ml-0.5" />
-          </div>
-        </div>
-        <span className="text-[11px] font-medium z-10">{creative.label}</span>
+      <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent">
+        <span className="text-[10px] font-medium text-white/90 uppercase tracking-wider">{creative.label}</span>
       </div>
-    </button>
+    </div>
   );
 }
