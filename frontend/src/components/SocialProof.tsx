@@ -103,17 +103,9 @@ export function SocialProof() {
         </div>
       </div>
 
-      <div className="mt-12 relative">
-        <div className="flex gap-5 px-5 md:px-8 overflow-hidden">
-          <motion.div
-            animate={{ x: ["0%", "-50%"] }} // Changed to -50% to match 2 sets
-            transition={{
-              duration: 60,
-              repeat: Infinity,
-              ease: "linear",
-            }}
-            className="flex gap-5 shrink-0"
-          >
+      <div className="mt-12 relative marquee-pause">
+        <div className="flex overflow-hidden">
+          <div className="flex gap-5 px-5 md:px-8 marquee-track-slow">
             {[...CLIENTS, ...CLIENTS].map((c, idx) => (
               <article
                 key={`${c.company}-${idx}`}
@@ -143,7 +135,7 @@ export function SocialProof() {
                 </div>
               </article>
             ))}
-          </motion.div>
+          </div>
         </div>
 
         {/* Gradient overlays to fade the edges */}
