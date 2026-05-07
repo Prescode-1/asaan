@@ -17,8 +17,8 @@ import nextgenAd from "../assets/Company/Nextgen/ad 3.mp4";
 import nextgenReel from "../assets/Company/Nextgen/reel 3.mp4";
 
 import vierwandeLogo from "../assets/Company/Vierwande/logo 4.jpg";
-import vierwandeAd from "../assets/Company/Vierwande/ad 4 (2).mp4";
-import vierwandeReel from "../assets/Company/Vierwande/reel 4 (2).mp4";
+const vierwandeAd = new URL("../assets/Company/Vierwande/ad 4 (2).mp4", import.meta.url).href;
+const vierwandeReel = new URL("../assets/Company/Vierwande/reel 4 (2).mp4", import.meta.url).href;
 
 type Creative = {
   label: string;
