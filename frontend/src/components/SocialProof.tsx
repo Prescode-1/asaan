@@ -10,7 +10,7 @@ import gutesReel from "../assets/Company/Gutes Set/reel 1.mp4";
 
 import lungoLogo from "../assets/Company/Lungo/Logo 2.png";
 import lungoAd from "../assets/Company/Lungo/ad 2.mp4";
-import lungoReel from "../assets/Company/Lungo/reel 2.mov";
+import lungoReel from "../assets/Company/Lungo/reel 2.mp4";
 
 import nextgenLogo from "../assets/Company/Nextgen/logo 3.jpg";
 import nextgenAd from "../assets/Company/Nextgen/ad 3.mp4";
