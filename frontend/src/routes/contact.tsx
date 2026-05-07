@@ -48,18 +48,41 @@ function ContactPage() {
     instagram: "https://www.instagram.com/asaan.co/"
   };
 
+  const [isExternallyTranslated, setIsExternallyTranslated] = useState(false);
+
+  useEffect(() => {
+    // Check if browser translation is active
+    const checkTranslation = () => {
+      const isTranslated = document.documentElement.classList.contains('translated-ltr') || 
+                          document.documentElement.classList.contains('translated-rtl') ||
+                          !!document.querySelector('.goog-te-banner-frame');
+      setIsExternallyTranslated(isTranslated);
+    };
+    
+    checkTranslation();
+    const timer = setInterval(checkTranslation, 2000);
+    return () => clearInterval(timer);
+  }, []);
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     setError("");
 
-    const formData = new FormData(e.currentTarget);
+    // Use FormData but be careful if Google Translate has messed with names
+    const form = e.currentTarget;
     const data = {
-      name: formData.get("name"),
-      email: formData.get("email"),
-      company: formData.get("company"),
-      message: formData.get("message"),
+      name: (form.querySelector('[name="name"]') as HTMLInputElement)?.value,
+      email: (form.querySelector('[name="email"]') as HTMLInputElement)?.value,
+      company: (form.querySelector('[name="company"]') as HTMLInputElement)?.value,
+      message: (form.querySelector('[name="message"]') as HTMLTextAreaElement)?.value,
     };
+
+    if (!data.name || !data.email) {
+      setError(lang === "de" ? "Name und E-Mail sind erforderlich." : "Name and email are required.");
+      setLoading(false);
+      return;
+    }
 
     try {
       const res = await fetch(`${API_BASE_URL}/leads`, {
@@ -68,14 +91,18 @@ function ContactPage() {
         body: JSON.stringify(data),
       });
 
-      if (!res.ok) throw new Error("Failed to send message");
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.message || "Failed to send message");
+      }
 
       setSent(true);
-    } catch (err) {
+    } catch (err: any) {
+      console.error("Form submission error:", err);
       setError(
         lang === "de"
-          ? "Fehler beim Senden. Bitte versuchen Sie es später erneut."
-          : "Error sending message. Please try again later.",
+          ? `Fehler beim Senden: ${err.message || "Bitte versuchen Sie es später erneut."}`
+          : `Error sending message: ${err.message || "Please try again later."}`,
       );
     } finally {
       setLoading(false);
@@ -207,11 +234,17 @@ function ContactPage() {
                     placeholder={t.contact.p_goal}
                   />
                 </Field>
+                {isExternallyTranslated && lang === "de" && (
+                  <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-600 text-xs font-medium animate-pulse">
+                    ⚠️ Browser-Übersetzung erkannt. Für beste Funktionalität bitte den Sprachumschalter oben nutzen.
+                  </div>
+                )}
                 {error && <p className="text-sm text-destructive font-medium">{error}</p>}
                 <button
                   type="submit"
                   disabled={loading}
                   className="cta-arrow w-fit mt-2 disabled:opacity-50"
+                  translate="no"
                 >
                   {loading ? (
                     <span className="flex items-center gap-2">
@@ -219,7 +252,7 @@ function ContactPage() {
                     </span>
                   ) : (
                     <>
-                      {t.contact.btn}{" "}
+                      <span translate="yes">{t.contact.btn}</span>{" "}
                       <span className="arrow">
                         <Send size={14} />
                       </span>
@@ -239,7 +272,7 @@ function ContactPage() {
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label className="block">
-      <span className="text-xs font-semibold tracking-[0.14em] uppercase text-muted-foreground">
+      <span className="text-xs font-semibold tracking-[0.14em] uppercase text-muted-foreground" translate="no">
         {label}
       </span>
       <div className="mt-2">{children}</div>
