@@ -35,7 +35,7 @@ type Client = {
 
 const CLIENTS: Client[] = [
   {
-    company: "GUTES SET",
+    company: "Gutes Set",
     logo: gutesLogo,
     creatives: [
       { label: "Ad Video", type: "ad", path: gutesAd, tone: "warm" },
@@ -59,7 +59,7 @@ const CLIENTS: Client[] = [
     ],
   },
   {
-    company: "VIERWANDE",
+    company: "Vierwande",
     logo: vierwandeLogo,
     creatives: [
       { label: "Ad Video", type: "ad", path: vierwandeAd, tone: "warm" },
