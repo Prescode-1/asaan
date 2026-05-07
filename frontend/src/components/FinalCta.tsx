@@ -77,11 +77,14 @@ export function FinalCta() {
           >
             <Link
               to="/contact"
-              className="cta-arrow mt-8 inline-flex bg-primary text-foreground hover:opacity-90"
+              className="cta-arrow mt-8 inline-flex bg-primary text-foreground hover:opacity-90 btn-premium shimmer-trigger overflow-hidden"
             >
-              {t.cta_block.button}
-              <span className="arrow bg-foreground text-primary">
-                <ArrowUpRight size={16} />
+              <div className="shimmer-overlay" />
+              <span className="relative z-10 flex items-center gap-2">
+                {t.cta_block.button}
+                <span className="arrow bg-foreground text-primary">
+                  <ArrowUpRight size={16} />
+                </span>
               </span>
             </Link>
           </motion.div>

@@ -119,10 +119,13 @@ function Index() {
               transition={{ duration: 0.5, delay: 0.25 }}
               className="mt-7 md:mt-8 flex flex-wrap items-center gap-3"
             >
-              <Link to="/contact" className="cta-arrow">
-                {t.hero.cta_primary}
-                <span className="arrow">
-                  <ArrowUpRight size={16} />
+              <Link to="/contact" className="cta-arrow btn-premium shimmer-trigger overflow-hidden">
+                <div className="shimmer-overlay" />
+                <span className="relative z-10 flex items-center gap-2">
+                  {t.hero.cta_primary}
+                  <span className="arrow">
+                    <ArrowUpRight size={16} />
+                  </span>
                 </span>
               </Link>
               <Link to="/services" className="cta-ghost">
