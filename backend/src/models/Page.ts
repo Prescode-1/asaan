@@ -9,7 +9,7 @@ const FieldSchema = new Schema(
     type: { type: String, enum: ["text", "textarea", "image", "video", "url", "color"] },
     value: { type: String, default: "" },
   },
-  { _id: false }
+  { _id: false },
 );
 
 const ListItemSchema = new Schema(
@@ -17,7 +17,7 @@ const ListItemSchema = new Schema(
     id: { type: String },
     fields: { type: Map, of: String },
   },
-  { _id: false }
+  { _id: false },
 );
 
 const ItemFieldSchema = new Schema(
@@ -26,7 +26,7 @@ const ItemFieldSchema = new Schema(
     label: { type: String },
     type: { type: String, enum: ["text", "textarea", "image", "video", "url", "color"] },
   },
-  { _id: false }
+  { _id: false },
 );
 
 const SectionSchema = new Schema(
@@ -41,7 +41,7 @@ const SectionSchema = new Schema(
       items: [ListItemSchema],
     },
   },
-  { _id: false }
+  { _id: false },
 );
 
 export interface IPage extends Document {
@@ -62,7 +62,7 @@ const PageSchema = new Schema<IPage>(
     seoDescription: { type: String, default: "" },
     sections: [SectionSchema],
   },
-  { timestamps: true }
+  { timestamps: true },
 );
 
 export const Page = mongoose.model<IPage>("Page", PageSchema);

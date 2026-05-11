@@ -1,6 +1,15 @@
-import { Router, Request, Response } from "express";
-import { verifySignature } from "@upstash/qstash/express";
+import { Router, Request, Response, NextFunction } from "express";
 import nodemailer from "nodemailer";
+
+// Simple secret-based guard (replaces QStash signature middleware)
+function requireSecret(req: Request, res: Response, next: NextFunction): void {
+  const secret = req.headers["x-job-secret"];
+  if (secret !== process.env.JOB_SECRET) {
+    res.status(401).json({ error: "Unauthorized" });
+    return;
+  }
+  next();
+}
 
 const router = Router();
 
@@ -15,14 +24,10 @@ const transporter = nodemailer.createTransport({
   },
 });
 
-// POST /api/jobs/send-email (Protected by QStash signature verification)
+// POST /api/jobs/send-email (protected by shared secret)
 router.post(
   "/send-email",
-  // verifySignature Middleware ensures this route can ONLY be called by Upstash QStash
-  verifySignature({
-    currentSigningKey: process.env.QSTASH_CURRENT_SIGNING_KEY,
-    nextSigningKey: process.env.QSTASH_NEXT_SIGNING_KEY,
-  }),
+  requireSecret,
   async (req: Request, res: Response): Promise<void> => {
     try {
       const { name, email, company, message, phone, targetEmail } = req.body;

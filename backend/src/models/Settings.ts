@@ -20,7 +20,7 @@ const SettingsSchema = new Schema<ISettings>(
     defaultLang: { type: String, enum: ["de", "en", "es", "fr"], default: "de" },
     primaryColor: { type: String, default: "#FFD700" },
   },
-  { timestamps: true }
+  { timestamps: true },
 );
 
 export const Settings = mongoose.model<ISettings>("Settings", SettingsSchema);

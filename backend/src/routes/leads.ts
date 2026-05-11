@@ -29,7 +29,7 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
       await resend.emails.send({
         from: 'Asaan System <notifications@a-saan.com>',
         to: targetEmail,
-        reply_to: email,
+        replyTo: email,
         subject: `New Lead from ${name}`,
         html: `
           <h3>New Lead Received</h3>
