@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { Calendar, TrendingUp } from "lucide-react";
-import { LineChart, Line, ResponsiveContainer, Area, AreaChart } from "recharts";
+import { TrendingUp } from "lucide-react";
+import { ResponsiveContainer, Area, AreaChart, LineChart, Line } from "recharts";
 import { useLang } from "@/i18n/LangContext";
 
 const sales = [

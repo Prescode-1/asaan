@@ -42,8 +42,6 @@ function AboutPage() {
   return (
     <div className="min-h-screen bg-background">
       <SiteHeader />
-
-      {/* Hero */}
       <section className="relative overflow-hidden">
         <div
           className="absolute inset-0 -z-10"
@@ -79,10 +77,7 @@ function AboutPage() {
                   "pay-per-appointment",
                   '<strong class="text-foreground">pay-per-appointment</strong>',
                 )
-                .replace(
-                  "gebuchte Termine",
-                  '<strong class="text-foreground">gebuchte Termine</strong>',
-                )
+                .replace("gebuchte Termine", '<strong class="text-foreground">gebuchte Termine</strong>')
                 .replace(
                   "Pay-per-Appointment",
                   '<strong class="text-foreground">Pay-per-Appointment</strong>',
@@ -102,8 +97,6 @@ function AboutPage() {
           </div>
         </div>
       </section>
-
-      {/* Story */}
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-12 md:py-20 grid lg:grid-cols-2 gap-10 items-center">
         <motion.div
           initial={{ opacity: 0, x: -24 }}
@@ -138,8 +131,6 @@ function AboutPage() {
           </div>
         </motion.div>
       </section>
-
-      {/* Values */}
       <section className="surface-soft py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="max-w-2xl">
@@ -168,10 +159,7 @@ function AboutPage() {
           </div>
         </div>
       </section>
-
       <TeamSection />
-
-      {/* CTA */}
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
         <div className="rounded-[2rem] bg-foreground text-background p-8 md:p-14 text-center relative overflow-hidden">
           <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-primary blur-3xl opacity-50" />
@@ -188,7 +176,6 @@ function AboutPage() {
           </Link>
         </div>
       </section>
-
       <SiteFooter />
     </div>
   );

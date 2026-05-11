@@ -2,18 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import {
-  Mail,
-  Linkedin,
-  Instagram,
-  Send,
-  CheckCircle2,
-  MessageCircle,
-  Loader2,
-} from "lucide-react";
+import { Mail, Linkedin, Instagram, Send, CheckCircle2, MessageCircle, Loader2 } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
-
 import { API_BASE_URL } from "@/lib/api";
 
 export const Route = createFileRoute("/contact")({
@@ -40,25 +31,24 @@ function ContactPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const { t, lang } = useLang();
-  
+
   const settings = {
     whatsappNumber: "4367761581933",
     email: "kontakt@a-saan.com",
     linkedin: "https://www.linkedin.com/company/a-saan/",
-    instagram: "https://www.instagram.com/asaan.co/"
+    instagram: "https://www.instagram.com/asaan.co/",
   };
 
   const [isExternallyTranslated, setIsExternallyTranslated] = useState(false);
 
   useEffect(() => {
-    // Check if browser translation is active
     const checkTranslation = () => {
-      const isTranslated = document.documentElement.classList.contains('translated-ltr') || 
-                          document.documentElement.classList.contains('translated-rtl') ||
-                          !!document.querySelector('.goog-te-banner-frame');
+      const isTranslated =
+        document.documentElement.classList.contains("translated-ltr") ||
+        document.documentElement.classList.contains("translated-rtl") ||
+        !!document.querySelector(".goog-te-banner-frame");
       setIsExternallyTranslated(isTranslated);
     };
-    
     checkTranslation();
     const timer = setInterval(checkTranslation, 2000);
     return () => clearInterval(timer);
@@ -69,7 +59,6 @@ function ContactPage() {
     setLoading(true);
     setError("");
 
-    // Use FormData but be careful if Google Translate has messed with names
     const form = e.currentTarget;
     const data = {
       name: (form.querySelector('[name="name"]') as HTMLInputElement)?.value,
@@ -79,7 +68,9 @@ function ContactPage() {
     };
 
     if (!data.name || !data.email) {
-      setError(lang === "de" ? "Name und E-Mail sind erforderlich." : "Name and email are required.");
+      setError(
+        lang === "de" ? "Name und E-Mail sind erforderlich." : "Name and email are required.",
+      );
       setLoading(false);
       return;
     }
@@ -188,10 +179,7 @@ function ContactPage() {
           </div>
         </div>
 
-        <form
-          onSubmit={handleSubmit}
-          className="rounded-3xl bg-card border border-border p-8 md:p-10"
-        >
+        <form onSubmit={handleSubmit} className="rounded-3xl bg-card border border-border p-8 md:p-10">
           {sent ? (
             <div className="text-center py-10">
               <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">
@@ -206,7 +194,13 @@ function ContactPage() {
               <p className="mt-2 text-sm text-muted-foreground">{t.contact.form_req}</p>
               <div className="mt-6 grid gap-4">
                 <Field label={t.contact.f_name}>
-                  <input name="name" required className="input" placeholder={t.contact.p_name} translate="no" />
+                  <input
+                    name="name"
+                    required
+                    className="input"
+                    placeholder={t.contact.p_name}
+                    translate="no"
+                  />
                 </Field>
                 <Field label={t.contact.f_email}>
                   <input
@@ -239,7 +233,8 @@ function ContactPage() {
                 </Field>
                 {isExternallyTranslated && lang === "de" && (
                   <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-600 text-xs font-medium animate-pulse">
-                    ⚠️ Browser-Übersetzung erkannt. Für beste Funktionalität bitte den Sprachumschalter oben nutzen.
+                    ⚠️ Browser-Übersetzung erkannt. Für beste Funktionalität bitte den
+                    Sprachumschalter oben nutzen.
                   </div>
                 )}
                 {error && <p className="text-sm text-destructive font-medium">{error}</p>}
@@ -275,7 +270,10 @@ function ContactPage() {
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label className="block">
-      <span className="text-xs font-semibold tracking-[0.14em] uppercase text-muted-foreground" translate="no">
+      <span
+        className="text-xs font-semibold tracking-[0.14em] uppercase text-muted-foreground"
+        translate="no"
+      >
         {label}
       </span>
       <div className="mt-2">{children}</div>

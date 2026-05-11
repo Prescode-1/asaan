@@ -1,9 +1,9 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { Coins, ShieldCheck, CalendarCheck } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { useLang } from "@/i18n/LangContext";
 
-const itemVariants = {
+const itemVariants: Variants = {
   hidden: { opacity: 0, x: 40, scale: 0.95 },
   visible: (i: number) => ({
     opacity: 1,
@@ -12,7 +12,7 @@ const itemVariants = {
     transition: {
       duration: 0.5,
       delay: i * 0.15,
-      ease: [0.25, 0.46, 0.45, 0.94],
+      ease: [0.25, 0.46, 0.45, 0.94] as [number, number, number, number],
     },
   }),
 };
@@ -58,10 +58,7 @@ export function PayPerAppointment() {
               {t.pay.sub}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                to="/contact"
-                className="cta-arrow bg-primary text-foreground hover:opacity-90"
-              >
+              <Link to="/contact" className="cta-arrow bg-primary text-foreground hover:opacity-90">
                 {t.pay.cta}
                 <span className="arrow bg-foreground text-primary">→</span>
               </Link>
@@ -91,9 +88,7 @@ export function PayPerAppointment() {
                     </div>
                     <div>
                       <h3 className="text-base font-semibold">{item.t}</h3>
-                      <p className="mt-1 text-sm text-background/70">
-                        {item.d}
-                      </p>
+                      <p className="mt-1 text-sm text-background/70">{item.d}</p>
                     </div>
                   </div>
                 </motion.div>

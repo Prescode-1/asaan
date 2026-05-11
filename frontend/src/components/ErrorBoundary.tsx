@@ -29,9 +29,7 @@ export class ErrorBoundary extends React.Component<Props, State> {
         this.props.fallback ?? (
           <div className="flex min-h-[200px] items-center justify-center p-8 text-center">
             <div>
-              <p className="text-lg font-semibold text-foreground">
-                Something went wrong
-              </p>
+              <p className="text-lg font-semibold text-foreground">Something went wrong</p>
               <p className="mt-1 text-sm text-muted-foreground">
                 Please refresh the page to try again.
               </p>

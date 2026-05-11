@@ -29,7 +29,7 @@ export function LangProvider({ children }: { children: ReactNode }) {
     const syncWithBrowser = () => {
       const htmlLang = document.documentElement.lang.toLowerCase();
       let target: Lang | null = null;
-      
+
       if (htmlLang.startsWith("en")) target = "en";
       else if (htmlLang.startsWith("de")) target = "de";
 
@@ -37,13 +37,18 @@ export function LangProvider({ children }: { children: ReactNode }) {
         setLangState(target);
         try {
           window.localStorage.setItem("asaan-lang", target);
-        } catch { /* ignore */ }
+        } catch {
+          /* ignore */
+        }
       }
     };
 
     const observer = new MutationObserver((mutations) => {
       for (const mutation of mutations) {
-        if (mutation.type === "attributes" && (mutation.attributeName === "lang" || mutation.attributeName === "class")) {
+        if (
+          mutation.type === "attributes" &&
+          (mutation.attributeName === "lang" || mutation.attributeName === "class")
+        ) {
           syncWithBrowser();
           break;
         }

@@ -25,15 +25,23 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
       >
         <Globe size={14} className="group-hover:rotate-30 transition-transform duration-500" />
         {!compact && <span>{LANG_LABELS[lang]}</span>}
-        <ChevronDown size={12} className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`} />
+        <ChevronDown
+          size={12}
+          className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`}
+        />
       </button>
       {open && (
         <div className="absolute right-0 mt-2 w-44 rounded-2xl bg-card border border-border shadow-(--shadow-card) overflow-hidden z-50 animate-fade-in">
           {(Object.keys(LANG_LABELS) as Lang[]).map((l) => (
             <button
               key={l}
-              onClick={() => { setLang(l); setOpen(false); }}
-              className={`w-full flex items-center justify-between px-4 py-2.5 text-sm hover:bg-primary/10 transition ${l === lang ? "font-semibold" : ""}`}
+              onClick={() => {
+                setLang(l);
+                setOpen(false);
+              }}
+              className={`w-full flex items-center justify-between px-4 py-2.5 text-sm hover:bg-primary/10 transition ${
+                l === lang ? "font-semibold" : ""
+              }`}
             >
               <span className="flex items-center gap-2">
                 <span className="text-xs font-bold text-muted-foreground w-6">{LANG_LABELS[l]}</span>

@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
-import { useEffect, useRef, useState } from "react";
-import { Play, X } from "lucide-react";
+import { useEffect, useRef } from "react";
 
 // Import Assets
 import gutesLogo from "../assets/Company/Gutes Set/logo 1.png";
@@ -68,12 +67,6 @@ const CLIENTS: Client[] = [
   },
 ];
 
-const toneClass: Record<Creative["tone"], string> = {
-  warm: "from-primary-soft to-primary/40",
-  cool: "from-accent to-secondary",
-  bold: "from-foreground/90 to-foreground text-background",
-};
-
 export function SocialProof() {
   const { lang } = useLang();
 
@@ -86,8 +79,7 @@ export function SocialProof() {
     lang === "de"
       ? "Eine Auswahl an Marken, für die wir Anzeigen entwickeln, schalten und optimieren."
       : "A selection of brands we build, run and optimise creative for.";
-  const featuredLabel =
-    lang === "de" ? "Beste Creatives" : "Featured creatives";
+  const featuredLabel = lang === "de" ? "Beste Creatives" : "Featured creatives";
 
   return (
     <section className="surface-soft py-20 overflow-hidden relative">
@@ -97,9 +89,7 @@ export function SocialProof() {
           <h2 className="mt-4 text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">
             {heading}
           </h2>
-          <p className="mt-4 text-muted-foreground text-base md:text-lg">
-            {sub}
-          </p>
+          <p className="mt-4 text-muted-foreground text-base md:text-lg">{sub}</p>
         </div>
       </div>
 
@@ -116,9 +106,7 @@ export function SocialProof() {
                     <img src={c.logo} alt={c.company} className="h-full w-full object-contain" />
                   </div>
                   <div className="min-w-0">
-                    <p className="font-display font-semibold truncate">
-                      {c.company}
-                    </p>
+                    <p className="font-display font-semibold truncate">{c.company}</p>
                     <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
                       Client
                     </p>
@@ -156,7 +144,7 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
           if (videoRef.current) {
             if (entry.isIntersecting) {
               videoRef.current.play().catch(() => {
-                // Ignore play errors (e.g. user hasn't interacted with page)
+                // Ignore play errors
               });
             } else {
               videoRef.current.pause();
@@ -164,7 +152,7 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     if (videoRef.current) {
@@ -178,11 +166,11 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
     <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted flex items-center justify-center">
       {/* Logo as placeholder while video loads */}
       <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
-      
-      <video 
+
+      <video
         ref={videoRef}
         key={creative.path}
-        src={creative.path} 
+        src={creative.path}
         className="absolute inset-0 w-full h-full object-cover z-10"
         muted
         loop
@@ -191,7 +179,9 @@ function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) 
       />
 
       <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent z-20">
-        <span className="text-[10px] font-medium text-white/90 uppercase tracking-wider">{creative.label}</span>
+        <span className="text-[10px] font-medium text-white/90 uppercase tracking-wider">
+          {creative.label}
+        </span>
       </div>
     </div>
   );

@@ -99,7 +99,7 @@ function ServicesPage() {
       </section>
 
       <PayPerAppointment />
-      
+
       {/* Featured Visual Section */}
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-10 md:py-16">
         <motion.div
@@ -108,13 +108,15 @@ function ServicesPage() {
           viewport={{ once: true }}
           className="rounded-[2.5rem] overflow-hidden aspect-video md:aspect-21/9 border border-border shadow-2xl relative image-blend-container image-grain border-premium group"
         >
-          <img 
-            src={heroPortrait} 
-            alt="Strategic growth session" 
+          <img
+            src={heroPortrait}
+            alt="Strategic growth session"
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
           />
           <div className="absolute inset-0 bg-linear-to-t from-background/80 via-transparent to-transparent flex items-end p-8 md:p-12">
-            <p className="text-sm font-medium tracking-wider uppercase text-primary drop-shadow-sm">Strategic Excellence</p>
+            <p className="text-sm font-medium tracking-wider uppercase text-primary drop-shadow-sm">
+              Strategic Excellence
+            </p>
           </div>
         </motion.div>
       </section>

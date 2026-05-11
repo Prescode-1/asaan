@@ -1,8 +1,8 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { Search, Megaphone, Bot, Workflow } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
-const cardVariants = {
+const cardVariants: Variants = {
   hidden: { opacity: 0, y: 30, scale: 0.96 },
   visible: (i: number) => ({
     opacity: 1,
@@ -11,7 +11,7 @@ const cardVariants = {
     transition: {
       duration: 0.5,
       delay: i * 0.1,
-      ease: "easeOut",
+      ease: "easeOut" as const,
     },
   }),
 };

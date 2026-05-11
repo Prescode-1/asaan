@@ -1,5 +1,8 @@
 import {
-  Accordion, AccordionContent, AccordionItem, AccordionTrigger
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
 } from "@/components/ui/accordion";
 import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
@@ -9,8 +12,10 @@ export function HomeFAQ() {
   return (
     <section className="mx-auto max-w-5xl px-5 md:px-8 py-16 md:py-20">
       <motion.div
-        initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }} transition={{ duration: 0.5 }}
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
         className="text-center max-w-2xl mx-auto"
       >
         <span className="chip-soft">{t.faq.chip}</span>

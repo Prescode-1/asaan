@@ -2,8 +2,14 @@ import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
 
 const LOGOS = [
-  "Klein Logistik", "BauTech GmbH", "Studio Fenix", "Sparhaus Berlin",
-  "NordCare", "Velo+", "Atelier Mond", "Helios Bau",
+  "Klein Logistik",
+  "BauTech GmbH",
+  "Studio Fenix",
+  "Sparhaus Berlin",
+  "NordCare",
+  "Velo+",
+  "Atelier Mond",
+  "Helios Bau",
 ];
 
 export function LogoMarquee() {

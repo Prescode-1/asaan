@@ -6,7 +6,10 @@ import { TRANSLATIONS } from "@/i18n/translations";
 
 export const Route = createFileRoute("/terms")({
   head: () => {
-    const lang = (typeof window !== "undefined" && window.localStorage.getItem("asaan-lang") === "en") ? "en" : "de";
+    const lang =
+      typeof window !== "undefined" && window.localStorage.getItem("asaan-lang") === "en"
+        ? "en"
+        : "de";
     const t = TRANSLATIONS[lang];
     return {
       meta: [
