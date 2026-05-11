@@ -31,7 +31,7 @@ const TEAM = [
   },
 ];
 
-export function TeamSection() {
+export function TeamSection({ hideBottomImages = false }: { hideBottomImages?: boolean } = {}) {
   const { t } = useLang();
   return (
     <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
@@ -99,28 +99,30 @@ export function TeamSection() {
         ))}
       </div>
 
-      <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
-        <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
-          <img
-            src={collab}
-            alt="asaan team collaborating in the studio"
-            width={1280}
-            height={800}
-            loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
-          />
+      {!hideBottomImages && (
+        <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
+          <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
+            <img
+              src={collab}
+              alt="asaan team collaborating in the studio"
+              width={1280}
+              height={800}
+              loading="lazy"
+              className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
+            />
+          </div>
+          <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
+            <img
+              src={meeting}
+              alt="asaan strategy session"
+              width={1280}
+              height={800}
+              loading="lazy"
+              className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
+            />
+          </div>
         </div>
-        <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
-          <img
-            src={meeting}
-            alt="asaan strategy session"
-            width={1280}
-            height={800}
-            loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
-          />
-        </div>
-      </div>
+      )}
     </section>
   );
 }

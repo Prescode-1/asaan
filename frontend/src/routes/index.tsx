@@ -197,7 +197,7 @@ function Index() {
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
       >
-        <TeamSection />
+        <TeamSection hideBottomImages={true} />
       </motion.div>
 
       <motion.div

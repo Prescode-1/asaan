@@ -194,7 +194,7 @@ const en: Dict = {
     title_a: "Build a ",
     title_em: "second sales channel",
     title_b: " that books meetings — predictably.",
-    sub: "asaan engineers a complete growth system for ambitious B2B companies — Google Ads, Meta Ads & AI lead nurturing — delivered on a pay-per-appointment model. You only pay for booked meetings.",
+    sub: "asaan engineers a complete growth system for ambitious B2B companies. Google Ads, Meta Ads & AI lead nurturing, delivered on a pay-per-appointment model. You only pay for booked meetings.",
     cta_primary: "Book a free call",
     cta_secondary: "Learn more →",
     dashboard: {
@@ -254,7 +254,7 @@ const en: Dict = {
       },
     ],
   },
-  social: { chip: "Trusted by founders", title: "Companies already growing with the asaan system." },
+  social: { chip: "Trusted by founders", title: "Companies that are growing with the asaan system." },
   team: {
     chip: "The Team",
     title: "Two Heads. One Goal: your calendar full of qualified appointments.",
@@ -262,7 +262,7 @@ const en: Dict = {
   },
   career_preview: { 
     chip: "Careers", 
-    title: "Build the future of growth — with us.", 
+    title: "Build the future of growth with us.", 
     sub: "Small team. Big ambition. We're always interested in exceptional people in performance marketing, sales automation and AI engineering.", 
     cta: "See open roles",
     roles: [
@@ -353,44 +353,44 @@ const en: Dict = {
       },
       {
         t: "Built for global scale",
-        d: "EN, DE — our team and our system are built for ambitious companies wherever growth happens.",
+        d: "EN, DE. Our team and our system are built for ambitious companies wherever growth happens.",
       },
       {
         t: "Architects, not agency reps",
         d: "You don't talk to account managers. You talk to the architects who build and run your growth system.",
       },
     ],
-    cta_title: "Want to meet the architects?",
-    cta_sub: "Book a 30-minute call. No pitch deck — just an honest conversation about whether asaan can build a second sales channel for your business.",
+    cta_title: "Let's get to know each other!",
+    cta_sub: "Book a 30-minute call. No pitch deck, just an honest conversation about whether asaan can build a second sales channel for your business.",
     cta_button: "Book a free call"
   },
   services_page: {
     chip: "Services",
     title_a: "Your ",
     title_em: "second sales channel",
-    title_b: " — engineered for predictable, qualified appointments.",
-    sub: "We don't generate \"leads\" and call it a day. We build a complete second sales channel that brings inquiries and meetings into your business — regularly and predictably — so growth stops being a hope and starts being a system.",
+    title_b: ", engineered for predictable, qualified appointments.",
+    sub: "We don't generate \"leads\" and call it a day. We build a complete second sales channel that brings inquiries and meetings into your business, regularly and predictably. This way, growth stops being a hope and starts being a system.",
     cta_primary: "Book a strategy call",
     cta_secondary: "Meet the team →",
     pillars: [
       {
         n: "01",
         t: "Performance Marketing",
-        d: "Mainly Google Ads — search intent at its highest point of demand. We layer Meta Ads where your audience benefits from social discovery. Every campaign is engineered toward one outcome: qualified prospects who book.",
+        d: "Mainly Google Ads, focusing on search intent at its highest point of demand. We layer Meta Ads where your audience benefits from social discovery. Every campaign is engineered toward one outcome: qualified prospects who book.",
       },
       {
         n: "02",
-        t: "AI Lead Nurturing — 24/7",
-        d: "Real AI agents that inform, qualify and guide every prospect — around the clock, in your tone of voice. Automated workflows and structured follow-up sequences mean leads never go cold; they get conversations until they're calendar-ready.",
+        t: "AI Lead Nurturing 24/7",
+        d: "Real AI agents that inform, qualify and guide every prospect around the clock, in your tone of voice. Automated workflows and structured follow-up sequences mean leads never go cold; they get conversations until they're calendar-ready.",
       },
     ],
     pred_chip: "Predictability",
-    pred_title: "Inquiries and appointments — regularly. Not occasionally.",
-    pred_sub: "The point of a second sales channel is that you can rely on it. Our system is engineered to deliver a predictable cadence of qualified meetings into your calendar — not feast-and-famine spikes.",
+    pred_title: "Inquiries and appointments regularly. Not occasionally.",
+    pred_sub: "The point of a second sales channel is that you can rely on it. Our system is engineered to deliver a predictable cadence of qualified meetings into your calendar, not feast-and-famine spikes.",
     pred_items: [
       {
         t: "Predictable, week after week",
-        d: "Once the system is dialled in (months 1–3), inquiries and appointments arrive on a regular, forecastable cadence — not in random spikes.",
+        d: "Once the system is dialled in (months 1 to 3), inquiries and appointments arrive on a regular, forecastable cadence, not in random spikes.",
       },
       {
         t: "Calendar-confirmed meetings",
@@ -405,10 +405,10 @@ const en: Dict = {
   contact: {
     chip: "Contact",
     title: "Let's see if we're a fit.",
-    sub: "Book a free 30-minute strategy call. We'll honestly assess together whether asaan can move the needle for your business — and tell you straight if we can't.",
-    wa_fast: "Fastest reply — usually within 1 hour",
+    sub: "Book a free 30-minute strategy call. We'll honestly assess together whether asaan can move the needle for your business, and tell you straight if we can't.",
+    wa_fast: "Fastest reply, usually within 1 hour",
     ig_follow: "Follow for growth insights",
-    form_success: "Thanks — we'll be in touch.",
+    form_success: "Thanks, we'll be in touch.",
     form_success_sub: "We typically reply within one business day.",
     form_title: "Send us a message",
     form_req: "All fields required.",
@@ -424,8 +424,8 @@ const en: Dict = {
   },
   career: {
     chip: "Careers",
-    title: "Build the future of growth — with us.",
-    sub: "We're a small, ambitious team. When we open new roles, you'll find them here first. No corporate hoops, no recruiters — just direct conversations with the founders.",
+    title: "Build the future of growth with us.",
+    sub: "We're a small, ambitious team. When we open new roles, you'll find them here first. No corporate hoops, no recruiters, just direct conversations with the founders.",
     no_roles: "Spontaneous Application:",
     no_roles_sub: "Are you talented, motivated and ready for your next career adventure? At asaan we celebrate people who think ahead, get things done and bring fresh ideas to the team.\n\nMaybe we don't have the perfect position open for you right now, but your skills, experience and personality could be a great fit for us in the future.",
     btn: "Send an introduction",
@@ -435,7 +435,7 @@ const en: Dict = {
   whatsapp: {
     greeting: "Hi asaan! I'd like to book a free strategy call.",
     heading: "Chat with us",
-    sub: "Usually replies within 1 hour · Mon–Fri 9am–6pm.",
+    sub: "Usually replies within 1 hour. Mon to Fri 9am to 6pm.",
     cta: "Open WhatsApp"
   },
   legal: {
@@ -452,7 +452,7 @@ const en: Dict = {
     privacy_items: [
       { h: "1. Data we collect", p: "Contact form submissions (name, email, company, message), basic analytics (anonymised page views, referrer, device type)." },
       { h: "2. How we use your data", p: "Solely to respond to your inquiry, deliver our services, and improve the website experience. We never sell or share your data with third parties for marketing purposes." },
-      { h: "3. Legal basis", p: "Art. 6 (1) lit. a, b and f GDPR — your consent, contractual necessity, and our legitimate interest in operating a secure, high-performance website." },
+      { h: "3. Legal basis", p: "Art. 6 (1) lit. a, b and f GDPR. Your consent, contractual necessity, and our legitimate interest in operating a secure, high-performance website." },
       { h: "4. Your rights", p: "Access, rectification, deletion, restriction, portability, objection. Contact kontakt@a-saan.com to exercise any of these rights." },
       { h: "5. Retention", p: "Inquiry data is kept for as long as necessary to handle your request and comply with legal obligations, then deleted." },
       { h: "6. Contact", p: "Questions about privacy? Email kontakt@a-saan.com." }
@@ -469,15 +469,15 @@ const en: Dict = {
     ]
   },
   meta: {
-    home_title: "asaan — Pay-per-Appointment Growth Agency",
-    home_desc: "We build a second sales channel for ambitious B2B companies. Google Ads, Meta Ads & AI lead nurturing on a pay-per-appointment model — you only pay for booked meetings.",
-    about_title: "About the Architects — asaan",
+    home_title: "asaan - Pay-per-Appointment Growth Agency",
+    home_desc: "We build a second sales channel for ambitious B2B companies. Google Ads, Meta Ads & AI lead nurturing on a pay-per-appointment model. You only pay for booked meetings.",
+    about_title: "About the Architects - asaan",
     about_desc: "Meet Edriss, Josef and Ojo. We build predictable sales channels for B2B companies by combining human strategy with AI-powered lead nurturing.",
-    services_title: "Services — Build a Second Sales Channel | asaan",
-    services_desc: "We build a second sales channel for ambitious B2B companies — Google Ads, Meta Ads, and 24/7 AI agents that inform, qualify and guide prospects to booked meetings.",
-    contact_title: "Contact — Book a free strategy call | asaan",
+    services_title: "Services - Build a Second Sales Channel | asaan",
+    services_desc: "We build a second sales channel for ambitious B2B companies. Google Ads, Meta Ads, and 24/7 AI agents that inform, qualify and guide prospects to booked meetings.",
+    contact_title: "Contact - Book a free strategy call | asaan",
     contact_desc: "Book a free strategy call with asaan. Tell us about your business and we'll show you whether our pay-per-appointment system fits.",
-    career_title: "Careers — Join asaan",
+    career_title: "Careers - Join asaan",
     career_desc: "Join the asaan team. We're building the most respected pay-per-appointment growth agency in the DACH region.",
     imprint_title: "Imprint | asaan",
     imprint_desc: "Legal information and imprint for asaan.",
@@ -520,7 +520,7 @@ const de: Dict = {
     title_a: "Baue einen ",
     title_em: "zweiten Vertriebskanal",
     title_b: " auf, der planbar Termine bringt.",
-    sub: "asaan baut ambitionierten B2B-Unternehmen ein komplettes Wachstumssystem — Google Ads, Meta Ads & KI-Lead-Nurturing — auf Basis eines Pay-per-Appointment-Modells. Du zahlst nur für gebuchte Termine.",
+    sub: "asaan baut ambitionierten B2B-Unternehmen ein komplettes Wachstumssystem. Google Ads, Meta Ads & KI-Lead-Nurturing, auf Basis eines Pay-per-Appointment-Modells. Du zahlst nur für gebuchte Termine.",
     cta_primary: "Kostenloses Gespräch buchen",
     cta_secondary: "Mehr erfahren →",
     dashboard: {
@@ -580,15 +580,15 @@ const de: Dict = {
       },
     ],
   },
-  social: { chip: "Vertrauen von Gründern", title: "Unternehmen, die bereits mit dem asaan-System wachsen." },
+  social: { chip: "Vertrauen von Gründern", title: "Unternehmen, die mit dem asaan-System wachsen." },
   team: {
     chip: "Das Team",
     title: "Zwei Köpfe. Ein Ziel: dein Kalender voller qualifizierter Termine.",
-    sub: "Edriss und Josef stehen für ein System, das nicht auf Zufall basiert - sondern auf Strategie, Umsetzung und konsequenter Optimierung.",
+    sub: "Edriss und Josef stehen für ein System, das nicht auf Zufall basiert, sondern auf Strategie, Umsetzung und konsequenter Optimierung.",
   },
   career_preview: { 
     chip: "Karriere", 
-    title: "Gestalte die Zukunft des Wachstums — mit uns.", 
+    title: "Gestalte die Zukunft des Wachstums mit uns.", 
     sub: "Kleines Team. Großer Anspruch. Wir suchen immer außergewöhnliche Talente in Performance-Marketing, Sales-Automation und KI-Engineering.", 
     cta: "Offene Stellen ansehen",
     roles: [
@@ -606,7 +606,7 @@ const de: Dict = {
   },
   faq: {
     chip: "FAQ",
-    title: "Ehrliche Antworten — bevor du fragst.",
+    title: "Ehrliche Antworten, bevor du fragst.",
     items: [
       {
         q: "Für welche Unternehmen ist euer System geeignet?",
@@ -618,7 +618,7 @@ const de: Dict = {
       },
       {
         q: "Was kostet die Zusammenarbeit?",
-        a: "Wir arbeiten mit einer einmaligen Setup-Gebühr plus einem Pay-per-Appointment-Modell. Du zahlst erst, wenn Ergebnisse — gebuchte, qualifizierte Termine — geliefert werden.",
+        a: "Wir arbeiten mit einer einmaligen Setup-Gebühr plus einem Pay-per-Appointment-Modell. Du zahlst erst, wenn Ergebnisse, also gebuchte und qualifizierte Termine, geliefert werden.",
       },
       {
         q: "Gibt es eine Mindestlaufzeit?",
@@ -626,7 +626,7 @@ const de: Dict = {
       },
       {
         q: "Gibt es eine Garantie auf Ergebnisse?",
-        a: "Ja — durch unser Pay-per-Appointment-Modell zahlst du nur für tatsächlich gebuchte Termine. Dein Risiko bleibt gering, unser Fokus auf messbare Ergebnisse hoch.",
+        a: "Ja. Durch unser Pay-per-Appointment-Modell zahlst du nur für tatsächlich gebuchte Termine. Dein Risiko bleibt gering, unser Fokus auf messbare Ergebnisse hoch.",
       },
       {
         q: "Was unterscheidet euch von einer klassischen Agentur?",
@@ -640,7 +640,7 @@ const de: Dict = {
   },
   footer: {
     tagline:
-      "Wir bauen ambitionierten Unternehmen einen zweiten Vertriebskanal — Google Ads, Meta Ads und KI-gestütztes Lead-Nurturing auf Pay-per-Appointment-Basis.",
+      "Wir bauen ambitionierten Unternehmen einen zweiten Vertriebskanal. Google Ads, Meta Ads und KI-gestütztes Lead-Nurturing auf Pay-per-Appointment-Basis.",
     company: "Unternehmen",
     legal: "Rechtliches",
     rights: "Alle Rechte vorbehalten.",
@@ -663,7 +663,7 @@ const de: Dict = {
     values: [
       {
         t: "Ergebnisse statt Output",
-        d: "Wir berechnen dir keine Slides, Screenshots oder Stunden. Wir berechnen dir gebuchte, qualifizierte Termine — Punkt.",
+        d: "Wir berechnen dir keine Slides, Screenshots oder Stunden. Wir berechnen dir gebuchte, qualifizierte Termine. Punkt.",
       },
       {
         t: "Skin in the Game",
@@ -679,44 +679,44 @@ const de: Dict = {
       },
       {
         t: "Gebaut für globale Skalierung",
-        d: "EN, DE — unser Team und unser System sind für ambitionierte Unternehmen gebaut, wo immer Wachstum stattfindet.",
+        d: "EN, DE. Unser Team und unser System sind für ambitionierte Unternehmen gebaut, wo immer Wachstum stattfindet.",
       },
       {
         t: "Architekten, keine Agentur-Reps",
         d: "Du sprichst nicht mit Account-Managern. Du sprichst mit den Architekten, die dein Wachstumssystem bauen und betreiben.",
       },
     ],
-    cta_title: "Möchtest du die Architekten kennenlernen?",
-    cta_sub: "Buche ein 30-minütiges Gespräch. Kein Pitch Deck — nur ein ehrliches Gespräch darüber, ob asaan einen zweiten Vertriebskanal für dein Unternehmen bauen kann.",
+    cta_title: "Lass uns einander kennenlernen!",
+    cta_sub: "Buche ein 30-minütiges Gespräch. Kein Pitch Deck, nur ein ehrliches Gespräch darüber, ob asaan einen zweiten Vertriebskanal für dein Unternehmen bauen kann.",
     cta_button: "Kostenloses Gespräch buchen"
   },
   services_page: {
     chip: "Leistungen",
     title_a: "Dein ",
     title_em: "zweiter Vertriebskanal",
-    title_b: " — gebaut für planbare, qualifizierte Termine.",
-    sub: "Wir generieren keine \"Leads\" und machen dann Feierabend. Wir bauen einen kompletten zweiten Vertriebskanal, der Anfragen und Termine in dein Unternehmen bringt — regelmäßig und planbar — damit Wachstum keine Hoffnung mehr ist, sondern ein System.",
+    title_b: ", gebaut für planbare, qualifizierte Termine.",
+    sub: "Wir generieren keine \"Leads\" und machen dann Feierabend. Wir bauen einen kompletten zweiten Vertriebskanal, der Anfragen und Termine in dein Unternehmen bringt, regelmäßig und planbar. Damit Wachstum keine Hoffnung mehr ist, sondern ein System.",
     cta_primary: "Strategiegespräch buchen",
     cta_secondary: "Das Team kennenlernen →",
     pillars: [
       {
         n: "01",
         t: "Performance Marketing",
-        d: "Hauptsächlich Google Ads — Suchintention an ihrem höchsten Punkt der Nachfrage. Wir schichten Meta Ads darüber, wo deine Zielgruppe von sozialer Entdeckung profitiert. Jede Kampagne ist auf ein Ergebnis ausgerichtet: qualifizierte Interessenten, die buchen.",
+        d: "Hauptsächlich Google Ads, Suchintention an ihrem höchsten Punkt der Nachfrage. Wir schichten Meta Ads darüber, wo deine Zielgruppe von sozialer Entdeckung profitiert. Jede Kampagne ist auf ein Ergebnis ausgerichtet: qualifizierte Interessenten, die buchen.",
       },
       {
         n: "02",
-        t: "KI Lead Nurturing — 24/7",
-        d: "Echte KI-Agenten, die jeden Interessenten informieren, qualifizieren und anleiten — rund um die Uhr, in deinem Tonfall. Automatisierte Workflows und strukturierte Follow-up-Sequenzen bedeuten, dass Leads nie kalt werden; sie führen Gespräche, bis sie kalenderbereit sind.",
+        t: "KI Lead Nurturing 24/7",
+        d: "Echte KI-Agenten, die jeden Interessenten informieren, qualifizieren und anleiten, rund um die Uhr, in deinem Tonfall. Automatisierte Workflows und strukturierte Follow-up-Sequenzen bedeuten, dass Leads nie kalt werden; sie führen Gespräche, bis sie kalenderbereit sind.",
       },
     ],
     pred_chip: "Planbarkeit",
-    pred_title: "Anfragen und Termine — regelmäßig. Nicht ab und zu.",
-    pred_sub: "Der Sinn eines zweiten Vertriebskanals ist, dass du dich darauf verlassen kannst. Unser System ist darauf ausgelegt, eine planbare Kadenz an qualifizierten Terminen in deinen Kalender zu liefern — keine unregelmäßigen Spitzen.",
+    pred_title: "Anfragen und Termine regelmäßig. Nicht ab und zu.",
+    pred_sub: "Der Sinn eines zweiten Vertriebskanals ist, dass du dich darauf verlassen kannst. Unser System ist darauf ausgelegt, eine planbare Kadenz an qualifizierten Terminen in deinen Kalender zu liefern, keine unregelmäßigen Spitzen.",
     pred_items: [
       {
         t: "Planbar, Woche für Woche",
-        d: "Sobald das System eingestellt ist (Monate 1–3), kommen Anfragen und Termine in einem regelmäßigen, prognostizierbaren Rhythmus an — nicht in zufälligen Spikes.",
+        d: "Sobald das System eingestellt ist (Monate 1 bis 3), kommen Anfragen und Termine in einem regelmäßigen, prognostizierbaren Rhythmus an, nicht in zufälligen Spikes.",
       },
       {
         t: "Kalenderbestätigte Termine",
@@ -731,10 +731,10 @@ const de: Dict = {
   contact: {
     chip: "Kontakt",
     title: "Lass uns sehen, ob es passt.",
-    sub: "Buche ein kostenloses 30-minütiges Strategiegespräch. Wir bewerten ehrlich gemeinsam, ob asaan für dein Unternehmen einen Unterschied machen kann — und sagen es dir direkt, wenn nicht.",
-    wa_fast: "Schnellste Antwort — meist innerhalb 1 Stunde",
+    sub: "Buche ein kostenloses 30-minütiges Strategiegespräch. Wir bewerten ehrlich gemeinsam, ob asaan für dein Unternehmen einen Unterschied machen kann, und sagen es dir direkt, wenn nicht.",
+    wa_fast: "Schnellste Antwort, meist innerhalb 1 Stunde",
     ig_follow: "Folge uns für Wachstums-Insights",
-    form_success: "Danke — wir melden uns.",
+    form_success: "Danke, wir melden uns.",
     form_success_sub: "Wir antworten in der Regel innerhalb eines Werktages.",
     form_title: "Schreib uns eine Nachricht",
     form_req: "Alle Felder erforderlich.",
@@ -750,8 +750,8 @@ const de: Dict = {
   },
   career: {
     chip: "Karriere",
-    title: "Gestalte die Zukunft des Wachstums — mit uns.",
-    sub: "Wir sind ein kleines, ambitioniertes Team. Wenn wir neue Positionen öffnen, findest du sie hier zuerst. Keine Bewerbungsportale, keine Recruiter — nur direkte Gespräche mit den Gründern.",
+    title: "Gestalte die Zukunft des Wachstums mit uns.",
+    sub: "Wir sind ein kleines, ambitioniertes Team. Wenn wir neue Positionen öffnen, findest du sie hier zuerst. Keine Bewerbungsportale, keine Recruiter, nur direkte Gespräche mit den Gründern.",
     no_roles: "Initiativbewerbung:",
     no_roles_sub: "Bist du talentiert, motiviert und bereit für dein nächstes Karriere-Abenteuer? Bei der asaan feiern wir Menschen, die mitdenken, anpacken und frische Ideen ins Team bringen.\n\nVielleicht haben wir gerade nicht die perfekte Stelle für dich offen aber deine Skills, Erfahrungen und Persönlichkeit könnten in Zukunft richtig gut zu uns passen.",
     btn: "Initiativbewerbung senden",
@@ -761,7 +761,7 @@ const de: Dict = {
   whatsapp: {
     greeting: "Hallo asaan! Ich habe Interesse an einem Beratungsgespräch.",
     heading: "Chatten Sie mit uns",
-    sub: "Antwort meist innerhalb 1 Stunde — Mo–Fr, 9–18 Uhr.",
+    sub: "Antwort meist innerhalb 1 Stunde. Mo bis Fr, 9 bis 18 Uhr.",
     cta: "WhatsApp öffnen"
   },
   legal: {
@@ -789,7 +789,7 @@ const de: Dict = {
       },
       {
         h: "3. Rechtsgrundlage",
-        p: "Art. 6 Abs. 1 lit. a, b und f DSGVO — deine Einwilligung, vertragliche Notwendigkeit und unser berechtigtes Interesse am Betrieb einer sicheren, leistungsfähigen Website.",
+        p: "Art. 6 Abs. 1 lit. a, b und f DSGVO. Deine Einwilligung, vertragliche Notwendigkeit und unser berechtigtes Interesse am Betrieb einer sicheren, leistungsfähigen Website.",
       },
       {
         h: "4. Deine Rechte",
@@ -828,19 +828,19 @@ const de: Dict = {
     ]
   },
   meta: {
-    home_title: "asaan — Pay-per-Appointment Wachstumsagentur",
+    home_title: "asaan - Pay-per-Appointment Wachstumsagentur",
     home_desc:
       "Wir bauen einen zweiten Vertriebskanal für ambitionierte B2B-Unternehmen. Google Ads, Meta Ads & KI-Lead-Nurturing auf Pay-per-Appointment-Basis.",
-    about_title: "Über die Architekten — asaan",
+    about_title: "Über die Architekten - asaan",
     about_desc:
       "Lerne Edriss, Josef und Ojo kennen. Wir bauen planbare Vertriebskanäle für B2B-Unternehmen durch die Kombination von menschlicher Strategie und KI-gestütztem Lead-Nurturing.",
-    services_title: "Leistungen — Zweiten Vertriebskanal aufbauen | asaan",
+    services_title: "Leistungen - Zweiten Vertriebskanal aufbauen | asaan",
     services_desc:
-      "Wir bauen einen zweiten Vertriebskanal für ambitionierte B2B-Unternehmen — Google Ads, Meta Ads und 24/7 KI-Agenten, die Interessenten zu gebuchten Terminen führen.",
-    contact_title: "Kontakt — Kostenloses Strategiegespräch buchen | asaan",
+      "Wir bauen einen zweiten Vertriebskanal für ambitionierte B2B-Unternehmen. Google Ads, Meta Ads und 24/7 KI-Agenten, die Interessenten zu gebuchten Terminen führen.",
+    contact_title: "Kontakt - Kostenloses Strategiegespräch buchen | asaan",
     contact_desc:
       "Buche ein kostenloses Strategiegespräch mit asaan. Erzähle uns von deinem Unternehmen und wir zeigen dir, ob unser Pay-per-Appointment-System passt.",
-    career_title: "Karriere — Werde Teil von asaan",
+    career_title: "Karriere - Werde Teil von asaan",
     career_desc:
       "Komm ins asaan-Team. Wir bauen die angesehenste Pay-per-Appointment-Wachstumsagentur in der DACH-Region auf.",
     imprint_title: "Impressum | asaan",
