@@ -42,8 +42,8 @@
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
 
-  --font-display: "Lexend", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
   --shadow-soft: 0 10px 30px -15px oklch(0.2 0.04 80 / 0.18);
   --shadow-glow: 0 20px 60px -20px oklch(0.83 0.16 85 / 0.55);
