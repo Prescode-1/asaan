@@ -34,7 +34,7 @@ function CareerPage() {
         <div className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7">
             <span className="chip-soft">{t.career.chip}</span>
-            <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.05]">
+            <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
               {t.career.title}
             </h1>
             <p className="mt-6 text-muted-foreground text-lg leading-relaxed">{t.career.sub}</p>
