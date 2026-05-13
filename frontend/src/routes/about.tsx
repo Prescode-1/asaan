@@ -56,7 +56,7 @@ function AboutPage() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="mt-5 max-w-4xl font-display font-bold tracking-tight text-3xl sm:text-5xl md:text-7xl leading-[1.02]"
+            className="mt-5 max-w-4xl font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]"
           >
             {t.about.title_a}
             <em className="italic text-primary">{t.about.title_em}</em>

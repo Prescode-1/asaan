@@ -106,7 +106,7 @@ function ContactPage() {
       <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12">
         <div>
           <span className="chip-soft">{t.contact.chip}</span>
-          <h1 className="mt-5 font-display font-bold tracking-tight text-4xl sm:text-5xl md:text-6xl leading-[1.1]">
+          <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.1]">
             {t.contact.title}
           </h1>
           <p className="mt-6 text-muted-foreground text-lg leading-relaxed max-w-md">
