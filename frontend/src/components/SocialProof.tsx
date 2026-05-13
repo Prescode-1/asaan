@@ -3,19 +3,19 @@ import { useLang } from "@/i18n/LangContext";
 import { useEffect, useRef } from "react";
 
 // Import Assets
-import gutesLogo from "../assets/Company/Gutes Set/logo 1.png";
+import gutesLogo from "../assets/Company/Gutes Set/logo 1.webp";
 import gutesAd from "../assets/Company/Gutes Set/ad 1.mp4";
 import gutesReel from "../assets/Company/Gutes Set/reel 1.mp4";
 
-import lungoLogo from "../assets/Company/Lungo/Logo 2.png";
+import lungoLogo from "../assets/Company/Lungo/Logo 2.webp";
 import lungoAd from "../assets/Company/Lungo/ad 2.mp4";
 import lungoReel from "../assets/Company/Lungo/reel 2.mp4";
 
-import nextgenLogo from "../assets/Company/Nextgen/logo 3.jpg";
+import nextgenLogo from "../assets/Company/Nextgen/logo 3.webp";
 import nextgenAd from "../assets/Company/Nextgen/ad 3.mp4";
 import nextgenReel from "../assets/Company/Nextgen/reel 3.mp4";
 
-import vierwandeLogo from "../assets/Company/Vierwande/logo 4.jpg";
+import vierwandeLogo from "../assets/Company/Vierwande/logo 4.webp";
 const vierwandeAd = new URL("../assets/Company/Vierwande/ad 4 (2).mp4", import.meta.url).href;
 const vierwandeReel = new URL("../assets/Company/Vierwande/reel 4 (2).mp4", import.meta.url).href;
 

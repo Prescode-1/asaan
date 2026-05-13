@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { Linkedin, Instagram } from "lucide-react";
-import edriss from "@/assets/team-edriss.jpeg";
-import josef from "@/assets/team-josef.jpeg";
-import ojo from "@/assets/team-ojo.jpeg";
-import collab from "@/assets/team-collab.png";
-import meeting from "@/assets/team-meeting.png";
+import edriss from "@/assets/team-edriss.webp";
+import josef from "@/assets/team-josef.webp";
+import ojo from "@/assets/team-ojo.webp";
+import collab from "@/assets/team-collab.webp";
+import meeting from "@/assets/team-meeting.webp";
 import { useLang } from "@/i18n/LangContext";
 
 const TEAM = [
