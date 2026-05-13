@@ -66,7 +66,7 @@ function AboutPage() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="mt-6 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed"
+            className="mt-6 max-w-2xl text-sm md:text-base text-muted-foreground leading-relaxed"
             dangerouslySetInnerHTML={{
               __html: t.about.sub
                 .replace(
