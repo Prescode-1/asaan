@@ -37,14 +37,14 @@ function CareerPage() {
             <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
               {t.career.title}
             </h1>
-            <p className="mt-6 text-muted-foreground text-lg leading-relaxed">{t.career.sub}</p>
+            <p className="mt-6 text-muted-foreground text-base md:text-lg leading-relaxed">{t.career.sub}</p>
           </div>
 
           <div className="lg:col-span-5 rounded-3xl bg-card border border-border p-8 md:p-10 text-center shadow-xl">
             <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">
               <Sparkles size={22} className="text-foreground" />
             </div>
-            <h2 className="mt-5 text-2xl font-bold">{t.career.no_roles}</h2>
+            <h2 className="mt-5 text-xl md:text-2xl font-bold">{t.career.no_roles}</h2>
             <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
               {t.career.no_roles_sub}
             </p>
