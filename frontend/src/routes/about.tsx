@@ -157,7 +157,7 @@ function AboutPage() {
           </div>
         </div>
       </section>
-      <TeamSection />
+      <TeamSection hideBottomImages={true} />
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
         <div className="rounded-[2rem] bg-foreground text-background p-8 md:p-14 text-center relative overflow-hidden">
           <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-primary blur-3xl opacity-50" />
