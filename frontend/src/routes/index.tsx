@@ -97,7 +97,7 @@ function Index() {
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.05 }}
-              className="mt-5 font-display font-bold tracking-tight text-4xl sm:text-5xl md:text-6xl xl:text-7xl leading-[1.02]"
+              className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-5xl md:text-6xl xl:text-7xl leading-[1.02]"
             >
               {t.hero.title_a}
               <em className="font-display italic text-primary">

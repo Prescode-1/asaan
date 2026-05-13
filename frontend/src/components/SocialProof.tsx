@@ -86,7 +86,7 @@ export function SocialProof() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="max-w-3xl">
           <span className="chip-soft">{chip}</span>
-          <h2 className="mt-4 text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">
+          <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">
             {heading}
           </h2>
           <p className="mt-4 text-muted-foreground text-base md:text-lg">{sub}</p>
