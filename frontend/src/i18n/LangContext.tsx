@@ -12,7 +12,7 @@ const LangContext = createContext<Ctx | null>(null);
 export function LangProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>("de");
 
-  // Hydrate from localStorage on client only — keeps SSR markup deterministic.
+  // Hydrate from localStorage on client only, keeps SSR markup deterministic.
   useEffect(() => {
     try {
       const stored = window.localStorage.getItem("asaan-lang") as Lang | null;

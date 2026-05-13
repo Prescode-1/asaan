@@ -193,7 +193,7 @@ const en: Dict = {
     chip: "We can help you",
     title_a: "Build a ",
     title_em: "second sales channel",
-    title_b: " that books meetings — predictably.",
+    title_b: " that books meetings, predictably.",
     sub: "asaan engineers a complete growth system for ambitious B2B companies. Google Ads, Meta Ads & AI lead nurturing, delivered on a pay-per-appointment model. You only pay for booked meetings.",
     cta_primary: "Book a free call",
     cta_secondary: "Learn more →",
@@ -214,12 +214,12 @@ const en: Dict = {
     chip: "Our model",
     title_a: "Pay-per-Appointment.",
     title_b: "You only pay for results.",
-    sub: "No fluffy retainers. No hidden agency fees per click. We take on the risk — you only pay when a qualified prospect actually books a meeting on your calendar.",
+    sub: "No fluffy retainers. No hidden agency fees per click. We take on the risk. You only pay when a qualified prospect actually books a meeting on your calendar.",
     cta: "Book a free strategy call",
     items: [
       {
         t: "One small setup fee",
-        d: "We build & launch your full system — ads, landing pages, AI agents, automations.",
+        d: "We build & launch your full system, including ads, landing pages, AI agents, and automations.",
       },
       {
         t: "Then: pay only per booked meeting",
@@ -233,12 +233,12 @@ const en: Dict = {
   },
   services: {
     chip: "Your second sales channel",
-    title: "A predictable system that books meetings — not a tactic that hopes for clicks.",
-    sub: "Two areas. One outcome: qualified appointments delivered into your calendar — week after week, predictably.",
+    title: "A predictable system that books meetings, not a tactic that hopes for clicks.",
+    sub: "Two areas. One outcome: qualified appointments delivered into your calendar week after week, predictably.",
     items: [
       {
         t: "Google Ads",
-        d: "High-intent search & performance campaigns engineered for booked appointments — not vanity clicks.",
+        d: "High-intent search & performance campaigns engineered for booked appointments, not vanity clicks.",
       },
       {
         t: "Meta Ads",
@@ -246,7 +246,7 @@ const en: Dict = {
       },
       {
         t: "AI Lead Nurturing",
-        d: "AI agents that inform, qualify and follow up with every lead — 24/7, in your tone of voice.",
+        d: "AI agents that inform, qualify and follow up with every lead 24/7, in your tone of voice.",
       },
       {
         t: "Sales Automation",
@@ -258,7 +258,7 @@ const en: Dict = {
   team: {
     chip: "The Team",
     title: "Two Heads. One Goal: your calendar full of qualified appointments.",
-    sub: "Edriss and Josef stand for a system that is not based on chance — but on strategy, implementation and consistent optimization.",
+    sub: "Edriss and Josef stand for a system that is not based on chance, but on strategy, implementation and consistent optimization.",
   },
   career_preview: { 
     chip: "Careers", 
@@ -284,7 +284,7 @@ const en: Dict = {
     items: [
       {
         q: "Which companies is your system suitable for?",
-        a: "Our system isn't suitable for every company. In a free initial consultation we honestly assess together whether Google Ads and our approach actually make sense for your business — and if not, we'll tell you straight.",
+        a: "Our system isn't suitable for every company. In a free initial consultation we honestly assess together whether Google Ads and our approach actually make sense for your business, and if not, we'll tell you straight.",
       },
       {
         q: "How much advertising budget should be planned?",
@@ -292,7 +292,7 @@ const en: Dict = {
       },
       {
         q: "What does working with you cost?",
-        a: "We work with a one-time setup fee plus a pay-per-appointment model. You only pay when results — booked, qualified meetings — are actually delivered.",
+        a: "We work with a one-time setup fee plus a pay-per-appointment model. You only pay when results, like booked, qualified meetings, are actually delivered.",
       },
       {
         q: "Is there a minimum contract term?",
@@ -300,7 +300,7 @@ const en: Dict = {
       },
       {
         q: "Is there a guarantee that results are achieved?",
-        a: "Yes — through our pay-per-appointment model you only pay for appointments that are actually booked. Risk stays low for you, and our focus stays sharp on measurable results.",
+        a: "Yes. Through our pay-per-appointment model you only pay for appointments that are actually booked. Risk stays low for you, and our focus stays sharp on measurable results.",
       },
       {
         q: "What distinguishes you from a classic agency?",
@@ -314,7 +314,7 @@ const en: Dict = {
   },
   footer: {
     tagline:
-      "We build a second sales channel for ambitious companies — Google Ads, Meta Ads & AI-powered lead nurturing on a pay-per-appointment model.",
+      "We build a second sales channel for ambitious companies. We use Google Ads, Meta Ads & AI-powered lead nurturing on a pay-per-appointment model.",
     company: "Company",
     legal: "Legal",
     rights: "All rights reserved.",
@@ -324,20 +324,20 @@ const en: Dict = {
     title_a: "We founded asaan, ",
     title_em: "so that marketing",
     title_b: " doesn't stop at clicks.",
-    sub: "Many companies invest in marketing, only to end up with clicks, reach, and unclear results. We wanted to change that. That's why we founded asaan: a system that combines Google Ads, landing pages, tracking, and automation — so that qualified appointments arise from attention.",
+    sub: "Many companies invest in marketing, only to end up with clicks, reach, and unclear results. We wanted to change that. That's why we founded asaan: a system that combines Google Ads, landing pages, tracking, and automation, so that qualified appointments arise from attention.",
     cta_primary: "Book an appointment",
     cta_secondary: "See how it works →",
     story_chip: "Our story",
     story_title: "From burning ad spend to engineered growth.",
-    story_p1: "We founded asaan because we kept seeing the same problem: companies invest in marketing, get clicks, reach and nice reports — but too few real conversations with the right customers.",
+    story_p1: "We founded asaan because we kept seeing the same problem: companies invest in marketing, get clicks, reach and nice reports, but too few real conversations with the right customers.",
     story_p2: "So we flipped the approach: No more 'more traffic at any price', but a system that connects Google Ads, landing pages, tracking and automation. The goal: qualified inquiries, clear processes and appointments that land predictably in your calendar.",
-    story_p3: "asaan is intentionally small and focused. You work directly with the founders and specialists who plan, build and continuously optimize your system — without unnecessary layers, without empty promises. Just a clear focus: measurable customer acquisition that gets better week by week.",
+    story_p3: "asaan is intentionally small and focused. You work directly with the founders and specialists who plan, build and continuously optimize your system without unnecessary layers and without empty promises. Just a clear focus: measurable customer acquisition that gets better week by week.",
     values_chip: "What we believe",
     values_title: "Six principles that shape every project.",
     values: [
       {
         t: "Outcomes over output",
-        d: "We don't bill you for slides, screenshots or hours. We bill you for booked, qualified meetings — full stop.",
+        d: "We don't bill you for slides, screenshots or hours. We bill you for booked, qualified meetings. Full stop.",
       },
       {
         t: "Skin in the game",
@@ -491,7 +491,7 @@ const en: Dict = {
     workspace: "asaan content workspace",
     password: "Password",
     sign_in_btn: "Sign in",
-    demo_msg: "Demo gate — final auth, roles & audit log will be wired through your Antigravity backend.",
+    demo_msg: "Demo gate. Final auth, roles & audit log will be wired through your Antigravity backend.",
     view_site: "View site →",
     sign_out: "Sign out",
     nav: {
@@ -540,12 +540,12 @@ const de: Dict = {
     chip: "Unser Modell",
     title_a: "Pay-per-Appointment.",
     title_b: "Du zahlst nur für Ergebnisse.",
-    sub: "Keine schwammigen Retainer. Keine versteckten Agentur-Klick-Kosten. Wir tragen das Risiko — du zahlst erst, wenn ein qualifizierter Interessent tatsächlich einen Termin in deinem Kalender bucht.",
+    sub: "Keine schwammigen Retainer. Keine versteckten Agentur-Klick-Kosten. Wir tragen das Risiko. Du zahlst erst, wenn ein qualifizierter Interessent tatsächlich einen Termin in deinem Kalender bucht.",
     cta: "Kostenloses Strategiegespräch buchen",
     items: [
       {
         t: "Einmalige geringe Setup-Gebühr",
-        d: "Wir bauen und launchen dein komplettes System — Anzeigen, Landingpages, KI-Agenten, Automatisierungen.",
+        d: "Wir bauen und launchen dein komplettes System, inklusive Anzeigen, Landingpages, KI-Agenten und Automatisierungen.",
       },
       {
         t: "Dann: nur Zahlung pro gebuchtem Termin",
@@ -559,12 +559,12 @@ const de: Dict = {
   },
   services: {
     chip: "Dein zweiter Vertriebskanal",
-    title: "Ein planbares System, das Termine bringt — keine Taktik, die auf Klicks hofft.",
-    sub: "Zwei Bereiche. Ein Ergebnis: qualifizierte Termine direkt in deinem Kalender — Woche für Woche, planbar.",
+    title: "Ein planbares System, das Termine bringt, keine Taktik, die auf Klicks hofft.",
+    sub: "Zwei Bereiche. Ein Ergebnis: qualifizierte Termine direkt in deinem Kalender, Woche für Woche, planbar.",
     items: [
       {
         t: "Google Ads",
-        d: "High-Intent Such- und Performance-Kampagnen, ausgelegt auf gebuchte Termine — nicht auf Vanity-Klicks.",
+        d: "High-Intent Such- und Performance-Kampagnen, ausgelegt auf gebuchte Termine, nicht auf Vanity-Klicks.",
       },
       {
         t: "Meta Ads",
@@ -572,7 +572,7 @@ const de: Dict = {
       },
       {
         t: "KI-Lead-Nurturing",
-        d: "KI-Agenten, die jeden Lead informieren, qualifizieren und nachfassen — 24/7, in deinem Tonfall.",
+        d: "KI-Agenten, die jeden Lead informieren, qualifizieren und nachfassen, rund um die Uhr, in deinem Tonfall.",
       },
       {
         t: "Sales-Automatisierung",
@@ -610,11 +610,11 @@ const de: Dict = {
     items: [
       {
         q: "Für welche Unternehmen ist euer System geeignet?",
-        a: "Unser System passt nicht zu jedem Unternehmen. In einem kostenlosen Erstgespräch prüfen wir gemeinsam, ob Google Ads und unser Ansatz für dich Sinn ergeben — und wenn nicht, sagen wir es direkt.",
+        a: "Unser System passt nicht zu jedem Unternehmen. In einem kostenlosen Erstgespräch prüfen wir gemeinsam, ob Google Ads und unser Ansatz für dich Sinn ergeben. Und wenn nicht, sagen wir es direkt.",
       },
       {
         q: "Wie viel Werbebudget sollte eingeplant werden?",
-        a: "Das hängt von Branche, Region und Ziel ab. Den genauen Betrag besprechen wir transparent im ersten Gespräch — ohne Überraschungen.",
+        a: "Das hängt von Branche, Region und Ziel ab. Den genauen Betrag besprechen wir transparent im ersten Gespräch, ohne Überraschungen.",
       },
       {
         q: "Was kostet die Zusammenarbeit?",
@@ -856,7 +856,7 @@ const de: Dict = {
     password: "Passwort",
     sign_in_btn: "Anmelden",
     demo_msg:
-      "Demo-Zugang — finale Authentifizierung, Rollen & Audit-Log werden über dein Antigravity-Backend verbunden.",
+      "Demo-Zugang. Finale Authentifizierung, Rollen & Audit-Log werden über dein Antigravity-Backend verbunden.",
     view_site: "Seite ansehen →",
     sign_out: "Abmelden",
     nav: {

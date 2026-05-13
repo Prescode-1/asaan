@@ -23,7 +23,7 @@ export function HeroDashboard() {
 
   return (
     <>
-      {/* Booked appointments — bottom-left */}
+      {/* Booked appointments - bottom-left */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -55,7 +55,7 @@ export function HeroDashboard() {
         </div>
       </motion.div>
 
-      {/* Today's pipeline — bottom-right (offset above the previous one) */}
+      {/* Today's pipeline - bottom-right (offset above the previous one) */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
