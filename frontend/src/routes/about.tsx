@@ -114,24 +114,42 @@ function AboutPage() {
       </section>
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-12 md:py-20 grid lg:grid-cols-2 gap-10 items-center">
         <motion.div
-          initial={{ opacity: 0, x: -24 }}
-          whileInView={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, scale: 0.9, y: 30 }}
+          whileInView={{ opacity: 1, scale: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="rounded-[3rem] overflow-hidden aspect-square group flex items-center justify-center bg-card border border-border shadow-soft relative"
+          transition={{ 
+            duration: 0.8, 
+            ease: [0.16, 1, 0.3, 1],
+            scale: { type: "spring", stiffness: 100, damping: 15 }
+          }}
+          whileHover={{ 
+            rotateY: 5, 
+            rotateX: -5, 
+            scale: 1.02,
+            transition: { duration: 0.4, ease: "easeOut" } 
+          }}
+          className="rounded-[3rem] overflow-hidden aspect-square group flex items-center justify-center bg-card border border-border shadow-soft relative perspective-[1000px] float-slow"
           style={{
             background: "radial-gradient(circle at 30% 30%, oklch(1 0 0), oklch(0.96 0.02 90))"
           }}
         >
           {/* Decorative elements */}
-          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_-20%,oklch(0.83_0.16_85/0.1),transparent_70%)] pointer-events-none" />
+          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_-20%,oklch(0.83_0.16_85/0.15),transparent_70%)] pointer-events-none" />
           
+          {/* Shimmer Overlay */}
+          <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-1000 pointer-events-none z-20">
+            <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1500 ease-in-out" />
+          </div>
+
           <img
             src={growthChart}
             alt="Growth Chart with Euro"
-            className="h-[82%] w-[82%] object-contain transition-transform duration-700 group-hover:scale-[1.08] relative z-10 drop-shadow-md"
+            className="h-[82%] w-[82%] object-contain transition-transform duration-700 group-hover:scale-[1.08] relative z-10 drop-shadow-2xl"
             loading="lazy"
           />
+          
+          {/* Interactive Glow */}
+          <div className="absolute -inset-1 bg-gradient-to-r from-primary/0 via-primary/5 to-primary/0 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 pointer-events-none" />
         </motion.div>
         <motion.div
           initial={{ opacity: 0, x: 24 }}
