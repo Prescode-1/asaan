@@ -25,7 +25,8 @@ export function HeroIphoneMockup() {
   }, []);
 
   return (
-    <div className="relative w-full max-w-[320px] mx-auto h-[620px] md:h-[660px] perspective-[1000px]">
+    <div className="flex justify-center items-center h-[540px] md:h-[580px]">
+      <div className="relative w-[320px] h-[640px] perspective-[1000px] scale-[0.85] sm:scale-[0.9] origin-center">
       <motion.div
         animate={{ 
           y: [0, -10, 0],
@@ -175,6 +176,7 @@ export function HeroIphoneMockup() {
         {/* Home Indicator */}
         <div className="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-black/20 rounded-full z-50" />
       </motion.div>
+    </div>
     </div>
   );
 }
