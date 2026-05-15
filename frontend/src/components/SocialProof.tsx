@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
 import { useEffect, useRef } from "react";
 
@@ -69,15 +69,6 @@ const CLIENTS: Client[] = [
 
 export function SocialProof() {
   const { lang } = useLang();
-  const containerRef = useRef<HTMLDivElement>(null);
-  
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start end", "end start"],
-  });
-
-  // Moves the track horizontally as you scroll down
-  const xTranslate = useTransform(scrollYProgress, [0, 1], ["5%", "-25%"]);
 
   const heading =
     lang === "de"
@@ -91,7 +82,7 @@ export function SocialProof() {
   const featuredLabel = lang === "de" ? "Beste Creatives" : "Featured creatives";
 
   return (
-    <section ref={containerRef} className="surface-soft py-20 overflow-hidden relative">
+    <section className="surface-soft py-20 overflow-hidden relative">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="max-w-3xl">
           <span className="chip-soft">{chip}</span>
@@ -105,36 +96,71 @@ export function SocialProof() {
       <div className="mt-12 relative">
         <div className="flex overflow-hidden">
           <motion.div 
-            style={{ x: xTranslate }}
-            className="flex gap-5 px-5 md:px-8"
+            animate={{ x: ["0%", "-50%"] }}
+            transition={{ duration: 40, ease: "linear", repeat: Infinity }}
+            className="flex items-center w-max"
           >
-            {[...CLIENTS, ...CLIENTS].map((c, idx) => (
-              <article
-                key={`${c.company}-${idx}`}
-                className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition group"
-              >
-                <div className="flex items-center gap-3">
-                  <div className="h-12 w-12 rounded-2xl bg-muted overflow-hidden flex items-center justify-center p-2">
-                    <img src={c.logo} alt={c.company} className="h-full w-full object-contain" />
+            {/* Group 1 */}
+            <div className="flex gap-5 px-2.5 w-max">
+              {CLIENTS.map((c, idx) => (
+                <article
+                  key={`g1-${c.company}-${idx}`}
+                  className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition group"
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="h-12 w-12 rounded-2xl bg-muted overflow-hidden flex items-center justify-center p-2">
+                      <img src={c.logo} alt={c.company} className="h-full w-full object-contain" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="font-display font-semibold truncate">{c.company}</p>
+                      <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+                        Client
+                      </p>
+                    </div>
                   </div>
-                  <div className="min-w-0">
-                    <p className="font-display font-semibold truncate">{c.company}</p>
-                    <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
-                      Client
-                    </p>
-                  </div>
-                </div>
 
-                <p className="mt-5 text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
-                  {featuredLabel}
-                </p>
-                <div className="mt-3 grid grid-cols-2 gap-3">
-                  {c.creatives.map((cv, k) => (
-                    <CreativeCard key={`${idx}-${k}`} creative={cv} logo={c.logo} />
-                  ))}
-                </div>
-              </article>
-            ))}
+                  <p className="mt-5 text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+                    {featuredLabel}
+                  </p>
+                  <div className="mt-3 grid grid-cols-2 gap-3">
+                    {c.creatives.map((cv, k) => (
+                      <CreativeCard key={`g1-${idx}-${k}`} creative={cv} logo={c.logo} />
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+            
+            {/* Group 2 (Exact Duplicate for seamless loop) */}
+            <div className="flex gap-5 px-2.5 w-max">
+              {CLIENTS.map((c, idx) => (
+                <article
+                  key={`g2-${c.company}-${idx}`}
+                  className="w-[320px] shrink-0 rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition group"
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="h-12 w-12 rounded-2xl bg-muted overflow-hidden flex items-center justify-center p-2">
+                      <img src={c.logo} alt={c.company} className="h-full w-full object-contain" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="font-display font-semibold truncate">{c.company}</p>
+                      <p className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+                        Client
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-5 text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+                    {featuredLabel}
+                  </p>
+                  <div className="mt-3 grid grid-cols-2 gap-3">
+                    {c.creatives.map((cv, k) => (
+                      <CreativeCard key={`g2-${idx}-${k}`} creative={cv} logo={c.logo} />
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
           </motion.div>
         </div>
 

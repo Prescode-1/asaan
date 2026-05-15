@@ -39,7 +39,7 @@ export function LogoMarquee() {
                 key={`g1-${i}`}
                 src={logo.src}
                 alt={logo.name}
-                className="h-8 md:h-12 w-auto object-contain opacity-50 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 shrink-0"
+                className="h-10 md:h-16 w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0"
               />
             ))}
           </div>
@@ -50,7 +50,7 @@ export function LogoMarquee() {
                 key={`g2-${i}`}
                 src={logo.src}
                 alt={logo.name}
-                className="h-8 md:h-12 w-auto object-contain opacity-50 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 shrink-0"
+                className="h-10 md:h-16 w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0"
               />
             ))}
           </div>
