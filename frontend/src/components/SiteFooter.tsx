@@ -85,20 +85,14 @@ export function SiteFooter() {
           </h4>
           <ul className="mt-4 space-y-2.5 text-sm">
             <li>
-              <a
-                href="https://a-saan.com/contact-us-5843"
-                className="hover:text-primary transition"
-              >
+              <Link to="/imprint" className="hover:text-primary transition">
                 {t.legal.imprint_title}
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="https://a-saan.com/privacy-policy-4622"
-                className="hover:text-primary transition"
-              >
+              <Link to="/privacy" className="hover:text-primary transition">
                 {t.legal.privacy_title}
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -108,7 +102,6 @@ export function SiteFooter() {
           <p>
             © {new Date().getFullYear()} asaan. {t.footer.rights}
           </p>
-          <p>#tothemoooonnnnn 🚀</p>
         </div>
       </div>
     </footer>
