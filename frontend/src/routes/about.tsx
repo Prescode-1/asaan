@@ -118,12 +118,18 @@ function AboutPage() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="rounded-[2rem] overflow-hidden aspect-square group flex items-center justify-center"
+          className="rounded-[3rem] overflow-hidden aspect-square group flex items-center justify-center bg-card border border-border shadow-soft relative"
+          style={{
+            background: "radial-gradient(circle at 30% 30%, oklch(1 0 0), oklch(0.96 0.02 90))"
+          }}
         >
+          {/* Decorative elements */}
+          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_-20%,oklch(0.83_0.16_85/0.1),transparent_70%)] pointer-events-none" />
+          
           <img
             src={growthChart}
             alt="Growth Chart with Euro"
-            className="h-full w-full object-contain transition-transform duration-700 group-hover:scale-[1.04]"
+            className="h-[82%] w-[82%] object-contain transition-transform duration-700 group-hover:scale-[1.08] relative z-10 drop-shadow-md"
             loading="lazy"
           />
         </motion.div>
