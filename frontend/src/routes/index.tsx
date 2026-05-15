@@ -140,9 +140,9 @@ function Index() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           >
-            {/* Video frame with floating widgets */}
-            <div className="relative h-[440px] sm:h-[520px] md:h-[560px] mx-auto max-w-[520px] lg:max-w-none">
-              <div className="absolute inset-0 rounded-[1.75rem] md:rounded-[2rem] bg-primary overflow-hidden shadow-(--shadow-card)">
+            {/* Floating 3D Chart container */}
+            <div className="relative h-[500px] sm:h-[600px] md:h-[700px] mx-auto max-w-[600px] lg:max-w-none lg:-mr-20">
+              <div className="absolute inset-0 rounded-[2rem] overflow-hidden">
                 <video
                   src={heroVideo}
                   autoPlay
@@ -152,9 +152,9 @@ function Index() {
                   preload="metadata"
                   poster=""
                   aria-label="Marketing team building campaigns"
-                  className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-95"
+                  className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-40 md:opacity-60"
                 />
-                <div className="absolute inset-0 bg-linear-to-tr from-primary/20 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-linear-to-tr from-primary/10 via-transparent to-transparent pointer-events-none" />
               </div>
               <HeroDashboard />
             </div>
