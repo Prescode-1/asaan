@@ -1,6 +1,5 @@
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
-import { useRef } from "react";
 
 // Import Assets
 import gutesLogo from "../assets/Company/Gutes Set/logo 1.webp";
@@ -17,30 +16,44 @@ const CLIENT_LOGOS = [
 
 export function LogoMarquee() {
   const { t } = useLang();
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"]
-  });
 
-  const x = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
+  // Create a robust set of logos to ensure it spans wider than any screen
+  const logoSet = [...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS];
 
   return (
-    <div ref={ref} className="overflow-hidden border-y border-border bg-background/50 py-6 md:py-8">
-      <p className="text-center text-[10px] md:text-[11px] tracking-[0.18em] uppercase text-muted-foreground mb-6">
+    <div className="overflow-hidden border-y border-border bg-background/50 py-8 md:py-10 my-16 md:my-28">
+      <p className="text-center text-[10px] md:text-[11px] tracking-[0.18em] uppercase text-muted-foreground mb-8">
         {t.social.chip}
       </p>
-      <div className="relative flex overflow-hidden group">
-        {/* We use an extra wrapper to ensure continuous scrolling if needed, but framer-motion x offset works well */}
-        <motion.div style={{ x }} className="flex gap-16 md:gap-24 px-8 items-center whitespace-nowrap min-w-max">
-          {[...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS].map((logo, i) => (
-            <img
-              key={i}
-              src={logo.src}
-              alt={logo.name}
-              className="h-7 md:h-10 w-auto object-contain opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-300"
-            />
-          ))}
+      <div className="relative flex overflow-hidden w-full group">
+        {/* We animate to -50% to perfectly loop the two identical groups */}
+        <motion.div 
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{ duration: 35, ease: "linear", repeat: Infinity }}
+          className="flex items-center w-max"
+        >
+          {/* Group 1 */}
+          <div className="flex gap-16 md:gap-24 px-8 md:px-12 items-center w-max">
+            {logoSet.map((logo, i) => (
+              <img
+                key={`g1-${i}`}
+                src={logo.src}
+                alt={logo.name}
+                className="h-8 md:h-12 w-auto object-contain opacity-50 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 shrink-0"
+              />
+            ))}
+          </div>
+          {/* Group 2 (Exact Duplicate for seamless loop) */}
+          <div className="flex gap-16 md:gap-24 px-8 md:px-12 items-center w-max">
+            {logoSet.map((logo, i) => (
+              <img
+                key={`g2-${i}`}
+                src={logo.src}
+                alt={logo.name}
+                className="h-8 md:h-12 w-auto object-contain opacity-50 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 shrink-0"
+              />
+            ))}
+          </div>
         </motion.div>
       </div>
     </div>
