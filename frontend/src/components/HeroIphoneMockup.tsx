@@ -25,8 +25,8 @@ export function HeroIphoneMockup() {
   }, []);
 
   return (
-    <div className="flex justify-center items-center h-[540px] md:h-[580px]">
-      <div className="relative w-[320px] h-[640px] perspective-[1000px] scale-[0.85] sm:scale-[0.9] origin-center">
+    <div className="flex justify-center items-center h-[480px]">
+      <div className="relative w-[320px] h-[640px] perspective-[1000px] scale-[0.75] origin-center">
       <motion.div
         animate={{ 
           y: [0, -10, 0],
