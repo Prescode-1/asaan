@@ -12,7 +12,6 @@ import { TeamSection } from "@/components/TeamSection";
 import { CareerPreview } from "@/components/CareerPreview";
 import { HomeFAQ } from "@/components/HomeFAQ";
 import { FinalCta } from "@/components/FinalCta";
-import { Reveal } from "@/components/Reveal";
 import { HeroIphoneMockup } from "@/components/HeroIphoneMockup";
 import heroVideo from "@/assets/video/hero-marketing.mp4";
 import { useLang } from "@/i18n/LangContext";
@@ -176,33 +175,68 @@ function Index() {
       <LogoMarquee />
 
 
-      <Reveal type="zoom">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <PayPerAppointment />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="slide">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <ServiceGrid />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="slide">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <SocialProof />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="slide">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <TeamSection hideBottomImages={true} />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="fade">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <HomeFAQ />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="parallax">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <CareerPreview />
-      </Reveal>
+      </motion.div>
 
-      <Reveal type="zoom">
+      <motion.div
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+      >
         <FinalCta />
-      </Reveal>
+      </motion.div>
 
 
       <SiteFooter />

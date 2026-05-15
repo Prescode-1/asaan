@@ -21,7 +21,7 @@ export function LogoMarquee() {
   const logoSet = [...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS, ...CLIENT_LOGOS];
 
   return (
-    <div className="overflow-hidden border-y border-border bg-background/50 py-8 md:py-10 my-16 md:my-28">
+    <div className="overflow-hidden border-y border-border bg-background/50 py-8 md:py-10 my-8 md:my-12">
       <p className="text-center text-[10px] md:text-[11px] tracking-[0.18em] uppercase text-muted-foreground mb-8">
         {t.social.chip}
       </p>
