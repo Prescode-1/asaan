@@ -158,7 +158,7 @@ function Index() {
           </div>
 
           <motion.div
-            className="lg:col-span-5 relative"
+            className="lg:col-span-5 relative mx-auto w-full max-w-[540px] lg:max-w-none"
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
