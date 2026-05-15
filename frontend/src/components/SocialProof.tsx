@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
 import { useEffect, useRef } from "react";
 
@@ -69,6 +69,15 @@ const CLIENTS: Client[] = [
 
 export function SocialProof() {
   const { lang } = useLang();
+  const containerRef = useRef<HTMLDivElement>(null);
+  
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"],
+  });
+
+  // Moves the track horizontally as you scroll down
+  const xTranslate = useTransform(scrollYProgress, [0, 1], ["5%", "-25%"]);
 
   const heading =
     lang === "de"
@@ -82,7 +91,7 @@ export function SocialProof() {
   const featuredLabel = lang === "de" ? "Beste Creatives" : "Featured creatives";
 
   return (
-    <section className="surface-soft py-20 overflow-hidden relative">
+    <section ref={containerRef} className="surface-soft py-20 overflow-hidden relative">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="max-w-3xl">
           <span className="chip-soft">{chip}</span>
@@ -93,9 +102,12 @@ export function SocialProof() {
         </div>
       </div>
 
-      <div className="mt-12 relative marquee-pause">
+      <div className="mt-12 relative">
         <div className="flex overflow-hidden">
-          <div className="flex gap-5 px-5 md:px-8 marquee-track-slow">
+          <motion.div 
+            style={{ x: xTranslate }}
+            className="flex gap-5 px-5 md:px-8"
+          >
             {[...CLIENTS, ...CLIENTS].map((c, idx) => (
               <article
                 key={`${c.company}-${idx}`}
@@ -123,7 +135,7 @@ export function SocialProof() {
                 </div>
               </article>
             ))}
-          </div>
+          </motion.div>
         </div>
 
         {/* Gradient overlays to fade the edges */}

@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { motion, useScroll, useSpring } from "framer-motion";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Mail, Sparkles } from "lucide-react";
@@ -26,12 +27,33 @@ export const Route = createFileRoute("/career")({
 
 function CareerPage() {
   const { t } = useLang();
+  const { scrollYProgress } = useScroll();
+  const scaleY = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    restDelta: 0.001
+  });
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background relative">
       <SiteHeader />
+      
+      {/* Growth Line SVG */}
+      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
+        <motion.div 
+          className="w-full bg-primary origin-top"
+          style={{ scaleY, height: "100%" }}
+        />
+      </div>
+
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-24">
-        <div className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center">
+        <motion.div 
+          initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
+          whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center"
+        >
           <div className="lg:col-span-7">
             <span className="chip-soft">{t.career.chip}</span>
             <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
@@ -64,7 +86,7 @@ function CareerPage() {
               </p>
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
       <SiteFooter />
     </div>

@@ -3,13 +3,14 @@ import { Search, Megaphone, Bot, Workflow } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 
 const cardVariants: Variants = {
-  hidden: { opacity: 0, y: 30, scale: 0.96 },
+  hidden: { opacity: 0, y: 30, scale: 0.96, filter: "blur(8px)" },
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
     scale: 1,
+    filter: "blur(0px)",
     transition: {
-      duration: 0.5,
+      duration: 0.6,
       delay: i * 0.1,
       ease: "easeOut" as const,
     },

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { ArrowUpRight, Target, Zap, Heart, Award, Globe2, ShieldCheck } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -29,6 +29,12 @@ export const Route = createFileRoute("/about")({
 
 function AboutPage() {
   const { t } = useLang();
+  const { scrollYProgress } = useScroll();
+  const scaleY = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    restDelta: 0.001
+  });
 
   const VALUES = [
     { icon: Target, t: t.about.values[0].t, d: t.about.values[0].d },
@@ -40,8 +46,17 @@ function AboutPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background relative">
       <SiteHeader />
+      
+      {/* Growth Line SVG */}
+      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
+        <motion.div 
+          className="w-full bg-primary origin-top"
+          style={{ scaleY, height: "100%" }}
+        />
+      </div>
+
       <section className="relative overflow-hidden">
         <div
           className="absolute inset-0 -z-10"

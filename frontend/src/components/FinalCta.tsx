@@ -8,10 +8,10 @@ export function FinalCta() {
   return (
     <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
+        initial={{ opacity: 0, y: 30, filter: "blur(15px)" }}
+        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
         viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
+        transition={{ duration: 0.8 }}
         className="rounded-[1.5rem] md:rounded-[2rem] bg-foreground text-background p-8 sm:p-10 md:p-14 relative overflow-hidden"
       >
         {/* Animated glow orb */}

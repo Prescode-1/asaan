@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { TrendingUp } from "lucide-react";
 import { ResponsiveContainer, Area, AreaChart, LineChart, Line } from "recharts";
 import { useLang } from "@/i18n/LangContext";
@@ -20,13 +20,19 @@ const orders = [{ v: 4 }, { v: 8 }, { v: 6 }, { v: 12 }, { v: 10 }, { v: 16 }, {
 
 export function HeroDashboard() {
   const { t } = useLang();
+  const { scrollY } = useScroll();
+  
+  // Parallax offsets: card 1 moves faster, card 2 slower
+  const y1 = useTransform(scrollY, [0, 800], [0, -120]);
+  const y2 = useTransform(scrollY, [0, 800], [0, -60]);
 
   return (
     <>
       {/* Booked appointments - bottom-left */}
       <motion.div
+        style={{ y: y1 }}
         initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
+        animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.15 }}
         className="glass-card p-2.5 md:p-4 w-[150px] sm:w-[180px] md:w-[210px] absolute bottom-4 sm:bottom-6 md:bottom-12 left-3 sm:left-4 md:-left-2 z-20 float-fast"
       >
@@ -55,10 +61,11 @@ export function HeroDashboard() {
         </div>
       </motion.div>
 
-      {/* Today's pipeline - bottom-right (offset above the previous one) */}
+      {/* Today's pipeline - bottom-right */}
       <motion.div
+        style={{ y: y2 }}
         initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
+        animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.25 }}
         className="glass-card p-2.5 md:p-4 w-[140px] sm:w-[170px] md:w-[200px] absolute top-3 sm:top-4 md:top-auto md:bottom-24 right-3 sm:right-4 md:right-0 z-20 float-slow"
       >

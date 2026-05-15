@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { motion, useScroll, useSpring } from "framer-motion";
 import { useState, useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -101,10 +102,24 @@ function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background relative">
       <SiteHeader />
+
+      {/* Growth Line SVG */}
+      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
+        <motion.div 
+          className="w-full bg-primary origin-top"
+          style={{ scaleY, height: "100%" }}
+        />
+      </div>
+
       <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12">
-        <div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
           <span className="chip-soft">{t.contact.chip}</span>
           <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
             {t.contact.title}
@@ -185,9 +200,16 @@ function ContactPage() {
               </a>
             )}
           </div>
-        </div>
+        </motion.div>
 
-        <form onSubmit={handleSubmit} className="rounded-3xl bg-card border border-border p-8 md:p-10">
+        <motion.form 
+          initial={{ opacity: 0, x: 20, filter: "blur(10px)" }}
+          whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          onSubmit={handleSubmit} 
+          className="rounded-3xl bg-card border border-border p-8 md:p-10"
+        >
           {sent ? (
             <div className="text-center py-10">
               <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">

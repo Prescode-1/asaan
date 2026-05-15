@@ -12,10 +12,10 @@ export function HomeFAQ() {
   return (
     <section className="mx-auto max-w-5xl px-5 md:px-8 py-16 md:py-20">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
+        initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
+        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.6 }}
         className="text-center max-w-2xl mx-auto"
       >
         <span className="chip-soft">{t.faq.chip}</span>
@@ -25,14 +25,22 @@ export function HomeFAQ() {
       </motion.div>
       <Accordion type="single" collapsible className="mt-10">
         {t.faq.items.map((item, i) => (
-          <AccordionItem key={i} value={`item-${i}`} className="border-b border-border">
-            <AccordionTrigger className="text-left text-base md:text-lg font-semibold py-5 hover:text-primary transition">
-              {item.q}
-            </AccordionTrigger>
-            <AccordionContent className="text-muted-foreground text-sm md:text-base leading-relaxed pb-5">
-              {item.a}
-            </AccordionContent>
-          </AccordionItem>
+          <motion.div
+            key={i}
+            initial={{ opacity: 0, y: 20, filter: "blur(8px)" }}
+            whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: i * 0.1 }}
+          >
+            <AccordionItem value={`item-${i}`} className="border-b border-border">
+              <AccordionTrigger className="text-left text-base md:text-lg font-semibold py-5 hover:text-primary transition">
+                {item.q}
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground text-sm md:text-base leading-relaxed pb-5">
+                {item.a}
+              </AccordionContent>
+            </AccordionItem>
+          </motion.div>
         ))}
       </Accordion>
     </section>

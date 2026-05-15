@@ -5,6 +5,20 @@ import josef from "@/assets/team-josef.webp";
 import ojo from "@/assets/team-ojo.webp";
 import { useLang } from "@/i18n/LangContext";
 
+const cardVariants = {
+  hidden: { opacity: 0, y: 30, filter: "blur(8px)" },
+  visible: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    filter: "blur(0px)",
+    transition: {
+      duration: 0.6,
+      delay: i * 0.1,
+      ease: "easeOut",
+    },
+  }),
+};
+
 const TEAM = [
   {
     name: "Edriss",
@@ -47,10 +61,11 @@ export function TeamSection({ hideBottomImages = false }: { hideBottomImages?: b
         {TEAM.map((m, i) => (
           <motion.article
             key={m.name}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            custom={i}
+            variants={cardVariants}
+            initial="hidden"
+            whileInView="visible"
             viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5, delay: i * 0.1 }}
             className="group rounded-3xl bg-card border border-border overflow-hidden"
           >
             <div className="aspect-4/5 overflow-hidden bg-muted">
