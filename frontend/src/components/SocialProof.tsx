@@ -99,6 +99,7 @@ export function SocialProof() {
             animate={{ x: ["0%", "-50%"] }}
             transition={{ duration: 40, ease: "linear", repeat: Infinity }}
             className="flex items-center w-max"
+            style={{ willChange: "transform" }}
           >
             {/* Group 1 */}
             <div className="flex gap-5 px-2.5 w-max">
