@@ -150,6 +150,8 @@ function Index() {
 
       </section>
 
+      <LogoMarquee />
+
 
       <motion.div
         variants={sectionVariants}
