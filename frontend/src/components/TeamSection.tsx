@@ -3,8 +3,6 @@ import { Linkedin, Instagram } from "lucide-react";
 import edriss from "@/assets/team-edriss.webp";
 import josef from "@/assets/team-josef.webp";
 import ojo from "@/assets/team-ojo.webp";
-import collab from "@/assets/team-collab.png";
-import meeting from "@/assets/team-meeting.png";
 import { useLang } from "@/i18n/LangContext";
 
 const TEAM = [
@@ -98,31 +96,6 @@ export function TeamSection({ hideBottomImages = false }: { hideBottomImages?: b
           </motion.article>
         ))}
       </div>
-
-      {!hideBottomImages && (
-        <div className="mt-8 md:mt-10 grid sm:grid-cols-2 gap-5">
-          <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
-            <img
-              src={collab}
-              alt="asaan team collaborating in the studio"
-              width={1280}
-              height={800}
-              loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
-            />
-          </div>
-          <div className="aspect-16/10 rounded-3xl overflow-hidden image-blend-container image-grain border border-border border-premium">
-            <img
-              src={meeting}
-              alt="asaan strategy session"
-              width={1280}
-              height={800}
-              loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.05]"
-            />
-          </div>
-        </div>
-      )}
     </section>
   );
 }
