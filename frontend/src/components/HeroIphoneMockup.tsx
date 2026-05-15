@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
-import { Calendar, CheckCircle2, User } from "lucide-react";
+import { Calendar, CheckCircle2, User, Wifi, Battery, Signal } from "lucide-react";
 
 export function HeroIphoneMockup() {
   const [step, setStep] = useState(0);
@@ -42,6 +42,17 @@ export function HeroIphoneMockup() {
           <div className="w-10 h-1 bg-white/10 rounded-full" />
         </div>
 
+        {/* iOS Status Bar */}
+        <div className="absolute top-0 inset-x-0 h-12 z-40 px-6 pt-[14px] flex justify-between items-start pointer-events-none text-black">
+          <span className="text-[11px] font-bold tracking-tight">14:00</span>
+          <div className="flex items-center gap-1.5 opacity-80">
+            <Signal size={12} strokeWidth={2.5} />
+            <Wifi size={12} strokeWidth={2.5} />
+            <Battery size={14} strokeWidth={2} />
+          </div>
+        </div>
+
+
         {/* iOS Notification */}
         <AnimatePresence>
           {step === 1 && (
@@ -69,12 +80,27 @@ export function HeroIphoneMockup() {
         {/* App Content */}
         <div className="h-full bg-[#fdfaf5] pt-14 px-4 overflow-hidden flex flex-col relative z-0">
           {/* Header */}
-          <div className="flex items-center justify-between mb-5">
+          <div className="flex items-center justify-between mb-4">
             <h2 className="text-xl font-bold font-display text-[#1a1a1a]">Kalender</h2>
             <div className="h-8 w-8 rounded-full bg-white border border-border flex items-center justify-center shadow-sm">
               <Calendar size={14} className="text-muted-foreground" />
             </div>
           </div>
+
+          {/* Week View Strip */}
+          <div className="flex justify-between items-center mb-5 px-1">
+            {['MO', 'DI', 'MI', 'DO', 'FR'].map((day, i) => {
+              const date = 14 + i;
+              const isToday = day === 'DI';
+              return (
+                <div key={day} className={`flex flex-col items-center justify-center w-9 h-11 rounded-xl ${isToday ? 'bg-primary text-primary-foreground shadow-sm' : 'text-muted-foreground'}`}>
+                  <span className={`text-[9px] font-bold ${isToday ? 'text-primary-foreground/90' : ''}`}>{day}</span>
+                  <span className={`text-sm font-bold ${isToday ? 'text-primary-foreground' : 'text-foreground/80'}`}>{date}</span>
+                </div>
+              );
+            })}
+          </div>
+
 
           {/* Scrollable Area */}
           <motion.div 

@@ -142,7 +142,7 @@ function Index() {
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           >
             <HeroIphoneMockup />
-            <div className="absolute inset-0 pointer-events-none z-[-1] hidden sm:block">
+            <div className="absolute inset-0 pointer-events-none z-30 hidden sm:block">
               <HeroDashboard />
             </div>
           </motion.div>
