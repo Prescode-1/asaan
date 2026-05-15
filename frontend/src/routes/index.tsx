@@ -141,7 +141,7 @@ function Index() {
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           >
             {/* Phone frame with floating widgets */}
-            <div className="relative h-[550px] sm:h-[650px] md:h-[750px] mx-auto max-w-[450px] lg:max-w-none flex items-center justify-center">
+            <div className="relative h-[600px] sm:h-[750px] md:h-[900px] mx-auto lg:max-w-none flex items-center justify-center">
               <div className="relative h-full w-auto aspect-[1/2] rounded-[3rem] overflow-hidden">
                 <img
                   src={heroPhone}
