@@ -8,10 +8,10 @@ import nextgenLogo from "../assets/Company/Nextgen/logo 3.webp";
 import vierwandeLogo from "../assets/Company/Vierwande/logo 4.webp";
 
 const CLIENT_LOGOS = [
-  { name: "Gutes Set", src: gutesLogo },
-  { name: "Lungo", src: lungoLogo },
-  { name: "Nextgen", src: nextgenLogo },
-  { name: "Vierwande", src: vierwandeLogo },
+  { name: "Gutes Set", src: gutesLogo, customClass: "h-10 md:h-16" },
+  { name: "Lungo", src: lungoLogo, customClass: "h-14 md:h-[5.5rem]" },
+  { name: "Nextgen", src: nextgenLogo, customClass: "h-6 md:h-10" },
+  { name: "Vierwande", src: vierwandeLogo, customClass: "h-10 md:h-16" },
 ];
 
 export function LogoMarquee() {
@@ -39,7 +39,7 @@ export function LogoMarquee() {
                 key={`g1-${i}`}
                 src={logo.src}
                 alt={logo.name}
-                className="h-10 md:h-16 w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0"
+                className={`${logo.customClass} w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0`}
               />
             ))}
           </div>
@@ -50,7 +50,7 @@ export function LogoMarquee() {
                 key={`g2-${i}`}
                 src={logo.src}
                 alt={logo.name}
-                className="h-10 md:h-16 w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0"
+                className={`${logo.customClass} w-auto object-contain opacity-70 grayscale-[0.4] hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0`}
               />
             ))}
           </div>
