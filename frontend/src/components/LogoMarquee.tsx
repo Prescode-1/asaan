@@ -27,7 +27,7 @@ export function LogoMarquee() {
       </p>
       <div className="relative flex overflow-hidden w-full group">
         {/* We animate to -50% to perfectly loop the two identical groups */}
-        <motion.div 
+        <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 35, ease: "linear", repeat: Infinity }}
           className="flex items-center w-max"
