@@ -64,7 +64,7 @@ const statItem = {
 };
 
 function Index() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const STATS = [
     { v: "4mo", l: t.stats.ramp },
     { v: "184%", l: t.stats.lift },
@@ -101,11 +101,33 @@ function Index() {
               transition={{ duration: 0.6, delay: 0.05 }}
               className="mt-5 font-display font-bold tracking-tight text-4xl md:text-5xl lg:text-6xl leading-[1.02]"
             >
-              {t.hero.title_a}
-              <em className="font-display italic text-primary">
-                {t.hero.title_em}
-              </em>
-              {t.hero.title_b}
+              {lang === "en" ? (
+                <>
+                  {/* Desktop Title */}
+                  <span className="hidden sm:inline">
+                    {t.hero.title_a}
+                    <em className="font-display italic text-primary">
+                      {t.hero.title_em}
+                    </em>
+                    {t.hero.title_b}
+                  </span>
+                  {/* Mobile Title */}
+                  <span className="inline sm:hidden">
+                    Build a <em className="font-display italic text-primary">second</em><br />
+                    <em className="font-display italic text-primary">sales channel</em> that<br />
+                    books meetings,<br />
+                    predictably.
+                  </span>
+                </>
+              ) : (
+                <>
+                  {t.hero.title_a}
+                  <em className="font-display italic text-primary">
+                    {t.hero.title_em}
+                  </em>
+                  {t.hero.title_b}
+                </>
+              )}
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 16 }}
