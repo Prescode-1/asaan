@@ -1,21 +1,85 @@
 import { motion } from "framer-motion";
-import growthChart from "@/assets/growth-chart.webp";
+import { TrendingUp } from "lucide-react";
+import { ResponsiveContainer, Area, AreaChart, LineChart, Line } from "recharts";
+import { useLang } from "@/i18n/LangContext";
+
+const sales = [
+  { v: 12 },
+  { v: 18 },
+  { v: 14 },
+  { v: 26 },
+  { v: 22 },
+  { v: 34 },
+  { v: 30 },
+  { v: 42 },
+  { v: 38 },
+  { v: 52 },
+];
+
+const orders = [{ v: 4 }, { v: 8 }, { v: 6 }, { v: 12 }, { v: 10 }, { v: 16 }, { v: 14 }];
 
 export function HeroDashboard() {
+  const { t } = useLang();
+
   return (
-    <div className="absolute inset-0 z-30 flex items-center justify-center pointer-events-none">
+    <>
+      {/* Booked appointments - bottom-left */}
       <motion.div
-        initial={{ opacity: 0, scale: 0.9, y: 30 }}
-        animate={{ opacity: 1, scale: 1.4, y: 0 }}
-        transition={{ duration: 1, ease: "easeOut" }}
-        className="relative w-full h-full flex items-center justify-center"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.15 }}
+        className="glass-card p-2.5 md:p-4 w-[150px] sm:w-[180px] md:w-[210px] absolute bottom-4 sm:bottom-6 md:bottom-12 left-3 sm:left-4 md:-left-2 z-20 float-fast"
       >
-        <img
-          src={growthChart}
-          alt="Growth Chart"
-          className="w-[140%] max-w-none h-auto object-contain mix-blend-multiply filter contrast-125 brightness-110 drop-shadow-[0_20px_50px_rgba(0,0,0,0.2)]"
-        />
+        <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
+          <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.rate}
+        </div>
+        <p className="mt-1.5 text-2xl md:text-4xl font-display font-bold tracking-tight">62%</p>
+        <div className="mt-2 h-8 md:h-12">
+          <ResponsiveContainer width="100%" height="100%">
+            <AreaChart data={sales}>
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="oklch(0.83 0.16 85)" stopOpacity={0.7} />
+                  <stop offset="100%" stopColor="oklch(0.83 0.16 85)" stopOpacity={0} />
+                </linearGradient>
+              </defs>
+              <Area
+                type="monotone"
+                dataKey="v"
+                stroke="oklch(0.55 0.13 70)"
+                strokeWidth={2}
+                fill="url(#g1)"
+              />
+            </AreaChart>
+          </ResponsiveContainer>
+        </div>
       </motion.div>
-    </div>
+
+      {/* Today's pipeline - bottom-right (offset above the previous one) */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.25 }}
+        className="glass-card p-2.5 md:p-4 w-[140px] sm:w-[170px] md:w-[200px] absolute top-3 sm:top-4 md:top-auto md:bottom-24 right-3 sm:right-4 md:right-0 z-20 float-slow"
+      >
+        <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
+          <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.lift}
+        </div>
+        <p className="mt-1.5 text-2xl md:text-4xl font-display font-bold tracking-tight">184%</p>
+        <div className="mt-2 h-9 md:h-10">
+          <ResponsiveContainer width="100%" height="100%">
+            <LineChart data={orders}>
+              <Line
+                type="monotone"
+                dataKey="v"
+                stroke="oklch(0.55 0.13 70)"
+                strokeWidth={2}
+                dot={false}
+              />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+      </motion.div>
+    </>
   );
 }

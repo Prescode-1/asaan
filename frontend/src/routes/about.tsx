@@ -103,12 +103,12 @@ function AboutPage() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="rounded-[2rem] overflow-hidden aspect-square image-blend-container border border-border border-premium group flex items-center justify-center bg-white/50"
+          className="rounded-[2rem] overflow-hidden aspect-square group flex items-center justify-center"
         >
           <img
             src={growthChart}
             alt="Growth Chart with Euro"
-            className="h-3/4 w-3/4 object-contain transition-transform duration-700 group-hover:scale-[1.04]"
+            className="h-full w-full object-contain transition-transform duration-700 group-hover:scale-[1.04]"
             loading="lazy"
           />
         </motion.div>
