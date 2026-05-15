@@ -290,7 +290,7 @@ function ContactPage() {
               </div>
             </>
           )}
-        </motion.form>
+        </form>
       </section>
       <SiteFooter />
     </div>

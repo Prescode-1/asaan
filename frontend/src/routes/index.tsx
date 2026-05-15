@@ -12,7 +12,7 @@ import { TeamSection } from "@/components/TeamSection";
 import { CareerPreview } from "@/components/CareerPreview";
 import { HomeFAQ } from "@/components/HomeFAQ";
 import { FinalCta } from "@/components/FinalCta";
-import heroPhone from "@/assets/hero-phone.png";
+import heroVideo from "@/assets/video/hero-marketing.mp4";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
@@ -140,15 +140,19 @@ function Index() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           >
-            {/* Phone frame with floating widgets */}
-            <div className="relative h-[800px] sm:h-[1000px] md:h-[1150px] mx-auto lg:max-w-none flex items-center justify-center">
-              <div className="relative h-full w-auto aspect-[1/2] rounded-[3rem] overflow-hidden">
-                <img
-                  src={heroPhone}
-                  alt="asaan Booking Calendar on iPhone 16"
-                  className="h-full w-full object-contain"
-                  loading="eager"
+            {/* Original Video frame with floating widgets */}
+            <div className="relative h-[440px] sm:h-[520px] md:h-[560px] mx-auto max-w-[520px] lg:max-w-none">
+              <div className="absolute inset-0 rounded-[1.75rem] md:rounded-[2rem] bg-primary overflow-hidden shadow-(--shadow-card)">
+                <video
+                  src={heroVideo}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-95"
                 />
+                <div className="absolute inset-0 bg-linear-to-tr from-primary/20 via-transparent to-transparent pointer-events-none" />
               </div>
               <HeroDashboard />
             </div>
