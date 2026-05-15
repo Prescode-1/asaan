@@ -34,7 +34,7 @@ export function HeroDashboard() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.15 }}
-        className="glass-card p-2.5 md:p-4 w-[150px] sm:w-[180px] md:w-[210px] absolute bottom-12 left-0 sm:-left-4 md:-left-12 lg:-left-20 z-20"
+        className="glass-card p-2.5 md:p-4 w-[150px] sm:w-[180px] md:w-[210px] absolute bottom-16 -left-2 sm:-left-6 md:-left-16 lg:-left-24 z-20"
       >
         <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
           <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.rate}
@@ -67,7 +67,7 @@ export function HeroDashboard() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.25 }}
-        className="glass-card p-2.5 md:p-4 w-[140px] sm:w-[170px] md:w-[200px] absolute -top-8 -right-4 sm:-right-8 md:-right-12 lg:-right-16 z-20"
+        className="glass-card p-2.5 md:p-4 w-[140px] sm:w-[170px] md:w-[200px] absolute -top-10 -right-2 sm:-right-10 md:-right-20 lg:-right-28 z-20"
       >
         <div className="flex items-center gap-2 text-[9px] md:text-[11px] font-semibold tracking-wider uppercase text-muted-foreground leading-tight">
           <TrendingUp size={10} className="text-primary shrink-0" /> {t.stats.lift}
