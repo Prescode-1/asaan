@@ -109,7 +109,7 @@ function Index() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              className="mt-5 md:mt-6 max-w-xl text-lg md:text-xl text-muted-foreground leading-relaxed"
+              className="mt-5 md:mt-6 max-w-xl text-base md:text-lg text-muted-foreground leading-relaxed"
             >
               {t.hero.sub}
             </motion.p>
