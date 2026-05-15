@@ -12,6 +12,7 @@ import { TeamSection } from "@/components/TeamSection";
 import { CareerPreview } from "@/components/CareerPreview";
 import { HomeFAQ } from "@/components/HomeFAQ";
 import { FinalCta } from "@/components/FinalCta";
+import { HeroIphoneMockup } from "@/components/HeroIphoneMockup";
 import heroVideo from "@/assets/video/hero-marketing.mp4";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
@@ -140,20 +141,8 @@ function Index() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           >
-            {/* Original Video frame with floating widgets */}
-            <div className="relative h-[440px] sm:h-[520px] md:h-[560px] mx-auto max-w-[520px] lg:max-w-none">
-              <div className="absolute inset-0 rounded-[1.75rem] md:rounded-[2rem] bg-primary overflow-hidden shadow-(--shadow-card)">
-                <video
-                  src={heroVideo}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                  className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-95"
-                />
-                <div className="absolute inset-0 bg-linear-to-tr from-primary/20 via-transparent to-transparent pointer-events-none" />
-              </div>
+            <HeroIphoneMockup />
+            <div className="absolute inset-0 pointer-events-none z-[-1] hidden sm:block">
               <HeroDashboard />
             </div>
           </motion.div>
