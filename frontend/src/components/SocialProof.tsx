@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
-import { useEffect, useRef } from "react";
+
 
 // Import Assets
 import gutesLogo from "../assets/Company/Gutes Set/logo 1.webp";
@@ -174,46 +174,19 @@ export function SocialProof() {
 }
 
 function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (videoRef.current) {
-            if (entry.isIntersecting) {
-              videoRef.current.play().catch(() => {
-                // Ignore play errors
-              });
-            } else {
-              videoRef.current.pause();
-            }
-          }
-        });
-      },
-      { threshold: 0.1 },
-    );
-
-    if (videoRef.current) {
-      observer.observe(videoRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
-
   return (
     <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted flex items-center justify-center">
       {/* Logo as placeholder while video loads */}
       <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
 
       <video
-        ref={videoRef}
         key={creative.path}
         src={creative.path}
         className="absolute inset-0 w-full h-full object-cover z-10"
         muted
         loop
         playsInline
+        autoPlay
         preload="auto"
       />
 
