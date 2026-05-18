@@ -38,11 +38,6 @@ export function ServiceGrid() {
           return (
             <motion.div
               key={s.t}
-              custom={i}
-              variants={cardVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
               className="group rounded-3xl bg-card border border-border p-6 hover-glow transition-all cursor-default"
             >

@@ -114,14 +114,6 @@ function AboutPage() {
       </section>
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-12 md:py-20 grid lg:grid-cols-2 gap-10 items-center">
         <motion.div
-          initial={{ opacity: 0, scale: 0.9, y: 30 }}
-          whileInView={{ opacity: 1, scale: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ 
-            duration: 0.8, 
-            ease: [0.16, 1, 0.3, 1],
-            scale: { type: "spring", stiffness: 100, damping: 15 }
-          }}
           whileHover={{ 
             rotateY: 5, 
             rotateX: -5, 
@@ -151,12 +143,7 @@ function AboutPage() {
           {/* Interactive Glow */}
           <div className="absolute -inset-1 bg-gradient-to-r from-primary/0 via-primary/5 to-primary/0 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 pointer-events-none" />
         </motion.div>
-        <motion.div
-          initial={{ opacity: 0, x: 24 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-        >
+        <motion.div>
           <span className="chip-soft">{t.about.story_chip}</span>
           <h2 className="mt-4 text-3xl md:text-4xl font-bold tracking-tight">
             {t.about.story_title}
@@ -180,10 +167,6 @@ function AboutPage() {
             {VALUES.map((v, i) => (
               <motion.div
                 key={v.t}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
-                transition={{ duration: 0.5, delay: i * 0.05 }}
                 className="rounded-3xl bg-card border border-border p-6 hover:shadow-(--shadow-card) transition-all hover:-translate-y-1"
               >
                 <div className="h-11 w-11 rounded-2xl bg-primary flex items-center justify-center">

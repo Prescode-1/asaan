@@ -121,12 +121,7 @@ function ContactPage() {
       </div>
 
       <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
+        <motion.div>
           <span className="chip-soft">{t.contact.chip}</span>
           <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
             {t.contact.title}
@@ -210,10 +205,6 @@ function ContactPage() {
         </motion.div>
 
         <motion.form 
-          initial={{ opacity: 0, x: 20, filter: "blur(10px)" }}
-          whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
           onSubmit={handleSubmit} 
           className="rounded-3xl bg-card border border-border p-8 md:p-10"
         >

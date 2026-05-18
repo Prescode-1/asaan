@@ -7,13 +7,7 @@ export function CareerPreview() {
   const { t } = useLang();
   return (
     <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
-      <motion.div
-        initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
-        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center"
-      >
+      <motion.div className="rounded-[1.5rem] md:rounded-[2rem] surface-soft border border-border p-8 sm:p-10 md:p-14 grid lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-7">
           <span className="chip-soft">{t.career_preview.chip}</span>
           <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">

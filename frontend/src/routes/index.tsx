@@ -175,69 +175,19 @@ function Index() {
       <LogoMarquee />
 
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <PayPerAppointment />
-      </motion.div>
+      <PayPerAppointment />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <ServiceGrid />
-      </motion.div>
+      <ServiceGrid />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <SocialProof />
-      </motion.div>
+      <SocialProof />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <TeamSection hideBottomImages={true} />
-      </motion.div>
+      <TeamSection hideBottomImages={true} />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <HomeFAQ />
-      </motion.div>
+      <HomeFAQ />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <CareerPreview />
-      </motion.div>
+      <CareerPreview />
 
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-80px" }}
-      >
-        <FinalCta />
-      </motion.div>
-
+      <FinalCta />
 
       <SiteFooter />
     </div>

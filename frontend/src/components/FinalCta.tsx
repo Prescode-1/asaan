@@ -8,10 +8,6 @@ export function FinalCta() {
   return (
     <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-20">
       <motion.div
-        initial={{ opacity: 0, y: 30, filter: "blur(15px)" }}
-        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8 }}
         className="rounded-[1.5rem] md:rounded-[2rem] bg-foreground text-background p-8 sm:p-10 md:p-14 relative overflow-hidden"
       >
         {/* Animated glow orb */}
@@ -43,38 +39,21 @@ export function FinalCta() {
         />
         <div className="relative max-w-2xl">
           <motion.span
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.2 }}
             className="chip"
           >
             {t.cta_block.chip}
           </motion.span>
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
             className="mt-5 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight"
           >
             {t.cta_block.title}
           </motion.h2>
           <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.4 }}
             className="mt-5 text-background/70"
           >
             {t.cta_block.sub}
           </motion.p>
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.5 }}
-          >
+          <motion.div>
             <Link
               to="/contact"
               className="cta-arrow mt-8 inline-flex bg-primary text-foreground hover:opacity-90 btn-premium shimmer-trigger overflow-hidden"

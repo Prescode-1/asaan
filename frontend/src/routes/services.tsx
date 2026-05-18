@@ -123,10 +123,6 @@ function ServicesPage() {
         {PILLARS.map((b, i) => (
           <motion.div
             key={b.n}
-            initial={{ opacity: 0, y: 30, filter: "blur(10px)" }}
-            whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: i * 0.1 }}
             className="rounded-3xl bg-card border border-border p-8 shadow-(--shadow-card) transition-all"
           >
             <div className="flex items-center gap-3">
@@ -157,10 +153,6 @@ function ServicesPage() {
             {PREDICTABILITY.map((p, i) => (
               <motion.div
                 key={p.t}
-                initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
-                whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: i * 0.08 }}
                 className="rounded-3xl bg-card border border-border p-6"
               >
                 <div className="h-11 w-11 rounded-2xl bg-primary flex items-center justify-center">

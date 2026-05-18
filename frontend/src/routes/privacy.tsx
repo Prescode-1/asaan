@@ -59,7 +59,7 @@ function PrivacyPage() {
           {t.legal.privacy_items.map(({ h, p }) => (
             <div key={h}>
               <h2 className="text-lg font-semibold">{h}</h2>
-              <p className="mt-2 text-muted-foreground">{p}</p>
+              <p className="mt-2 text-muted-foreground" dangerouslySetInnerHTML={{ __html: p }} />
             </div>
           ))}
         </div>

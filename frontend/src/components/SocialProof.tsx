@@ -74,7 +74,7 @@ export function SocialProof() {
     lang === "de"
       ? "Unternehmen, die mit dem asaan-System wachsen."
       : "Companies that are growing with the asaan system.";
-  const chip = lang === "de" ? "Vertraut von Gründern" : "Trusted by founders";
+  const chip = lang === "de" ? "GEMEINSAM MIT STARKEN PARTNERN" : "Trusted by founders";
   const sub =
     lang === "de"
       ? "Eine Auswahl an Marken, für die wir Anzeigen entwickeln, schalten und optimieren."

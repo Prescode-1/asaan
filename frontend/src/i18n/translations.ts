@@ -442,20 +442,53 @@ const en: Dict = {
     chip: "Legal",
     imprint_title: "Imprint",
     imprint_items: [
-      { h: "Information according to § 5 TMG", p: "asaan<br/>Edriss · Josef · Ojo<br/>Berlin, Germany" },
-      { h: "Contact", p: "Email: kontakt@a-saan.com<br/>LinkedIn: linkedin.com/company/a-saan" },
-      { h: "Responsible for content", p: "The founding team of asaan, address as above." },
-      { h: "Disclaimer", p: "Despite careful content control, we assume no liability for the content of external links. The operators of the linked pages are solely responsible for their content." }
+      {
+        h: "Information according to § 5 TMG",
+        p: "Asaan<br/>Edriss Akbari<br/>Hoffingergasse 12-14<br/>1120 Wien<br/>Österreich<br/><br/>Unternehmensgegenstand: Werbeagentur<br/><br/>Tel.: +43 667 61581933<br/>E-Mail: edriss@a-saan.com<br/><br/>Mitglied bei: WKO, FG Werbung und Marktkommunikation<br/>Berufsrecht: Gewerbeordnung: www.ris.bka.gv.at",
+      },
+      {
+        h: "Liability for contents of this website",
+        p: "Wir entwickeln die Inhalte dieser Webseite ständig weiter und bemühen uns korrekte und aktuelle Informationen bereitzustellen. Leider können wir keine Haftung für die Korrektheit aller Inhalte auf dieser Webseite übernehmen, speziell für jene die seitens Dritter bereitgestellt wurden.<br/>Sollten Ihnen problematische oder rechtswidrige Inhalte auffallen, bitte wir Sie uns umgehend zu kontaktieren, Sie finden die Kontaktdaten im Impressum.",
+      },
+      {
+        h: "Liability for links on this website",
+        p: "Unsere Webseite enthält Links zu anderen Webseiten für deren Inhalt wir nicht verantwortlich sind. Haftung für verlinkte Websites besteht laut § 17 ECG für uns nicht, da wir keine Kenntnis rechtswidriger Tätigkeiten hatten und haben, uns solche Rechtswidrigkeiten auch bisher nicht aufgefallen sind und wir Links sofort entfernen würden, wenn uns Rechtswidrigkeiten bekannt werden.<br/>Wenn Ihnen rechtswidrige Links auf unserer Website auffallen, bitte wir Sie uns zu kontaktieren, Sie finden die Kontaktdaten im Impressum.",
+      },
+      {
+        h: "Copyright notice",
+        p: "Alle Inhalte dieser Webseite (Bilder, Fotos, Texte, Videos) unterliegen dem Urheberrecht. Falls notwendig, werden wir die unerlaubte Nutzung von Teilen der Inhalte unserer Seite rechtlich verfolgen.",
+      },
+      {
+        h: "Image credits",
+        p: "Die Bilder, Fotos und Grafiken auf dieser Webseite sind urheberrechtlich geschützt.<br/>Die Bilderrechte liegen bei den folgenden Fotografen und Unternehmen:<br/>Edriss Akbari",
+      },
     ],
     privacy_title: "Privacy Policy",
-    privacy_intro: "We take the protection of your personal data seriously. This policy explains what data we collect, how we use it, and what rights you have under the GDPR.",
     privacy_items: [
-      { h: "1. Data we collect", p: "Contact form submissions (name, email, company, message), basic analytics (anonymised page views, referrer, device type)." },
-      { h: "2. How we use your data", p: "Solely to respond to your inquiry, deliver our services, and improve the website experience. We never sell or share your data with third parties for marketing purposes." },
-      { h: "3. Legal basis", p: "Art. 6 (1) lit. a, b and f GDPR. Your consent, contractual necessity, and our legitimate interest in operating a secure, high-performance website." },
-      { h: "4. Your rights", p: "Access, rectification, deletion, restriction, portability, objection. Contact kontakt@a-saan.com to exercise any of these rights." },
-      { h: "5. Retention", p: "Inquiry data is kept for as long as necessary to handle your request and comply with legal obligations, then deleted." },
-      { h: "6. Contact", p: "Questions about privacy? Email kontakt@a-saan.com." }
+      {
+        h: "1. Datenschutz auf einen Blick",
+        p: "Wir freuen uns über Ihren Besuch auf unserer Website. Datenschutz hat für uns einen hohen Stellenwert und wir möchten, dass Sie sich während des Besuchs unserer Website sicher fühlen.<br/><br/>Sie können unsere Website daher besuchen, ohne Ihre personenbezogenen Daten anzugeben. Sobald Sie jedoch einzelne Funktionen, Services oder Angebote auf unserer Website in Anspruch nehmen, kann es zu einer Verarbeitung personenbezogener Daten kommen. Wir erheben, verarbeiten und nutzen nur personenbezogene Daten, soweit Sie in die Erhebung, Verarbeitung und Nutzung eingewilligt haben oder eine entsprechende gesetzliche Grundlage vorliegt.<br/><br/>Wir behalten uns das Recht vor, die Datenschutzerklärung jederzeit mit Wirkung für die Zukunft zu ändern. Die jeweils aktuelle Version der Datenschutzerklärung kann jederzeit auf unserer Website abgerufen, abgespeichert und ausgedruckt werden.<br/><br/>Nachstehend informieren wir Sie ausführlich über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten und klären Sie über die Ihnen als betroffene Person zustehenden Rechte auf.",
+      },
+      {
+        h: "2. Allgemeine Hinweise und Pflichtinformationen",
+        p: "<strong>Datenschutz</strong><br/><br/>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.<br/>Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.<br/><br/><strong>Hinweis zur verantwortlichen Stelle</strong><br/><br/>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:<br/><br/>Firmenname: Edriss Akbari<br/>Rechtsform: Einzelunternehmen<br/>Adresse: Hoffingergasse 12-14<br/>Kontakt: +4367761581933, edriss@a-saan.com<br/>Website: www.a-saan.com<br/><br/><strong>Widerruf Ihrer Einwilligung zur Datenverarbeitung</strong><br/><br/>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.<br/><br/><strong>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)</strong><br/><br/>Wenn die Datenverarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO erfolgt, haben Sie jederzeit das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, gegen die Verarbeitung Ihrer personenbezogenen Daten Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling.",
+      },
+      {
+        h: "3. Datenerfassung auf unserer Website",
+        p: "<strong>Cookies</strong><br/><br/>Die Internetseiten verwenden teilweise so genannte Cookies. Cookies richten auf Ihrem Rechner keinen Schaden an und enthalten keine Viren. Cookies dienen dazu, unser Angebot nutzerfreundlicher, effektiver und sicherer zu machen. Cookies sind kleine Textdateien, die auf Ihrem Rechner abgelegt werden und die Ihr Browser speichert.<br/><br/>Die meisten der von uns verwendeten Cookies sind so genannte \"Session-Cookies\". Sie werden nach Ende Ihres Besuchs automatisch gelöscht. Andere Cookies bleiben auf Ihrem Endgerät gespeichert bis Sie diese löschen. Diese Cookies ermöglichen es uns, Ihren Browser beim nächsten Besuch wiederzuerkennen.<br/><br/><strong>Eingesetzte Tools:</strong><br/><br/>Google Analytics<br/>Facebook Pixel<br/><br/><strong>Zweck der Tools:</strong><br/><br/>Analyse: Um das Nutzerverhalten zu analysieren und unsere Website zu optimieren.<br/>Werbung: Für gezielte Werbung und Marketingmaßnahmen, um unsere Services besser anzubieten.<br/>Personalisierung: Zur Verbesserung der Nutzererfahrung durch maßgeschneiderte Inhalte.<br/><br/><strong>Einwilligung:</strong><br/><br/>Bevor wir Cookies und Tracking-Technologien auf Ihrem Gerät setzen, bitten wir um Ihre ausdrückliche Einwilligung. Sie haben jederzeit die Möglichkeit, Ihre Einwilligung zu widerrufen oder die Verwendung von Cookies in den Einstellungen Ihres Browsers zu deaktivieren.",
+      },
+      {
+        h: "4. Rechtsgrundlage der Verarbeitung",
+        p: "Die Verarbeitung erfolgt auf Grundlage folgender rechtlicher Grundlagen:<br/><br/>Einwilligung: Wenn Sie uns Ihre ausdrückliche Zustimmung zur Verarbeitung Ihrer Daten gegeben haben.<br/>Vertragserfüllung: Wenn die Verarbeitung für die Erfüllung eines Vertrages oder vorvertraglicher Maßnahmen erforderlich ist.<br/>Berechtigtes Interesse: Wenn wir ein berechtigtes Interesse an der Verarbeitung haben, etwa zur Verbesserung unserer Dienstleistungen oder zur Analyse von Marketingmaßnahmen.",
+      },
+      {
+        h: "5. Rechte der betroffenen Personen",
+        p: "Auskunftsrecht: Sie haben das Recht, Auskunft über Ihre gespeicherten personenbezogenen Daten zu erhalten.<br/>Berichtigungsrecht: Sie können die Berichtigung Ihrer Daten verlangen, falls diese unrichtig sind.<br/>Löschungsrecht: Sie können die Löschung Ihrer personenbezogenen Daten verlangen, wenn keine rechtlichen Aufbewahrungspflichten bestehen.<br/>Recht auf Einschränkung der Verarbeitung: Unter bestimmten Umständen können Sie die Einschränkung der Verarbeitung Ihrer Daten verlangen.<br/>Widerspruchsrecht: Sie haben das Recht, der Verarbeitung Ihrer Daten zu widersprechen.<br/>Recht auf Datenübertragbarkeit: Sie haben das Recht, Ihre personenbezogenen Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten.",
+      },
+      {
+        h: "6. Änderungen der Datenschutzerklärung",
+        p: "Wir behalten uns vor, diese Datenschutzerklärung jederzeit zu ändern. Die jeweils aktuelle Version kann jederzeit auf unserer Website abgerufen und ausgedruckt werden.",
+      },
     ],
     terms_title: "Terms & Conditions",
     terms_intro: "",
@@ -580,7 +613,7 @@ const de: Dict = {
       },
     ],
   },
-  social: { chip: "Vertrauen von Gründern", title: "Unternehmen, die mit dem asaan-System wachsen." },
+  social: { chip: "GEMEINSAM MIT STARKEN PARTNERN", title: "Unternehmen, die mit dem asaan-System wachsen." },
   team: {
     chip: "Das Team",
     title: "Zwei Köpfe. Ein Ziel: dein Kalender voller qualifizierter Termine.",
@@ -768,38 +801,54 @@ const de: Dict = {
     chip: "Rechtliches",
     imprint_title: "Impressum",
     imprint_items: [
-      { h: "Angaben gemäß § 5 TMG", p: "asaan<br/>Edriss · Josef · Ojo<br/>Berlin, Deutschland" },
-      { h: "Kontakt", p: "E-Mail: kontakt@a-saan.com<br/>LinkedIn: linkedin.com/company/a-saan" },
-      { h: "Verantwortlich für den Inhalt", p: "Das Gründerteam von asaan, Anschrift wie oben." },
       {
-        h: "Haftungsausschluss",
-        p: "Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.",
+        h: "Angaben gemäß § 5 TMG",
+        p: "Asaan<br/>Edriss Akbari<br/>Hoffingergasse 12-14<br/>1120 Wien<br/>Österreich<br/><br/>Unternehmensgegenstand: Werbeagentur<br/><br/>Tel.: +43 667 61581933<br/>E-Mail: edriss@a-saan.com<br/><br/>Mitglied bei: WKO, FG Werbung und Marktkommunikation<br/>Berufsrecht: Gewerbeordnung: www.ris.bka.gv.at",
+      },
+      {
+        h: "Haftung für Inhalte dieser Webseite",
+        p: "Wir entwickeln die Inhalte dieser Webseite ständig weiter und bemühen uns korrekte und aktuelle Informationen bereitzustellen. Leider können wir keine Haftung für die Korrektheit aller Inhalte auf dieser Webseite übernehmen, speziell für jene die seitens Dritter bereitgestellt wurden.<br/>Sollten Ihnen problematische oder rechtswidrige Inhalte auffallen, bitte wir Sie uns umgehend zu kontaktieren, Sie finden die Kontaktdaten im Impressum.",
+      },
+      {
+        h: "Haftung für Links auf dieser Webseite",
+        p: "Unsere Webseite enthält Links zu anderen Webseiten für deren Inhalt wir nicht verantwortlich sind. Haftung für verlinkte Websites besteht laut § 17 ECG für uns nicht, da wir keine Kenntnis rechtswidriger Tätigkeiten hatten und haben, uns solche Rechtswidrigkeiten auch bisher nicht aufgefallen sind und wir Links sofort entfernen würden, wenn uns Rechtswidrigkeiten bekannt werden.<br/>Wenn Ihnen rechtswidrige Links auf unserer Website auffallen, bitte wir Sie uns zu kontaktieren, Sie finden die Kontaktdaten im Impressum.",
+      },
+      {
+        h: "Urheberrechtshinweis",
+        p: "Alle Inhalte dieser Webseite (Bilder, Fotos, Texte, Videos) unterliegen dem Urheberrecht. Falls notwendig, werden wir die unerlaubte Nutzung von Teilen der Inhalte unserer Seite rechtlich verfolgen.",
+      },
+      {
+        h: "Bildernachweis",
+        p: "Die Bilder, Fotos und Grafiken auf dieser Webseite sind urheberrechtlich geschützt.<br/>Die Bilderrechte liegen bei den folgenden Fotografen und Unternehmen:<br/>Edriss Akbari",
       },
     ],
     privacy_title: "Datenschutzerklärung",
-    privacy_intro: "Wir nehmen den Schutz deiner persönlichen Daten ernst. Diese Erklärung erläutert, welche Daten wir erheben, wie wir sie verwenden und welche Rechte du gemäß der DSGVO hast.",
+    privacy_intro: "",
     privacy_items: [
       {
-        h: "1. Daten, die wir erheben",
-        p: "Einsendungen über das Kontaktformular (Name, E-Mail, Unternehmen, Nachricht), grundlegende Analysen (anonymisierte Seitenaufrufe, Referrer, Gerätetyp Bertram).",
+        h: "1. Datenschutz auf einen Blick",
+        p: "Wir freuen uns über Ihren Besuch auf unserer Website. Datenschutz hat für uns einen hohen Stellenwert und wir möchten, dass Sie sich während des Besuchs unserer Website sicher fühlen.<br/><br/>Sie können unsere Website daher besuchen, ohne Ihre personenbezogenen Daten anzugeben. Sobald Sie jedoch einzelne Funktionen, Services oder Angebote auf unserer Website in Anspruch nehmen, kann es zu einer Verarbeitung personenbezogener Daten kommen. Wir erheben, verarbeiten und nutzen nur personenbezogene Daten, soweit Sie in die Erhebung, Verarbeitung und Nutzung eingewilligt haben oder eine entsprechende gesetzliche Grundlage vorliegt.<br/><br/>Wir behalten uns das Recht vor, die Datenschutzerklärung jederzeit mit Wirkung für die Zukunft zu ändern. Die jeweils aktuelle Version der Datenschutzerklärung kann jederzeit auf unserer Website abgerufen, abgespeichert und ausgedruckt werden.<br/><br/>Nachstehend informieren wir Sie ausführlich über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten und klären Sie über die Ihnen als betroffene Person zustehenden Rechte auf.",
       },
       {
-        h: "2. Wie wir deine Daten verwenden",
-        p: "Ausschließlich zur Beantwortung deiner Anfrage, zur Erbringung unserer Dienstleistungen und zur Verbesserung der Website. Wir verkaufen oder teilen deine Daten niemals mit Dritten zu Marketingzwecken.",
+        h: "2. Allgemeine Hinweise und Pflichtinformationen",
+        p: "<strong>Datenschutz</strong><br/><br/>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.<br/>Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.<br/><br/><strong>Hinweis zur verantwortlichen Stelle</strong><br/><br/>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:<br/><br/>Firmenname: Edriss Akbari<br/>Rechtsform: Einzelunternehmen<br/>Adresse: Hoffingergasse 12-14<br/>Kontakt: +4367761581933, edriss@a-saan.com<br/>Website: www.a-saan.com<br/><br/><strong>Widerruf Ihrer Einwilligung zur Datenverarbeitung</strong><br/><br/>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.<br/><br/><strong>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)</strong><br/><br/>Wenn die Datenverarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO erfolgt, haben Sie jederzeit das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, gegen die Verarbeitung Ihrer personenbezogenen Daten Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling.",
       },
       {
-        h: "3. Rechtsgrundlage",
-        p: "Art. 6 Abs. 1 lit. a, b und f DSGVO. Deine Einwilligung, vertragliche Notwendigkeit und unser berechtigtes Interesse am Betrieb einer sicheren, leistungsfähigen Website.",
+        h: "3. Datenerfassung auf unserer Website",
+        p: "<strong>Cookies</strong><br/><br/>Die Internetseiten verwenden teilweise so genannte Cookies. Cookies richten auf Ihrem Rechner keinen Schaden an und enthalten keine Viren. Cookies dienen dazu, unser Angebot nutzerfreundlicher, effektiver und sicherer zu machen. Cookies sind kleine Textdateien, die auf Ihrem Rechner abgelegt werden und die Ihr Browser speichert.<br/><br/>Die meisten der von uns verwendeten Cookies sind so genannte \"Session-Cookies\". Sie werden nach Ende Ihres Besuchs automatisch gelöscht. Andere Cookies bleiben auf Ihrem Endgerät gespeichert bis Sie diese löschen. Diese Cookies ermöglichen es uns, Ihren Browser beim nächsten Besuch wiederzuerkennen.<br/><br/><strong>Eingesetzte Tools:</strong><br/><br/>Google Analytics<br/>Facebook Pixel<br/><br/><strong>Zweck der Tools:</strong><br/><br/>Analyse: Um das Nutzerverhalten zu analysieren und unsere Website zu optimieren.<br/>Werbung: Für gezielte Werbung und Marketingmaßnahmen, um unsere Services besser anzubieten.<br/>Personalisierung: Zur Verbesserung der Nutzererfahrung durch maßgeschneiderte Inhalte.<br/><br/><strong>Einwilligung:</strong><br/><br/>Bevor wir Cookies und Tracking-Technologien auf Ihrem Gerät setzen, bitten wir um Ihre ausdrückliche Einwilligung. Sie haben jederzeit die Möglichkeit, Ihre Einwilligung zu widerrufen oder die Verwendung von Cookies in den Einstellungen Ihres Browsers zu deaktivieren.",
       },
       {
-        h: "4. Deine Rechte",
-        p: "Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch. Kontaktiere kontakt@a-saan.com, um diese Rechte auszuüben.",
+        h: "4. Rechtsgrundlage der Verarbeitung",
+        p: "Die Verarbeitung erfolgt auf Grundlage folgender rechtlicher Grundlagen:<br/><br/>Einwilligung: Wenn Sie uns Ihre ausdrückliche Zustimmung zur Verarbeitung Ihrer Daten gegeben haben.<br/>Vertragserfüllung: Wenn die Verarbeitung für die Erfüllung eines Vertrages oder vorvertraglicher Maßnahmen erforderlich ist.<br/>Berechtigtes Interesse: Wenn wir ein berechtigtes Interesse an der Verarbeitung haben, etwa zur Verbesserung unserer Dienstleistungen oder zur Analyse von Marketingmaßnahmen.",
       },
       {
-        h: "5. Aufbewahrung",
-        p: "Anfragedaten werden so lange aufbewahrt, wie es zur Bearbeitung deiner Anfrage und zur Erfüllung gesetzlicher Pflichten erforderlich ist, und danach gelöscht.",
+        h: "5. Rechte der betroffenen Personen",
+        p: "Auskunftsrecht: Sie haben das Recht, Auskunft über Ihre gespeicherten personenbezogenen Daten zu erhalten.<br/>Berichtigungsrecht: Sie können die Berichtigung Ihrer Daten verlangen, falls diese unrichtig sind.<br/>Löschungsrecht: Sie können die Löschung Ihrer personenbezogenen Daten verlangen, wenn keine rechtlichen Aufbewahrungspflichten bestehen.<br/>Recht auf Einschränkung der Verarbeitung: Unter bestimmten Umständen können Sie die Einschränkung der Verarbeitung Ihrer Daten verlangen.<br/>Widerspruchsrecht: Sie haben das Recht, der Verarbeitung Ihrer Daten zu widersprechen.<br/>Recht auf Datenübertragbarkeit: Sie haben das Recht, Ihre personenbezogenen Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten.",
       },
-      { h: "6. Kontakt", p: "Fragen zum Datenschutz? Sende eine E-Mail an kontakt@a-saan.com." }
+      {
+        h: "6. Änderungen der Datenschutzerklärung",
+        p: "Wir behalten uns vor, diese Datenschutzerklärung jederzeit zu ändern. Die jeweils aktuelle Version kann jederzeit auf unserer Website abgerufen und ausgedruckt werden.",
+      },
     ],
     terms_title: "AGB",
     terms_intro: "",

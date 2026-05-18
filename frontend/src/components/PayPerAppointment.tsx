@@ -43,12 +43,7 @@ export function PayPerAppointment() {
           }}
         />
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-10 p-6 sm:p-8 md:p-12 lg:p-14 relative">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <motion.div>
             <span className="chip">{t.pay.chip}</span>
             <h2 className="mt-5 text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight">
               {t.pay.title_a}
@@ -70,13 +65,8 @@ export function PayPerAppointment() {
             {t.pay.items.map((item, i) => {
               const Icon = ICONS[i] ?? Coins;
               return (
-                <motion.div
+                  <motion.div
                   key={item.t}
-                  custom={i}
-                  variants={itemVariants}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true }}
                   whileHover={{
                     scale: 1.02,
                     transition: { duration: 0.2 },
