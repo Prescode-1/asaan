@@ -22,6 +22,10 @@ export function FinalCta() {
             ease: "easeInOut",
           }}
           className="absolute -right-20 -bottom-20 h-64 w-64 md:h-72 md:w-72 rounded-full bg-primary blur-3xl"
+          style={{
+            willChange: "transform, opacity",
+            transform: "translate3d(0, 0, 0)",
+          }}
         />
         {/* Second orb for depth */}
         <motion.div
@@ -36,6 +40,10 @@ export function FinalCta() {
             delay: 1,
           }}
           className="absolute -left-16 -top-16 h-48 w-48 rounded-full bg-primary blur-3xl"
+          style={{
+            willChange: "transform, opacity",
+            transform: "translate3d(0, 0, 0)",
+          }}
         />
         <div className="relative max-w-2xl">
           <motion.span

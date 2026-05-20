@@ -40,6 +40,8 @@ export function PayPerAppointment() {
           style={{
             background:
               "radial-gradient(60% 60% at 80% 20%, oklch(0.83 0.16 85 / 0.5), transparent 60%)",
+            willChange: "transform, opacity",
+            transform: "translate3d(0, 0, 0)",
           }}
         />
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-10 p-6 sm:p-8 md:p-12 lg:p-14 relative">

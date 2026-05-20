@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { useLang } from "@/i18n/LangContext";
 
@@ -174,20 +175,73 @@ export function SocialProof() {
 }
 
 function CreativeCard({ creative, logo }: { creative: Creative; logo: string }) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    // Use IntersectionObserver to play/pause based on visibility
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            // Play video when it is intersecting (within rootMargin)
+            const playPromise = video.play();
+            if (playPromise !== undefined) {
+              playPromise.catch((error) => {
+                // Autoplay was prevented or video was paused before play finished
+                console.debug("Autoplay prevented:", error);
+              });
+            }
+          } else {
+            // Pause video when off screen
+            video.pause();
+          }
+        });
+      },
+      {
+        // 200px margin so it starts loading/playing before it enters the viewport
+        rootMargin: "200px",
+        threshold: 0,
+      }
+    );
+
+    observer.observe(video);
+
+    // Also handle tab visibility change
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        video.pause();
+      }
+    };
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    return () => {
+      observer.unobserve(video);
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
+  }, [creative.path]);
+
   return (
     <div className="relative aspect-9/16 rounded-xl overflow-hidden shadow-sm bg-muted flex items-center justify-center">
       {/* Logo as placeholder while video loads */}
       <img src={logo} alt="" className="w-8 h-8 opacity-10 absolute z-0" />
 
       <video
-        key={creative.path}
+        ref={videoRef}
         src={creative.path}
         className="absolute inset-0 w-full h-full object-cover z-10"
+        style={{
+          willChange: "transform",
+          transform: "translate3d(0, 0, 0)",
+          backfaceVisibility: "hidden",
+        }}
         muted
         loop
         playsInline
-        autoPlay
-        preload="auto"
+        preload="metadata"
       />
 
       <div className="absolute inset-0 flex flex-col justify-end p-3 bg-linear-to-t from-black/60 to-transparent z-20">

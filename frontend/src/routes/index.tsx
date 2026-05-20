@@ -13,7 +13,6 @@ import { CareerPreview } from "@/components/CareerPreview";
 import { HomeFAQ } from "@/components/HomeFAQ";
 import { FinalCta } from "@/components/FinalCta";
 import { HeroIphoneMockup } from "@/components/HeroIphoneMockup";
-import heroVideo from "@/assets/video/hero-marketing.mp4";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
