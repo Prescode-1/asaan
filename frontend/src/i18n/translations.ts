@@ -50,7 +50,18 @@ type Dict = {
     items: { t: string; d: string }[];
   };
   social: { chip: string; title: string };
-  team: { chip: string; title: string; sub: string };
+  team: {
+    chip: string;
+    title: string;
+    sub: string;
+    bioName: string;
+    bioRole: string;
+    bioP1: string;
+    bioP2: string;
+    bioP3: string;
+    bioP4: string;
+    bioBtn: string;
+  };
   career_preview: {
     chip: string;
     title: string;
@@ -256,9 +267,16 @@ const en: Dict = {
   },
   social: { chip: "Trusted by founders", title: "Companies that are growing with the asaan system." },
   team: {
-    chip: "The Team",
-    title: "Two Heads. One Goal: your calendar full of qualified appointments.",
-    sub: "Edriss and Josef stand for a system that is not based on chance, but on strategy, implementation and consistent optimization.",
+    chip: "The Founder",
+    title: "One Head. One Goal: your calendar full of qualified appointments.",
+    sub: "Edriss stands for a system that is not based on chance, but on strategy, implementation and consistent optimization.",
+    bioName: "Edriss Akbari",
+    bioRole: "Founder of Asaan | Google Ads, AI & Growth Processes",
+    bioP1: "Through my technical background in mechatronics and robotics, I learned early on to think analytically, understand complex processes, and build systems that work.",
+    bioP2: "I bring this exact approach to customer acquisition for craft and trade businesses today.",
+    bioP3: "Together with my team, I develop clear processes that help businesses become specifically visible via Google Ads, win qualified inquiries, and follow up with prospects faster and more reliably using AI-powered automation.",
+    bioP4: "It's not about the most complicated marketing solutions, but about a system that works in everyday business and delivers measurable results.",
+    bioBtn: "Book a free strategy call",
   },
   career_preview: { 
     chip: "Careers", 
@@ -615,9 +633,16 @@ const de: Dict = {
   },
   social: { chip: "GEMEINSAM MIT STARKEN PARTNERN", title: "Unternehmen, die mit dem asaan-System wachsen." },
   team: {
-    chip: "Das Team",
-    title: "Zwei Köpfe. Ein Ziel: dein Kalender voller qualifizierter Termine.",
-    sub: "Edriss und Josef stehen für ein System, das nicht auf Zufall basiert, sondern auf Strategie, Umsetzung und konsequenter Optimierung.",
+    chip: "Der Gründer",
+    title: "Ein Kopf. Ein klares Ziel: dein Kalender voller qualifizierter Termine.",
+    sub: "Edriss steht für ein System, das nicht auf Zufall basiert, sondern auf Strategie, Umsetzung und konsequenter Optimierung.",
+    bioName: "Edriss Akbari",
+    bioRole: "Gründer von Asaan | Google Ads, KI & Wachstumsprozesse",
+    bioP1: "Durch meinen technischen Background in Mechatronik und Robotik habe ich früh gelernt, analytisch zu denken, komplexe Abläufe zu verstehen und funktionierende Systeme aufzubauen.",
+    bioP2: "Genau diesen Ansatz bringe ich heute in die Kundengewinnung für Handwerksunternehmen ein.",
+    bioP3: "Gemeinsam mit meinem Team entwickle ich klare Prozesse, mit denen Betriebe über Google Ads gezielt sichtbar werden, qualifizierte Anfragen gewinnen und Interessenten durch KI-gestützte Automatisierungen schneller und zuverlässiger nachverfolgen können.",
+    bioP4: "Dabei geht es nicht um möglichst komplizierte Marketinglösungen, sondern um ein System, das im Alltag funktioniert und messbare Ergebnisse liefert.",
+    bioBtn: "Kostenloses Gespräch buchen",
   },
   career_preview: { 
     chip: "Karriere", 
