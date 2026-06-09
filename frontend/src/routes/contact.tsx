@@ -1,9 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion, useScroll, useSpring } from "framer-motion";
-import { useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { Mail, Linkedin, Instagram, Loader2 } from "lucide-react";
+import { Mail, Linkedin, Instagram } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
 
@@ -27,8 +26,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
-  const [iframeLoading, setIframeLoading] = useState(true);
-  const { t, lang } = useLang();
+  const { t } = useLang();
 
   const { scrollYProgress } = useScroll();
   const scaleY = useSpring(scrollYProgress, {
@@ -148,23 +146,14 @@ function ContactPage() {
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="rounded-3xl bg-card border border-border p-3 md:p-4 shadow-soft relative overflow-hidden flex flex-col justify-between border-premium hover-glow"
+          className="rounded-3xl bg-card border border-border p-3 md:p-4 shadow-soft relative overflow-hidden flex flex-col justify-between border-premium hover-glow w-full"
           style={{ minHeight: "800px" }}
         >
-          {iframeLoading && (
-            <div className="absolute inset-0 bg-card/90 backdrop-blur-xs flex flex-col items-center justify-center z-20">
-              <Loader2 className="h-10 w-10 text-primary animate-spin" />
-              <p className="mt-4 text-sm font-semibold text-muted-foreground animate-pulse">
-                {lang === "de" ? "Kalender wird geladen..." : "Loading calendar..."}
-              </p>
-            </div>
-          )}
           <iframe
             src="https://api.leadconnectorhq.com/widget/booking/mVIRO4gjYj997dqXsIGt"
             style={{ width: "100%", height: "800px", border: "none" }}
             scrolling="yes"
             id="ghl-booking-iframe"
-            onLoad={() => setIframeLoading(false)}
             title="GHL Booking Calendar"
           />
         </motion.div>
