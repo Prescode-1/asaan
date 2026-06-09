@@ -1,12 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion, useScroll, useSpring } from "framer-motion";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { Mail, Linkedin, Instagram, Send, CheckCircle2, MessageCircle, Loader2 } from "lucide-react";
+import { Mail, Linkedin, Instagram, Loader2 } from "lucide-react";
 import { useLang } from "@/i18n/LangContext";
 import { TRANSLATIONS } from "@/i18n/translations";
-import { API_BASE_URL } from "@/lib/api";
 
 export const Route = createFileRoute("/contact")({
   head: () => {
@@ -28,9 +27,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
-  const [sent, setSent] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
+  const [iframeLoading, setIframeLoading] = useState(true);
   const { t, lang } = useLang();
 
   const { scrollYProgress } = useScroll();
@@ -47,67 +44,6 @@ function ContactPage() {
     instagram: "https://www.instagram.com/asaan.co/",
   };
 
-  const [isExternallyTranslated, setIsExternallyTranslated] = useState(false);
-
-  useEffect(() => {
-    const checkTranslation = () => {
-      const isTranslated =
-        document.documentElement.classList.contains("translated-ltr") ||
-        document.documentElement.classList.contains("translated-rtl") ||
-        !!document.querySelector(".goog-te-banner-frame");
-      setIsExternallyTranslated(isTranslated);
-    };
-    checkTranslation();
-    const timer = setInterval(checkTranslation, 2000);
-    return () => clearInterval(timer);
-  }, []);
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setLoading(true);
-    setError("");
-
-    const form = e.currentTarget;
-    const data = {
-      name: (form.querySelector('[name="name"]') as HTMLInputElement)?.value,
-      email: (form.querySelector('[name="email"]') as HTMLInputElement)?.value,
-      company: (form.querySelector('[name="company"]') as HTMLInputElement)?.value,
-      message: (form.querySelector('[name="message"]') as HTMLTextAreaElement)?.value,
-    };
-
-    if (!data.name || !data.email) {
-      setError(
-        lang === "de" ? "Name und E-Mail sind erforderlich." : "Name and email are required.",
-      );
-      setLoading(false);
-      return;
-    }
-
-    try {
-      const res = await fetch(`${API_BASE_URL}/leads`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-
-      if (!res.ok) {
-        const errData = await res.json().catch(() => ({}));
-        throw new Error(errData.message || "Failed to send message");
-      }
-
-      setSent(true);
-    } catch (err: any) {
-      console.error("Form submission error:", err);
-      setError(
-        lang === "de"
-          ? `Fehler beim Senden: ${err.message || "Bitte versuchen Sie es später erneut."}`
-          : `Error sending message: ${err.message || "Please try again later."}`,
-      );
-    } finally {
-      setLoading(false);
-    }
-  };
-
   return (
     <div className="min-h-screen bg-background relative">
       <SiteHeader />
@@ -120,8 +56,12 @@ function ContactPage() {
         />
       </div>
 
-      <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12">
-        <motion.div>
+      <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12 items-start">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
           <span className="chip-soft">{t.contact.chip}</span>
           <h1 className="mt-5 font-display font-bold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.02]">
             {t.contact.title}
@@ -204,113 +144,32 @@ function ContactPage() {
           </div>
         </motion.div>
 
-        <motion.form 
-          onSubmit={handleSubmit} 
-          className="rounded-3xl bg-card border border-border p-8 md:p-10"
+        <motion.div
+          initial={{ opacity: 0, x: 20 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="rounded-3xl bg-card border border-border p-3 md:p-4 shadow-soft relative overflow-hidden flex flex-col justify-between border-premium hover-glow"
+          style={{ minHeight: "800px" }}
         >
-          {sent ? (
-            <div className="text-center py-10">
-              <div className="mx-auto h-14 w-14 rounded-full bg-primary flex items-center justify-center">
-                <CheckCircle2 size={26} />
-              </div>
-              <h3 className="mt-5 text-2xl font-bold">{t.contact.form_success}</h3>
-              <p className="mt-3 text-muted-foreground">{t.contact.form_success_sub}</p>
+          {iframeLoading && (
+            <div className="absolute inset-0 bg-card/90 backdrop-blur-xs flex flex-col items-center justify-center z-20">
+              <Loader2 className="h-10 w-10 text-primary animate-spin" />
+              <p className="mt-4 text-sm font-semibold text-muted-foreground animate-pulse">
+                {lang === "de" ? "Kalender wird geladen..." : "Loading calendar..."}
+              </p>
             </div>
-          ) : (
-            <>
-              <h2 className="text-2xl font-bold">{t.contact.form_title}</h2>
-              <p className="mt-2 text-sm text-muted-foreground">{t.contact.form_req}</p>
-              <div className="mt-6 grid gap-4">
-                <Field label={t.contact.f_name}>
-                  <input
-                    name="name"
-                    required
-                    className="input"
-                    placeholder={t.contact.p_name}
-                    translate="no"
-                  />
-                </Field>
-                <Field label={t.contact.f_email}>
-                  <input
-                    name="email"
-                    required
-                    type="email"
-                    className="input"
-                    placeholder={t.contact.p_email}
-                    translate="no"
-                  />
-                </Field>
-                <Field label={t.contact.f_company}>
-                  <input
-                    name="company"
-                    required
-                    className="input"
-                    placeholder={t.contact.p_company}
-                    translate="no"
-                  />
-                </Field>
-                <Field label={t.contact.f_goal}>
-                  <textarea
-                    name="message"
-                    required
-                    rows={4}
-                    className="input resize-none"
-                    placeholder={t.contact.p_goal}
-                    translate="no"
-                  />
-                </Field>
-                {isExternallyTranslated && lang === "de" && (
-                  <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-600 text-xs font-medium animate-pulse">
-                    ⚠️ Browser-Übersetzung erkannt. Für beste Funktionalität bitte den
-                    Sprachumschalter oben nutzen.
-                  </div>
-                )}
-                {error && <p className="text-sm text-destructive font-medium">{error}</p>}
-                <button
-                  type="submit"
-                  disabled={loading}
-                  className="cta-arrow w-fit mt-2 disabled:opacity-50"
-                  translate="no"
-                >
-                  {loading ? (
-                    <span className="flex items-center gap-2">
-                      <Loader2 size={16} className="animate-spin" /> ...
-                    </span>
-                  ) : (
-                    <>
-                      <span translate="yes">{t.contact.btn}</span>{" "}
-                      <span className="arrow">
-                        <Send size={14} />
-                      </span>
-                    </>
-                  )}
-                </button>
-              </div>
-            </>
           )}
-        </motion.form>
+          <iframe
+            src="https://api.leadconnectorhq.com/widget/booking/mVIRO4gjYj997dqXsIGt"
+            style={{ width: "100%", height: "800px", border: "none" }}
+            scrolling="yes"
+            id="ghl-booking-iframe"
+            onLoad={() => setIframeLoading(false)}
+            title="GHL Booking Calendar"
+          />
+        </motion.div>
       </section>
       <SiteFooter />
     </div>
-  );
-}
-
-function Field({ label, children }: { label: string; children: React.ReactNode }) {
-  return (
-    <label className="block">
-      <span
-        className="text-xs font-semibold tracking-[0.14em] uppercase text-muted-foreground"
-        translate="no"
-      >
-        {label}
-      </span>
-      <div className="mt-2">{children}</div>
-      <style>{`
-        .input { width:100%; padding: 0.85rem 1rem; border-radius: 1rem;
-          background: var(--color-background); border:1px solid var(--color-border);
-          font-size: 0.95rem; outline: none; transition: border-color .2s, box-shadow .2s; }
-        .input:focus { border-color: var(--color-primary); box-shadow: 0 0 0 4px oklch(0.83 0.16 85 / 0.18); }
-      `}</style>
-    </label>
   );
 }
