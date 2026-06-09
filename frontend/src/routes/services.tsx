@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { motion, useScroll, useSpring, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowUpRight, Repeat, Bot, BarChart3, Calendar } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -31,12 +31,6 @@ export const Route = createFileRoute("/services")({
 
 function ServicesPage() {
   const { t } = useLang();
-  const { scrollYProgress } = useScroll();
-  const scaleY = useSpring(scrollYProgress, {
-    stiffness: 100,
-    damping: 30,
-    restDelta: 0.001,
-  });
 
   const PILLARS = [
     { n: "01", icon: BarChart3, t: t.services_page.pillars[0].t, d: t.services_page.pillars[0].d },
@@ -52,14 +46,6 @@ function ServicesPage() {
   return (
     <div className="min-h-screen bg-background relative">
       <SiteHeader />
-
-      {/* Growth Line SVG */}
-      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
-        <motion.div 
-          className="w-full bg-primary origin-top"
-          style={{ scaleY, height: "100%" }}
-        />
-      </div>
 
       <section className="relative overflow-hidden">
         <div

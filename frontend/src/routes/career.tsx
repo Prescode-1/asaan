@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion } from "framer-motion";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Mail, Sparkles } from "lucide-react";
@@ -27,24 +27,10 @@ export const Route = createFileRoute("/career")({
 
 function CareerPage() {
   const { t } = useLang();
-  const { scrollYProgress } = useScroll();
-  const scaleY = useSpring(scrollYProgress, {
-    stiffness: 100,
-    damping: 30,
-    restDelta: 0.001
-  });
 
   return (
     <div className="min-h-screen bg-background relative">
       <SiteHeader />
-      
-      {/* Growth Line SVG */}
-      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
-        <motion.div 
-          className="w-full bg-primary origin-top"
-          style={{ scaleY, height: "100%" }}
-        />
-      </div>
 
       <section className="mx-auto max-w-7xl px-5 md:px-8 py-16 md:py-24">
         <motion.div 

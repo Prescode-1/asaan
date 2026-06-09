@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion } from "framer-motion";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Mail, Linkedin, Instagram } from "lucide-react";
@@ -28,13 +28,6 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   const { t } = useLang();
 
-  const { scrollYProgress } = useScroll();
-  const scaleY = useSpring(scrollYProgress, {
-    stiffness: 100,
-    damping: 30,
-    restDelta: 0.001
-  });
-
   const settings = {
     whatsappNumber: "4367761581933",
     email: "kontakt@a-saan.com",
@@ -45,14 +38,6 @@ function ContactPage() {
   return (
     <div className="min-h-screen bg-background relative">
       <SiteHeader />
-
-      {/* Growth Line SVG */}
-      <div className="absolute left-4 md:left-12 top-0 bottom-0 w-px hidden lg:block pointer-events-none z-10">
-        <motion.div 
-          className="w-full bg-primary origin-top"
-          style={{ scaleY, height: "100%" }}
-        />
-      </div>
 
       <section className="mx-auto max-w-7xl px-5 md:px-8 pt-14 pb-20 grid lg:grid-cols-2 gap-12 items-start">
         <motion.div
